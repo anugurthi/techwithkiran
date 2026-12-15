@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T06:57:58.964Z",
+  "generated": "2026-12-15T07:15:09.415Z",
   "resources": [
     {
       "id": "Roadmaps/2027 DevOps roadmap.docx",
@@ -52,6 +52,23 @@
         "2",
         "dollars",
         "guide"
+      ]
+    },
+    {
+      "id": "DevOps/Game Part 2.docx",
+      "title": "Game Part 2",
+      "category": "DevOps",
+      "description": "",
+      "fileType": "DOCX",
+      "fileSize": "983 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/DevOps/Game%20Part%202.docx",
+      "tags": [
+        "game",
+        "part",
+        "2",
+        "devops"
       ]
     },
     {
