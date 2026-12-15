@@ -1,0 +1,21 @@
+{
+  "DevOps/kubernetes-cheat-sheet.pdf": {
+    "description": "One-page command reference for pods, deployments, services and common CrashLoopBackOff fixes.",
+    "badge": "POPULAR",
+    "tags": ["kubernetes", "kubectl", "containers"]
+  },
+  "AWS/aws-cloud-practitioner-guide.pdf": {
+    "description": "Exam-focused summary of core services, pricing models and shared responsibility.",
+    "badge": "NEW",
+    "tags": ["certification", "exam"]
+  },
+  "Roadmaps/devops-roadmap-2026.pdf": {
+    "description": "Step-by-step path from Linux basics to CI/CD, Docker, Terraform and Kubernetes.",
+    "badge": "POPULAR",
+    "tags": ["beginner", "career", "terraform", "docker"]
+  },
+  "Checklists/production-readiness-checklist.pdf": {
+    "description": "Checklist covering monitoring, backups, security, scaling and rollback before you ship.",
+    "tags": ["production", "sre", "deployment"]
+  }
+}

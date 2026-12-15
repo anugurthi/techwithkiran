@@ -1,0 +1,148 @@
+{
+  "generated": "2026-12-15T06:57:58.964Z",
+  "resources": [
+    {
+      "id": "Roadmaps/2027 DevOps roadmap.docx",
+      "title": "2027 DevOps Roadmap",
+      "category": "Roadmaps",
+      "description": "",
+      "fileType": "DOCX",
+      "fileSize": "983 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/Roadmaps/2027%20DevOps%20roadmap.docx",
+      "tags": [
+        "2027",
+        "devops",
+        "roadmap",
+        "roadmaps"
+      ]
+    },
+    {
+      "id": "DevOps/7 AI + DevOps Projects.pdf",
+      "title": "7 AI + DevOps Projects",
+      "category": "DevOps",
+      "description": "",
+      "fileType": "PDF",
+      "fileSize": "95 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/DevOps/7%20AI%20%2B%20DevOps%20Projects.pdf",
+      "tags": [
+        "7",
+        "ai",
+        "devops",
+        "projects"
+      ]
+    },
+    {
+      "id": "AWS/AWS Hosting Under 2 Dollars Guide.docx",
+      "title": "AWS Hosting Under 2 Dollars Guide",
+      "category": "AWS",
+      "description": "",
+      "fileType": "DOCX",
+      "fileSize": "16 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/AWS/AWS%20Hosting%20Under%202%20Dollars%20Guide.docx",
+      "tags": [
+        "aws",
+        "hosting",
+        "under",
+        "2",
+        "dollars",
+        "guide"
+      ]
+    },
+    {
+      "id": "DevOps/Games part 1.docx",
+      "title": "Games Part 1",
+      "category": "DevOps",
+      "description": "",
+      "fileType": "DOCX",
+      "fileSize": "983 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/DevOps/Games%20part%201.docx",
+      "tags": [
+        "games",
+        "part",
+        "1",
+        "devops"
+      ]
+    },
+    {
+      "id": "Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx",
+      "title": "Graduate Jobs Ireland Nov2026",
+      "category": "Jobs",
+      "description": "",
+      "fileType": "XLSX",
+      "fileSize": "25 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx",
+      "tags": [
+        "graduate",
+        "jobs",
+        "ireland",
+        "nov2026"
+      ]
+    },
+    {
+      "id": "Checklists/production-readiness-checklist.pdf",
+      "title": "Production Readiness Checklist",
+      "category": "Checklists",
+      "description": "Checklist covering monitoring, backups, security, scaling and rollback before you ship.",
+      "fileType": "PDF",
+      "fileSize": "1 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/Checklists/production-readiness-checklist.pdf",
+      "tags": [
+        "production",
+        "sre",
+        "deployment",
+        "readiness",
+        "checklist",
+        "checklists"
+      ]
+    },
+    {
+      "id": "DevOps/Skills.docx",
+      "title": "Skills",
+      "category": "DevOps",
+      "description": "",
+      "fileType": "DOCX",
+      "fileSize": "9 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/DevOps/Skills.docx",
+      "tags": [
+        "skills",
+        "devops"
+      ]
+    },
+    {
+      "id": "Jobs/The AI Job-Search Playbook for DevOps, SRE .docx",
+      "title": "The AI Job Search Playbook For DevOps, SRE",
+      "category": "Jobs",
+      "description": "",
+      "fileType": "DOCX",
+      "fileSize": "9 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/Jobs/The%20AI%20Job-Search%20Playbook%20for%20DevOps%2C%20SRE%20.docx",
+      "tags": [
+        "the",
+        "ai",
+        "job",
+        "search",
+        "playbook",
+        "for",
+        "devops",
+        "sre",
+        "jobs"
+      ]
+    }
+  ]
+}
