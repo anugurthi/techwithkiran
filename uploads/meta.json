@@ -97,5 +97,18 @@
       "portfolio"
     ],
     "dateAdded": "2026-12-18"
+  },
+  "DevOps/ai-projects-guide.md": {
+    "title": "AI Projects Guide",
+    "description": "Build guide for 3 AI infrastructure projects for DevOps engineers: AI Dockerfile generator, LLM serving on Kubernetes, and an AIOps incident assistant.",
+    "tags": [
+      "ai",
+      "projects",
+      "kubernetes",
+      "ollama",
+      "vllm",
+      "aiops"
+    ],
+    "dateAdded": "2026-12-18"
   }
 }
