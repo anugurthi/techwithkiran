@@ -10,6 +10,7 @@
  * Safety rules:
  *  - One failing source/board never blocks the others; its previous jobs are kept.
  *  - A source whose API suddenly returns no data at all keeps its previous jobs.
+ *  - Only jobs posted in the last 15 days are kept.
  *  - jobs.json is never overwritten with an empty list, and is only rewritten
  *    when the jobs actually changed (so the Action commits only on real changes).
  *  - API data is untrusted: strings are cleaned and truncated, links must be
@@ -26,7 +27,7 @@ const DRY = process.argv.includes('--dry');
 
 const JOBICY_URL = 'https://jobicy.com/api/jobs';
 const JOBICY_INDUSTRIES = 'engineering,admin,cybersecurity,data-science,qa-testing'; // admin = DevOps & Infrastructure
-const MAX_AGE_DAYS = 30;       // drop carried-over jobs older than this
+const MAX_AGE_DAYS = 15;       // keep only jobs posted in the last 15 days (all sources)
 const UA = 'techwithkiran-jobs-fetcher (+https://anugurthi.github.io/techwithkiran/)';
 
 /* ---------------- helpers ---------------- */
@@ -207,7 +208,7 @@ for (const b of boards) {
 const now = Date.now();
 all = all.filter((j) => {
   if (j._expires && new Date(j._expires) < now) return false;
-  if (j.postedAt && now - new Date(j.postedAt) > MAX_AGE_DAYS * 864e5 && j.source === 'Jobicy') return false;
+  if (!j.postedAt || now - new Date(j.postedAt) > MAX_AGE_DAYS * 864e5) return false;   // too old or undated
   return true;
 });
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();

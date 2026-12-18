@@ -6,6 +6,11 @@
 <meta name="theme-color" content="#070B14" />
 <title>Tech with Kiran</title>
 <meta name="description" content="Free DevOps, cloud and AI guides, projects and live tech jobs in Ireland. No signup." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Tech with Kiran" />
+<meta property="og:description" content="Free DevOps, cloud and AI guides, projects and live tech jobs in Ireland. No signup." />
+<meta property="og:url" content="https://anugurthi.github.io/techwithkiran/" />
+<meta name="twitter:card" content="summary" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070B14'/%3E%3Cpath d='M9 11l-4 5 4 5M23 11l4 5-4 5M18 9l-4 14' stroke='%2306B6D4' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
 <!-- Tailwind via CDN (zero build step) -->
@@ -71,6 +76,7 @@
 
   <!-- ============================ PANELS (built from TABS config) ============================ -->
   <div id="panels"></div>
+  <noscript><p class="mt-6 text-slate-300">This site needs JavaScript to show files and jobs. You can also find me on <a class="underline" href="https://www.instagram.com/kiran_anugurthi/">Instagram</a>.</p></noscript>
 
   <footer class="mt-14 pt-6 border-t border-slate-800 text-sm text-slate-400 flex flex-wrap gap-x-6 gap-y-2 justify-between">
     <span>© <span id="year"></span> Kiran Anugurthi</span>
@@ -323,6 +329,7 @@ const JOB_FILTERS = [
   { id: 'remote', label: 'Remote' }
 ];
 const PAGE = 20;
+const JOB_WINDOW_DAYS = 15;   // only show jobs posted in the last 15 days
 const J = { all: [], f: 'all', q: '', shown: PAGE, updatedAt: null };
 
 async function initJobs(panel) {
@@ -355,7 +362,7 @@ async function loadJobs() {
     const data = await res.json();
     if (!Array.isArray(data.jobs)) throw new Error('bad format');
     J.all = data.jobs
-      .filter((j) => j && j.title && safeHttps(j.applyUrl))
+      .filter((j) => j && j.title && safeHttps(j.applyUrl) && j.postedAt && daysAgo(j.postedAt) <= JOB_WINDOW_DAYS)
       .sort((a, b) => String(b.postedAt || '').localeCompare(String(a.postedAt || '')));
     J.updatedAt = data.updatedAt || null;
     $('jList').setAttribute('aria-busy', 'false');
@@ -395,6 +402,8 @@ function jobRow(j) {
       h('h3', { class: 'font-bold leading-snug' }, j.title),
       h('p', { class: 'mt-0.5 text-sm text-slate-300' }, bits.join(' · ')),
       h('p', { class: 'mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400' },
+        j.postedAt && daysAgo(j.postedAt) <= 2 && chip('New', 'text-emerald-200 border-emerald-400/40 bg-emerald-400/10'),
+        (j.categories || []).includes('graduate') && chip('Graduate', 'text-violet-200 border-violet-400/40 bg-violet-400/10'),
         showWp && chip(wp, 'text-cyan-200 border-cyan-400/40 bg-cyan-400/10'),
         j.postedAt && h('span', {}, 'Posted ' + rel(j.postedAt)),
         j.salary && h('span', { class: 'text-slate-200' }, j.salary),
@@ -409,11 +418,12 @@ function renderJobs() {
   const list = J.all.filter(jMatches);
   const page = list.slice(0, J.shown);
 
-  $('jPills').replaceChildren(...JOB_FILTERS.map((f) => h('button', { type: 'button', 'data-f': f.id, 'aria-pressed': String(f.id === J.f), class: pillClass(f.id === J.f) }, f.label)));
+  const countFor = (id) => J.all.filter((j) => id === 'all' || (id === 'remote' ? j.workplace === 'remote' : (j.categories || []).includes(id))).length;
+  $('jPills').replaceChildren(...JOB_FILTERS.map((f) => h('button', { type: 'button', 'data-f': f.id, 'aria-pressed': String(f.id === J.f), class: pillClass(f.id === J.f) }, `${f.label} (${countFor(f.id)})`)));
 
   if (!page.length) {
     $('jList').replaceChildren(h('div', { class: 'card rounded-xl p-6 text-center' },
-      h('p', { class: 'font-semibold' }, J.all.length ? 'No jobs match your filters.' : 'No jobs are listed right now.'),
+      h('p', { class: 'font-semibold' }, J.all.length ? 'No jobs match your filters.' : `No jobs posted in the last ${JOB_WINDOW_DAYS} days right now.`),
       h('p', { class: 'mt-1 text-sm text-slate-300' }, 'Try another filter, or browse applyirishjobs.com for more.')));
   } else {
     $('jList').replaceChildren(...page.map(jobRow));
@@ -422,7 +432,7 @@ function renderJobs() {
 
   const age = J.updatedAt ? daysAgo(J.updatedAt) : NaN;
   const upd = J.updatedAt ? 'Last updated ' + rel(J.updatedAt) : 'Last updated unknown';
-  $('jMeta').textContent = `Showing ${page.length} of ${list.length} jobs · ${upd}`;
+  $('jMeta').textContent = `${list.length} jobs posted in the last ${JOB_WINDOW_DAYS} days · showing ${page.length} · ${upd}`;
   const warn = $('jWarn');
   if (!J.updatedAt || age > 2) {
     warn.hidden = false;

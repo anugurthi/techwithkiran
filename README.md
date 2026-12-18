@@ -45,7 +45,7 @@ Files without an entry still show up.
 
 - **Jobicy** (`https://jobicy.com/api/jobs?geo=ireland`): remote roles open to Ireland, shown as "Remote, open to Ireland". Jobicy is credited on the page, and Apply goes to the Jobicy listing URL from the feed (direct employer links need a paid Jobicy key).
 - **Greenhouse** boards listed in `data/companies.json`: only jobs located in the Republic of Ireland (never Northern Ireland). Add a company by checking `https://boards-api.greenhouse.io/v1/boards/<token>/jobs` returns jobs, then adding `{ "token", "name" }`.
-- Only tech roles are kept (title rules in the script), duplicates and expired jobs are removed, and no descriptions are stored.
+- Only jobs posted in the last 15 days are kept, and only tech roles (title rules in the script), duplicates and expired jobs are removed, and no descriptions are stored.
 - If a source fails, its previous jobs are kept. `jobs.json` is only rewritten when something changed.
 - The page warns if the data is more than 48 hours old.
 
