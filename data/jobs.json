@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-18T15:08:59.280Z",
+ "updatedAt": "2026-12-18T20:39:18.485Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 43
+   "count": 44
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
    "status": "ok",
-   "count": 17
+   "count": 18
   },
   "gh:mongodb": {
    "label": "Greenhouse/MongoDB",
    "status": "ok",
-   "count": 36
+   "count": 37
   },
   "gh:intercom": {
    "label": "Greenhouse/Intercom",
@@ -49,7 +49,7 @@
   "gh:twilio": {
    "label": "Greenhouse/Twilio",
    "status": "ok",
-   "count": 3
+   "count": 4
   },
   "gh:dropbox": {
    "label": "Greenhouse/Dropbox",
@@ -219,6 +219,25 @@
  },
  "jobs": [
   {
+   "id": "gh-mongodb-8337432",
+   "title": "Manager, Engineering",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-18T16:53:46.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8337432",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
+   "_key": "gh:mongodb"
+  },
+  {
    "id": "sr-version1-744000167904136",
    "title": "QA/Test Engineer",
    "company": "Version 1",
@@ -263,6 +282,22 @@
     "graduate"
    ],
    "_key": "sr:version1"
+  },
+  {
+   "id": "jobicy-169831",
+   "title": "Kazakh Localization QA Tester / Proofreader",
+   "company": "Welo Global",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-18T12:45:55.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/169831-kazakh-localization-qa-tester-proofreader-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-17T23:59:59.000Z"
   },
   {
    "id": "jobicy-162979",
@@ -398,21 +433,6 @@
    "_expires": "2027-01-17T23:59:59.000Z"
   },
   {
-   "id": "gh-grafanalabs-6296989004",
-   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
-   "company": "Grafana Labs",
-   "location": "Republic of Ireland (Remote)",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T22:18:32.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:grafanalabs"
-  },
-  {
    "id": "sr-version1-744000167494319",
    "title": "Information Security Architect",
    "company": "Version 1",
@@ -441,6 +461,25 @@
     "software"
    ],
    "_key": "sr:version1"
+  },
+  {
+   "id": "gh-twilio-8494647",
+   "title": "Software Engineer Supernetwork",
+   "company": "Twilio",
+   "location": "Remote - Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T15:46:52.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8494647",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 3
+   },
+   "_key": "gh:twilio"
   },
   {
    "id": "gh-tines-6284944004",
