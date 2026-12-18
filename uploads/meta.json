@@ -83,5 +83,19 @@
       "sre",
       "career"
     ]
+  },
+  "DevOps/3 AI Projects for DevOps Engineers.pdf": {
+    "title": "3 AI Projects for DevOps Engineers",
+    "description": "Three build-along AI infrastructure projects: an AI Dockerfile generator with Ollama, serving an LLM on Kubernetes with vLLM, and an AIOps incident assistant with GitOps.",
+    "tags": [
+      "ai",
+      "projects",
+      "kubernetes",
+      "ollama",
+      "vllm",
+      "aiops",
+      "portfolio"
+    ],
+    "dateAdded": "2026-12-18"
   }
 }

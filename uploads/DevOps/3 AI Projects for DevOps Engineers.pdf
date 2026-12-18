@@ -1,0 +1,106 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+4 0 obj
+<< /Length 4089 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 56 40 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 389 40 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.95 0.45 0.05 rg 0 724 595 118 re f
+1 1 1 rg BT /F2 30 Tf 56 784 Td (3 AI Projects for) Tj ET
+1 1 1 rg BT /F2 30 Tf 56 750 Td (DevOps Engineers) Tj ET
+0.1 0.12 0.18 rg BT /F3 12.5 Tf 56 690 Td (Stop only deploying apps. Build the AI infrastructure companies are hiring for) Tj ET
+0.1 0.12 0.18 rg BT /F3 12.5 Tf 56 673 Td (in 2027.) Tj ET
+0.35 0.38 0.45 rg BT /F1 11 Tf 56 652 Td (Pick ONE project. 1 hour a day is enough. Push to GitHub daily, even if it is broken -) Tj ET
+0.35 0.38 0.45 rg BT /F1 11 Tf 56 637 Td (a finished small project beats three half-started big ones.) Tj ET
+0.96 0.96 0.97 rg 56 602 483 30 re f
+0.1 0.12 0.18 rg BT /F2 14 Tf 68 611 Td (Project 1: AI Dockerfile Generator) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 584 Td (Beginner - 1 weekend   |   Stack: Ollama \(local LLM\) + Python + Docker) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 568 Td (1.  Install Ollama and pull a small coding model.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 553 Td (2.  Write a Python script that scans a repo: language, framework, entry point,) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 538 Td (dependencies.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 523 Td (3.  Send that summary to the local model and ask for a production Dockerfile.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 508 Td (4.  Build the image. If the build fails, feed the error back to the model and retry) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 493 Td (\(max 3 loops\).) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 478 Td (5.  Push to GitHub with a README showing before / after.) Tj ET
+0.35 0.38 0.45 rg BT /F3 10.5 Tf 68 461 Td (Skills you prove: Containers, automation, working with LLMs locally, error) Tj ET
+0.35 0.38 0.45 rg BT /F3 10.5 Tf 68 447 Td (handling.) Tj ET
+0.96 0.96 0.97 rg 56 415 483 30 re f
+0.1 0.12 0.18 rg BT /F2 14 Tf 68 424 Td (Project 2: Serve an LLM on Kubernetes) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 397 Td (Intermediate - 1 to 2 weekends   |   Stack: vLLM + Kubernetes + Prometheus +) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 383 Td (Grafana) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 367 Td (1.  Deploy vLLM with a small open model as a Kubernetes Deployment.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 352 Td (2.  Add a Service + Ingress so you can call it like an API.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 337 Td (3.  Scale to 2-3 replicas and watch how requests are routed.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 322 Td (4.  Add Prometheus scraping and a Grafana dashboard: latency, tokens/sec, GPU/CPU) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 307 Td (usage.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 292 Td (5.  Load-test it and write down where it breaks.) Tj ET
+0.35 0.38 0.45 rg BT /F3 10.5 Tf 68 275 Td (Skills you prove: Kubernetes in production, model serving, observability, scaling.) Tj ET
+0.96 0.96 0.97 rg 56 243 483 30 re f
+0.1 0.12 0.18 rg BT /F2 14 Tf 68 252 Td (Project 3: AIOps Incident Assistant) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 225 Td (Advanced - 2 weekends   |   Stack: Kubernetes + GitOps \(Argo CD\) + LLM API + Slack) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 211 Td (alerts) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 195 Td (1.  Deploy a small app via Argo CD so every change is in Git.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 180 Td (2.  Collect pod logs, events and alerts into one place.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 165 Td (3.  Send the failing logs to an LLM and ask for: summary, likely root cause,) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 150 Td (suggested fix.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 135 Td (4.  Post that summary to Slack / Discord automatically.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 120 Td (5.  Break the app on purpose \(bad image tag, OOM, wrong env var\) and check the) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 105 Td (assistant catches it.) Tj ET
+0.35 0.38 0.45 rg BT /F3 10.5 Tf 68 88 Td (Skills you prove: GitOps, incident response, AIOps, automation.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 888 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 56 40 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 389 40 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.85 0.86 0.88 RG 1 w 56 778 m 539 778 l S
+0.1 0.12 0.18 rg BT /F2 14 Tf 56 762 Td (How to use this guide) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 56 744 Td (Start with Project 1 if you are new to AI tooling. Move to Project 2 once you are) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 56 729 Td (comfortable with Kubernetes basics. Project 3 is the one to talk about in interviews:) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 56 714 Td (it shows GitOps, observability and incident thinking in one build.) Tj ET
+0.95 0.45 0.05 rg BT /F3 11 Tf 56 693 Td (More free DevOps and Cloud resources: anugurthi.github.io/techwithkiran) Tj ET
+0.95 0.45 0.05 rg BT /F3 11 Tf 56 678 Td (Book a 1:1 or get a free roadmap: topmate.io/kiran_anugurthi) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [6 0 R 7 0 R] /Count 2 >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+10 0 obj
+<< /Title (3 AI Projects for DevOps Engineers) /Author (Kiran Anugurthi) >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000232 00000 n 
+0000004373 00000 n 
+0000005312 00000 n 
+0000005458 00000 n 
+0000005604 00000 n 
+0000005667 00000 n 
+0000005716 00000 n 
+trailer
+<< /Size 11 /Root 9 0 R /Info 10 0 R >>
+startxref
+5808
+%%EOF
