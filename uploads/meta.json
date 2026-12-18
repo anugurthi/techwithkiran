@@ -2,44 +2,87 @@
   "Roadmaps/2027 DevOps roadmap.docx": {
     "title": "2027 DevOps Roadmap: Running AI Agents in Production",
     "description": "Why Docker plus Kubernetes is no longer enough, and the skills that get you hired: building agents, shipping them with CI/CD and GitOps, and monitoring cost and failures.",
-    "badge": "POPULAR",
-    "tags": ["ai agents", "gitops", "career", "2027"]
+    "badge": "START HERE",
+    "tags": [
+      "ai agents",
+      "gitops",
+      "career",
+      "2027"
+    ]
   },
   "DevOps/7 AI + DevOps Projects.pdf": {
     "description": "Seven portfolio projects that mix AI and DevOps, from a Kubernetes troubleshooting agent to a cloud cost detective and an AI Kubernetes upgrader.",
-    "badge": "POPULAR",
-    "tags": ["ai", "projects", "kubernetes", "portfolio"]
+    "tags": [
+      "ai",
+      "projects",
+      "kubernetes",
+      "portfolio"
+    ]
   },
   "DevOps/Skills.docx": {
     "title": "One Skill = One Project: 6 Ops Skills Companies Hire For",
     "description": "Six in-demand Ops skills and the one project that proves each. Pick one, build it end to end, push it to GitHub.",
-    "tags": ["skills", "projects", "career", "devsecops", "mlops"]
+    "tags": [
+      "skills",
+      "projects",
+      "career",
+      "devsecops",
+      "mlops"
+    ]
   },
   "DevOps/Games part 1.docx": {
     "title": "5 Games to Learn Cloud & DevOps (Part 1)",
     "description": "SadServers, Kubernetes Challenges, AWS Escape Room, Google Skills Arcade and flAWS.cloud, with links to each.",
-    "tags": ["games", "learning", "linux", "aws", "kubernetes"]
+    "tags": [
+      "games",
+      "learning",
+      "linux",
+      "aws",
+      "kubernetes"
+    ]
   },
   "DevOps/Game Part 2.docx": {
     "title": "5 Games to Learn Cloud & DevOps (Part 2)",
     "description": "K8sGames, devops.games, OverTheWire Bandit, Oh My Git! and CodinGame, with links to each.",
-    "tags": ["games", "learning", "git", "linux", "kubernetes"]
+    "tags": [
+      "games",
+      "learning",
+      "git",
+      "linux",
+      "kubernetes"
+    ]
   },
   "AWS/AWS Hosting Under 2 Dollars Guide.docx": {
     "title": "Host a Website on AWS for Under $2 a Month",
     "description": "Step-by-step guide to a fast HTTPS site with S3, CloudFront and Route 53, backed by a real AWS bill breakdown.",
     "badge": "NEW",
-    "tags": ["s3", "cloudfront", "route53", "hosting", "cost"]
+    "tags": [
+      "s3",
+      "cloudfront",
+      "route53",
+      "hosting",
+      "cost"
+    ]
   },
   "Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx": {
     "title": "Graduate Jobs in Ireland (Nov 2026)",
-    "description": "Open graduate and entry-level roles across Software, IT, Cloud and SRE, with company, location, closing date and apply links. Links checked 19 Nov 2026.",
-    "badge": "NEW",
-    "tags": ["ireland", "graduate", "entry-level", "jobs"]
+    "description": "Graduate and entry-level roles across Software, IT, Cloud and SRE, with company, location, closing date and apply links. Last checked 19 Nov 2026, so confirm each listing is still open.",
+    "tags": [
+      "ireland",
+      "graduate",
+      "entry-level",
+      "jobs"
+    ]
   },
   "Jobs/The AI Job-Search Playbook for DevOps, SRE .docx": {
     "title": "The AI Job-Search Playbook for DevOps & SRE",
     "description": "7 advanced Claude prompts to uncover hidden roles, bridge skill gaps and land senior tech positions. Upload your resume and paste.",
-    "tags": ["claude", "prompts", "resume", "sre", "career"]
+    "tags": [
+      "claude",
+      "prompts",
+      "resume",
+      "sre",
+      "career"
+    ]
   }
 }

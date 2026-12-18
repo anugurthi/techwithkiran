@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:54:42.251Z",
+  "generated": "2026-12-18T06:58:37.844Z",
   "resources": [
     {
       "id": "Roadmaps/2027 DevOps roadmap.docx",
@@ -9,7 +9,7 @@
       "fileType": "DOCX",
       "fileSize": "983 KB",
       "dateAdded": "2026-12-15",
-      "badge": "POPULAR",
+      "badge": "START HERE",
       "filePath": "./uploads/Roadmaps/2027%20DevOps%20roadmap.docx",
       "tags": [
         "ai agents",
@@ -72,7 +72,7 @@
       "fileType": "PDF",
       "fileSize": "95 KB",
       "dateAdded": "2026-12-15",
-      "badge": "POPULAR",
+      "badge": "",
       "filePath": "./uploads/DevOps/7%20AI%20%2B%20DevOps%20Projects.pdf",
       "tags": [
         "ai",
@@ -87,11 +87,11 @@
       "id": "Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx",
       "title": "Graduate Jobs in Ireland (Nov 2026)",
       "category": "Jobs",
-      "description": "Open graduate and entry-level roles across Software, IT, Cloud and SRE, with company, location, closing date and apply links. Links checked 19 Nov 2026.",
+      "description": "Graduate and entry-level roles across Software, IT, Cloud and SRE, with company, location, closing date and apply links. Last checked 19 Nov 2026, so confirm each listing is still open.",
       "fileType": "XLSX",
       "fileSize": "25 KB",
       "dateAdded": "2026-12-15",
-      "badge": "NEW",
+      "badge": "",
       "filePath": "./uploads/Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx",
       "tags": [
         "ireland",
