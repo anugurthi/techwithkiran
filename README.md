@@ -53,6 +53,20 @@ Files without an entry still show up.
 
 Run it by hand: `node scripts/fetch-jobs.mjs` (add `--dry` to preview without writing).
 
+## Job alerts (Google sign-in)
+
+Optional. Visitors tick a consent box, sign in with Google, and their email and name are added to a Google Sheet that only you can open. No database or server to run. The whole site stays open, and the signup box stays hidden until you finish this setup.
+
+1. **Google Sheet:** create a new Google Sheet. Open **Extensions → Apps Script**, replace the contents of `Code.gs` with `apps-script/Code.gs` from this repo.
+2. **Google Cloud:** at https://console.cloud.google.com create a project, then **APIs & Services → OAuth consent screen** (External, add your app name and email), then **Credentials → Create credentials → OAuth client ID → Web application**. Under *Authorized JavaScript origins* add `https://anugurthi.github.io` (and `http://localhost:8000` for testing). Copy the client ID.
+3. Paste that client ID into `CLIENT_ID` at the top of `Code.gs`.
+4. In Apps Script: **Deploy → New deployment → Web app**. Execute as **Me**, access **Anyone**. Authorise when asked, and copy the web app URL (ends in `/exec`).
+5. In `index.html`, set `GOOGLE_CLIENT_ID` and `ALERTS_ENDPOINT` to those two values, then push.
+
+The script verifies Google's token itself (right client ID, verified email, not expired), so nobody can add an email they don't own. If you change `Code.gs` later, use **Deploy → Manage deployments → Edit → New version**.
+
+Privacy: `privacy.html` explains what is collected. It is a plain-language starter, not legal advice. For EU visitors, keep the consent box, honour deletion requests by removing the row from the Sheet, and only email people who signed up.
+
 ## Run locally
 
 ```bash
