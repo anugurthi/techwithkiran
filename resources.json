@@ -1,17 +1,20 @@
 {
-  "generated": "2026-12-15T07:15:09.415Z",
+  "generated": "2026-12-18T06:54:42.251Z",
   "resources": [
     {
       "id": "Roadmaps/2027 DevOps roadmap.docx",
-      "title": "2027 DevOps Roadmap",
+      "title": "2027 DevOps Roadmap: Running AI Agents in Production",
       "category": "Roadmaps",
-      "description": "",
+      "description": "Why Docker plus Kubernetes is no longer enough, and the skills that get you hired: building agents, shipping them with CI/CD and GitOps, and monitoring cost and failures.",
       "fileType": "DOCX",
       "fileSize": "983 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "badge": "POPULAR",
       "filePath": "./uploads/Roadmaps/2027%20DevOps%20roadmap.docx",
       "tags": [
+        "ai agents",
+        "gitops",
+        "career",
         "2027",
         "devops",
         "roadmap",
@@ -19,63 +22,10 @@
       ]
     },
     {
-      "id": "DevOps/7 AI + DevOps Projects.pdf",
-      "title": "7 AI + DevOps Projects",
-      "category": "DevOps",
-      "description": "",
-      "fileType": "PDF",
-      "fileSize": "95 KB",
-      "dateAdded": "2026-12-15",
-      "badge": "",
-      "filePath": "./uploads/DevOps/7%20AI%20%2B%20DevOps%20Projects.pdf",
-      "tags": [
-        "7",
-        "ai",
-        "devops",
-        "projects"
-      ]
-    },
-    {
-      "id": "AWS/AWS Hosting Under 2 Dollars Guide.docx",
-      "title": "AWS Hosting Under 2 Dollars Guide",
-      "category": "AWS",
-      "description": "",
-      "fileType": "DOCX",
-      "fileSize": "16 KB",
-      "dateAdded": "2026-12-15",
-      "badge": "",
-      "filePath": "./uploads/AWS/AWS%20Hosting%20Under%202%20Dollars%20Guide.docx",
-      "tags": [
-        "aws",
-        "hosting",
-        "under",
-        "2",
-        "dollars",
-        "guide"
-      ]
-    },
-    {
-      "id": "DevOps/Game Part 2.docx",
-      "title": "Game Part 2",
-      "category": "DevOps",
-      "description": "",
-      "fileType": "DOCX",
-      "fileSize": "983 KB",
-      "dateAdded": "2026-12-15",
-      "badge": "",
-      "filePath": "./uploads/DevOps/Game%20Part%202.docx",
-      "tags": [
-        "game",
-        "part",
-        "2",
-        "devops"
-      ]
-    },
-    {
       "id": "DevOps/Games part 1.docx",
-      "title": "Games Part 1",
+      "title": "5 Games to Learn Cloud & DevOps (Part 1)",
       "category": "DevOps",
-      "description": "",
+      "description": "SadServers, Kubernetes Challenges, AWS Escape Room, Google Skills Arcade and flAWS.cloud, with links to each.",
       "fileType": "DOCX",
       "fileSize": "983 KB",
       "dateAdded": "2026-12-15",
@@ -83,52 +33,102 @@
       "filePath": "./uploads/DevOps/Games%20part%201.docx",
       "tags": [
         "games",
+        "learning",
+        "linux",
+        "aws",
+        "kubernetes",
         "part",
         "1",
         "devops"
       ]
     },
     {
+      "id": "DevOps/Game Part 2.docx",
+      "title": "5 Games to Learn Cloud & DevOps (Part 2)",
+      "category": "DevOps",
+      "description": "K8sGames, devops.games, OverTheWire Bandit, Oh My Git! and CodinGame, with links to each.",
+      "fileType": "DOCX",
+      "fileSize": "983 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "",
+      "filePath": "./uploads/DevOps/Game%20Part%202.docx",
+      "tags": [
+        "games",
+        "learning",
+        "git",
+        "linux",
+        "kubernetes",
+        "game",
+        "part",
+        "2",
+        "devops"
+      ]
+    },
+    {
+      "id": "DevOps/7 AI + DevOps Projects.pdf",
+      "title": "7 AI + DevOps Projects",
+      "category": "DevOps",
+      "description": "Seven portfolio projects that mix AI and DevOps, from a Kubernetes troubleshooting agent to a cloud cost detective and an AI Kubernetes upgrader.",
+      "fileType": "PDF",
+      "fileSize": "95 KB",
+      "dateAdded": "2026-12-15",
+      "badge": "POPULAR",
+      "filePath": "./uploads/DevOps/7%20AI%20%2B%20DevOps%20Projects.pdf",
+      "tags": [
+        "ai",
+        "projects",
+        "kubernetes",
+        "portfolio",
+        "7",
+        "devops"
+      ]
+    },
+    {
       "id": "Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx",
-      "title": "Graduate Jobs Ireland Nov2026",
+      "title": "Graduate Jobs in Ireland (Nov 2026)",
       "category": "Jobs",
-      "description": "",
+      "description": "Open graduate and entry-level roles across Software, IT, Cloud and SRE, with company, location, closing date and apply links. Links checked 19 Nov 2026.",
       "fileType": "XLSX",
       "fileSize": "25 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "badge": "NEW",
       "filePath": "./uploads/Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx",
       "tags": [
-        "graduate",
-        "jobs",
         "ireland",
+        "graduate",
+        "entry-level",
+        "jobs",
         "nov2026"
       ]
     },
     {
-      "id": "Checklists/production-readiness-checklist.pdf",
-      "title": "Production Readiness Checklist",
-      "category": "Checklists",
-      "description": "Checklist covering monitoring, backups, security, scaling and rollback before you ship.",
-      "fileType": "PDF",
-      "fileSize": "1 KB",
+      "id": "AWS/AWS Hosting Under 2 Dollars Guide.docx",
+      "title": "Host a Website on AWS for Under $2 a Month",
+      "category": "AWS",
+      "description": "Step-by-step guide to a fast HTTPS site with S3, CloudFront and Route 53, backed by a real AWS bill breakdown.",
+      "fileType": "DOCX",
+      "fileSize": "16 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
-      "filePath": "./uploads/Checklists/production-readiness-checklist.pdf",
+      "badge": "NEW",
+      "filePath": "./uploads/AWS/AWS%20Hosting%20Under%202%20Dollars%20Guide.docx",
       "tags": [
-        "production",
-        "sre",
-        "deployment",
-        "readiness",
-        "checklist",
-        "checklists"
+        "s3",
+        "cloudfront",
+        "route53",
+        "hosting",
+        "cost",
+        "aws",
+        "under",
+        "2",
+        "dollars",
+        "guide"
       ]
     },
     {
       "id": "DevOps/Skills.docx",
-      "title": "Skills",
+      "title": "One Skill = One Project: 6 Ops Skills Companies Hire For",
       "category": "DevOps",
-      "description": "",
+      "description": "Six in-demand Ops skills and the one project that proves each. Pick one, build it end to end, push it to GitHub.",
       "fileType": "DOCX",
       "fileSize": "9 KB",
       "dateAdded": "2026-12-15",
@@ -136,20 +136,29 @@
       "filePath": "./uploads/DevOps/Skills.docx",
       "tags": [
         "skills",
+        "projects",
+        "career",
+        "devsecops",
+        "mlops",
         "devops"
       ]
     },
     {
       "id": "Jobs/The AI Job-Search Playbook for DevOps, SRE .docx",
-      "title": "The AI Job Search Playbook For DevOps, SRE",
+      "title": "The AI Job-Search Playbook for DevOps & SRE",
       "category": "Jobs",
-      "description": "",
+      "description": "7 advanced Claude prompts to uncover hidden roles, bridge skill gaps and land senior tech positions. Upload your resume and paste.",
       "fileType": "DOCX",
       "fileSize": "9 KB",
       "dateAdded": "2026-12-15",
       "badge": "",
       "filePath": "./uploads/Jobs/The%20AI%20Job-Search%20Playbook%20for%20DevOps%2C%20SRE%20.docx",
       "tags": [
+        "claude",
+        "prompts",
+        "resume",
+        "sre",
+        "career",
         "the",
         "ai",
         "job",
@@ -157,7 +166,6 @@
         "playbook",
         "for",
         "devops",
-        "sre",
         "jobs"
       ]
     }
