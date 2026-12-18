@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+4 0 obj
+<< /Length 3604 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 56 40 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 389 40 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.95 0.45 0.05 rg 0 724 595 118 re f
+1 1 1 rg BT /F2 30 Tf 56 784 Td (Kubernetes Debug) Tj ET
+1 1 1 rg BT /F2 30 Tf 56 750 Td (Checklist) Tj ET
+0.1 0.12 0.18 rg BT /F3 12.5 Tf 56 690 Td (Break your own cluster 3 ways. Fix it with 3 commands.) Tj ET
+0.35 0.38 0.45 rg BT /F1 11 Tf 56 669 Td (Anyone can deploy an app that works. Production is what happens when it breaks - this) Tj ET
+0.35 0.38 0.45 rg BT /F1 11 Tf 56 654 Td (checklist makes you practise that on purpose, safely, on your own cluster.) Tj ET
+0.96 0.96 0.97 rg 56 619 483 30 re f
+0.1 0.12 0.18 rg BT /F2 14 Tf 68 628 Td (Setup \(5 minutes\)) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 601 Td (kind or minikube + kubectl   |   Key command: kubectl create deployment web) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 587 Td (--image=nginx) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 571 Td (1.  Create a local cluster: kind create cluster \(or minikube start\).) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 556 Td (2.  Deploy a simple app: kubectl create deployment web --image=nginx) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 541 Td (3.  Confirm it runs: kubectl get pods \(STATUS should be Running\).) Tj ET
+0.96 0.96 0.97 rg 56 508 483 30 re f
+0.1 0.12 0.18 rg BT /F2 14 Tf 68 517 Td (Failure 1: CrashLoopBackOff) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 490 Td (Bad container command   |   Key command: kubectl logs <pod> --previous) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 474 Td (1.  Break it: kubectl set image deployment/web nginx=nginx --record, then patch the) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 459 Td (command to a binary that does not exist.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 444 Td (2.  Watch: kubectl get pods shows CrashLoopBackOff and a growing RESTARTS count.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 429 Td (3.  Diagnose: kubectl logs <pod> --previous shows the crash from the last run.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 414 Td (4.  Fix: remove the bad command and let the rollout recover.) Tj ET
+0.96 0.96 0.97 rg 56 381 483 30 re f
+0.1 0.12 0.18 rg BT /F2 14 Tf 68 390 Td (Failure 2: ImagePullBackOff) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 363 Td (Typo in the image tag   |   Key command: kubectl describe pod <pod>) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 347 Td (1.  Break it: kubectl set image deployment/web nginx=nginx:doesnotexist) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 332 Td (2.  Watch: STATUS flips to ImagePullBackOff / ErrImagePull.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 317 Td (3.  Diagnose: kubectl describe pod <pod> - read the Events at the bottom.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 302 Td (4.  Fix: set the image back to a real tag, e.g. nginx:1.27.) Tj ET
+0.96 0.96 0.97 rg 56 269 483 30 re f
+0.1 0.12 0.18 rg BT /F2 14 Tf 68 278 Td (Failure 3: Pending Forever) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 251 Td (CPU request bigger than your node   |   Key command: kubectl describe pod <pod>) Tj ET
+0.95 0.45 0.05 rg BT /F3 10.5 Tf 68 237 Td (\(Events\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 221 Td (1.  Break it: set resources.requests.cpu to 100 \(100 cores\) on the deployment.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 206 Td (2.  Watch: the new pod stays Pending - no node can schedule it.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 191 Td (3.  Diagnose: describe pod Events say Insufficient cpu in plain English.) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 68 176 Td (4.  Fix: drop the request to something sane, e.g. 100m.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 771 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 56 40 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 389 40 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.85 0.86 0.88 RG 1 w 56 778 m 539 778 l S
+0.1 0.12 0.18 rg BT /F2 14 Tf 56 762 Td (The 3 commands, every time) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 56 744 Td (1. kubectl get pods - what state is it in?   2. kubectl describe pod <name> - read) Tj ET
+0.1 0.12 0.18 rg BT /F1 11 Tf 56 729 Td (Events.   3. kubectl logs <name> --previous - what did it say before it died?) Tj ET
+0.95 0.45 0.05 rg BT /F3 11 Tf 56 708 Td (More free DevOps and Cloud resources: anugurthi.github.io/techwithkiran) Tj ET
+0.95 0.45 0.05 rg BT /F3 11 Tf 56 693 Td (Book a 1:1 or get a free roadmap: topmate.io/kiran_anugurthi) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 8 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [6 0 R 7 0 R] /Count 2 >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+10 0 obj
+<< /Title (Kubernetes Debug Checklist) /Author (Kiran Anugurthi) >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000232 00000 n 
+0000003888 00000 n 
+0000004710 00000 n 
+0000004856 00000 n 
+0000005002 00000 n 
+0000005065 00000 n 
+0000005114 00000 n 
+trailer
+<< /Size 11 /Root 9 0 R /Info 10 0 R >>
+startxref
+5198
+%%EOF

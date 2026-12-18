@@ -110,5 +110,17 @@
       "aiops"
     ],
     "dateAdded": "2026-12-18"
+  },
+  "DevOps/Kubernetes Debug Checklist.pdf": {
+    "title": "Kubernetes Debug Checklist",
+    "description": "Break your own cluster 3 ways (CrashLoopBackOff, ImagePullBackOff, Pending) and fix it with 3 kubectl commands.",
+    "tags": [
+      "kubernetes",
+      "debugging",
+      "kubectl",
+      "checklist",
+      "devops"
+    ],
+    "dateAdded": "2026-12-18"
   }
 }
