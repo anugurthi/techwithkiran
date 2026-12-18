@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T07:38:25.445Z",
+ "updatedAt": "2026-12-18T07:51:02.412Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -120,6 +120,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 15
+   },
    "_key": "gh:intercom"
   },
   {
@@ -200,6 +204,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 1
+   },
    "_key": "gh:okta"
   },
   {
@@ -421,6 +429,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 15
+   },
    "_key": "gh:intercom"
   },
   {
@@ -517,6 +529,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 3
+   },
    "_key": "jobicy",
    "_expires": "2027-01-14T23:59:59.000Z"
   },
@@ -533,6 +549,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 3
+   },
    "_key": "jobicy",
    "_expires": "2027-01-14T23:59:59.000Z"
   },
@@ -549,6 +569,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 3
+   },
    "_key": "jobicy",
    "_expires": "2027-01-14T23:59:59.000Z"
   },
@@ -614,6 +638,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
   },
@@ -630,6 +658,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
   },
@@ -647,6 +679,10 @@
     "devops",
     "software"
    ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
   },
@@ -664,6 +700,10 @@
     "cloud",
     "software"
    ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
   },
@@ -681,6 +721,10 @@
     "software",
     "graduate"
    ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
   },
@@ -697,6 +741,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 3
+   },
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
   },
@@ -761,6 +809,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
   },
@@ -984,6 +1036,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
    "_key": "gh:mongodb"
   },
   {
@@ -1014,6 +1070,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 67
+   },
    "_key": "gh:stripe"
   },
   {
@@ -1029,6 +1089,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 67
+   },
    "_key": "gh:stripe"
   },
   {
@@ -1060,6 +1124,10 @@
     "cloud",
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
    "_key": "gh:mongodb"
   },
   {
@@ -1093,6 +1161,10 @@
     "cloud",
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 15
+   },
    "_key": "gh:intercom"
   },
   {
@@ -1125,6 +1197,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
    "_key": "gh:mongodb"
   },
   {
@@ -1141,6 +1217,10 @@
     "devops",
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
    "_key": "gh:mongodb"
   },
   {
@@ -1156,6 +1236,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
    "_key": "gh:mongodb"
   },
   {
@@ -1171,6 +1255,10 @@
    "categories": [
     "software"
    ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
    "_key": "gh:mongodb"
   }
  ]

@@ -1,0 +1,53 @@
+# Refreshes the Visa Sponsors data from the official DETE employment-permit
+# statistics. DETE publishes monthly, so this runs on the 5th of each month.
+# update_permits.py validates strictly and writes nothing if anything looks off.
+#
+# As in fetch-jobs.yml, the Pages deploy is started explicitly because commits
+# made with GITHUB_TOKEN do not trigger other workflows.
+name: Update permit data
+on:
+  schedule:
+    - cron: '17 6 5 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: update-permits
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: pip install -r scripts/requirements.txt
+      - name: Download, validate and rebuild permit data
+        run: python scripts/update_permits.py
+      - name: Build the compact files used by the site
+        run: node scripts/build-sponsors.mjs
+      - name: Commit if the data changed
+        id: commit
+        run: |
+          git add data/permits
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No permit data changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(permits): refresh DETE permit data"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Deploy to GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${{ github.ref_name }}"

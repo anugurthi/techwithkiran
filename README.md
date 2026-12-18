@@ -1,8 +1,8 @@
 # Tech with Kiran
 
-A small static hub with two sections: **Resources** (free guides, roadmaps and projects) and **Live Jobs** (tech roles in Ireland, refreshed automatically). Built for Instagram Reel traffic. Plain HTML, Tailwind via CDN and vanilla JS, no framework. Hosted on GitHub Pages.
+A small static hub with three sections: **Resources** (free guides, roadmaps and projects), **Live Jobs** (tech roles in Ireland from the last 15 days, refreshed automatically) and **Sponsors** (employers issued Irish work permits, from official data). Built for Instagram Reel traffic. Plain HTML, Tailwind via CDN and vanilla JS, no framework. Hosted on GitHub Pages.
 
-Sections have their own links: `#resources` (default) and `#jobs`.
+Sections have their own links: `#resources` (default), `#jobs` and `#sponsors`.
 
 **Live:** https://anugurthi.github.io/techwithkiran/
 
@@ -53,6 +53,21 @@ Files without an entry still show up.
 
 Run it by hand: `node scripts/fetch-jobs.mjs` (add `--dry` to preview without writing).
 
+## Visa Sponsors
+
+Built from the official employment-permit statistics published by the Department of Enterprise, Tourism and Employment (DETE).
+
+- `scripts/update_permits.py` (Python, needs `openpyxl`) downloads each year's four spreadsheets (companies, sectors, counties, nationalities), merges spelling variants of the same employer, and validates everything against the files' own Grand Totals. If anything looks wrong it writes nothing. Output goes to `data/permits/`.
+- `scripts/build-sponsors.mjs` turns that into two small files the page loads: `summary.json` (first paint, charts) and `sponsors.json` (employer list, loaded only when the tab opens). The raw `companies.json` (3 MB) is never sent to visitors.
+- `.github/workflows/update-permits.yml` runs on the 5th of every month and on manual trigger, commits only if the data changed, then starts the Pages deploy.
+- Run it by hand: `pip install -r scripts/requirements.txt && python scripts/update_permits.py && node scripts/build-sponsors.mjs`.
+- On **Live Jobs**, each job from an employer in the permit data gets a **Visa sponsor** chip, and there is a Visa sponsors filter. Matching is exact on the normalised company name, plus the hand-checked list in `data/sponsor-aliases.json` (for example Fin = Intercom R&D). There is deliberately no fuzzy matching, so "Polar" never matches "Polar Express Refrigerated Logistics". To add a company, confirm its name in `data/permits/sponsors.json` first.
+- The chip means the employer was issued permits in the data. It does not mean they sponsor every role.
+
+## LinkedIn, Indeed and Glassdoor
+
+None of them offers a public jobs or reviews API, and scraping breaks their terms, so the site only links out: the Live Jobs tab has LinkedIn and Indeed searches that follow the current filter, and each job and sponsor row has a Glassdoor "Reviews" link for that company.
+
 ## Job alerts (Google sign-in)
 
 Optional. Visitors tick a consent box, sign in with Google, and their email and name are added to a Google Sheet that only you can open. No database or server to run. The whole site stays open, and the signup box stays hidden until you finish this setup.
@@ -99,11 +114,16 @@ build.js                      scans uploads/ and writes resources.json (no depen
 resources.json                generated index, rebuilt on every deploy
 uploads/                      your files, one subfolder per category
 uploads/meta.json             optional titles, descriptions, tags, featured flag
-scripts/fetch-jobs.mjs        job fetcher (Jobicy + Greenhouse)
+scripts/fetch-jobs.mjs        job fetcher (Jobicy + Greenhouse), tags visa sponsors
+scripts/update_permits.py     downloads and validates the DETE permit statistics
+scripts/build-sponsors.mjs    builds the small files the Sponsors tab loads
+data/permits/                 permit data (generated)
+data/sponsor-aliases.json     hand-checked company name matches
 data/companies.json           Greenhouse boards to read
 data/jobs.json                generated job list (committed by the Action)
 .github/workflows/pages.yml       builds and deploys to GitHub Pages on push to main
 .github/workflows/fetch-jobs.yml  refreshes jobs every 8 hours
+.github/workflows/update-permits.yml  refreshes permit data monthly
 ```
 
 ## Deploy setup (one time)

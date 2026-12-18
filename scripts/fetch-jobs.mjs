@@ -63,6 +63,51 @@ function httpsUrl(v) {
 }
 const isoDate = (v) => { const d = new Date(v); return isNaN(d) ? '' : d.toISOString(); };
 
+/* ---------------- visa-sponsor matching ----------------
+   Matches a job's company against the DETE employment-permit data
+   (data/permits/sponsors.json). EXACT normalised-name matches only, plus the
+   hand-checked aliases in data/sponsor-aliases.json. No fuzzy/prefix matching:
+   "Polar" must never match "Polar Express Refrigerated Logistics". */
+const LEGAL_SUFFIXES = [['designated','activity','company'],['unlimited','company'],['company','limited','by','guarantee'],['public','limited','company'],['limited'],['ltd'],['uc'],['dac'],['plc'],['clg'],['teo'],['teoranta']];
+function mergeKey(raw) {   // JS port of merge_key() in update_permits.py
+  let t = String(raw).normalize('NFKD').toLowerCase().replace(/&/g, ' and ').replace(/[^\p{L}\p{N}_\s]/gu, ' ').split(/\s+/).filter(Boolean);
+  let changed = true;
+  while (changed && t.length) {
+    changed = false;
+    for (const s of LEGAL_SUFFIXES) {
+      const n = s.length;
+      if (t.length > n && s.every((w, i) => t[t.length - n + i] === w)) { t = t.slice(0, -n); changed = true; }
+    }
+  }
+  return t.join(' ');
+}
+let SPONSORS = null;
+function loadSponsors() {
+  const p = path.join(ROOT, 'data', 'permits', 'sponsors.json');
+  if (!fs.existsSync(p)) return null;
+  const d = JSON.parse(fs.readFileSync(p, 'utf8'));
+  const byKey = new Map(d.employers.map(([name, counts]) => [mergeKey(name), counts]));
+  const byName = new Map(d.employers.map(([name, counts]) => [name, counts]));
+  const ap = path.join(ROOT, 'data', 'sponsor-aliases.json');
+  const aliases = fs.existsSync(ap) ? JSON.parse(fs.readFileSync(ap, 'utf8')) : {};
+  const aliasKeys = Object.fromEntries(Object.entries(aliases).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [mergeKey(k), v]));
+  return { years: d.years, byKey, byName, aliasKeys };
+}
+/** {year, permits, previous} for the latest of the last two years with permits, or null. */
+function sponsorInfo(company) {
+  if (!SPONSORS) return null;
+  const key = mergeKey(company);
+  let counts = null;
+  if (SPONSORS.aliasKeys[key]) {
+    counts = new Array(SPONSORS.years.length).fill(0);
+    for (const n of SPONSORS.aliasKeys[key]) (SPONSORS.byName.get(n) || []).forEach((v, i) => { counts[i] += v; });
+  } else counts = SPONSORS.byKey.get(key) || null;
+  if (!counts) return null;
+  const n = counts.length;
+  for (const i of [n - 1, n - 2]) if (counts[i] > 0) return { year: SPONSORS.years[i], permits: counts[i] };
+  return null;
+}
+
 /* ---------------- location rules ---------------- */
 /** True only for the Republic of Ireland. Never matches "Northern Ireland"/Belfast, or Dublin in the US. */
 function inIreland(loc) {
@@ -134,7 +179,8 @@ async function fetchJobicy() {
         source: 'Jobicy',
         applyUrl,
         categories,
-        _key: 'jobicy',
+        sponsor: undefined,
+      _key: 'jobicy',
         _expires: isoDate(j.expiryDate)
       });
     }
@@ -168,6 +214,7 @@ async function fetchGreenhouse(token, name) {
       source: 'Greenhouse',
       applyUrl,
       categories,
+      sponsor: undefined,
       _key: 'gh:' + token
     });
   }
@@ -203,6 +250,15 @@ for (const b of boards) {
   await runSource('gh:' + b.token, 'Greenhouse/' + b.name, () => fetchGreenhouse(b.token, b.name));
   await sleep(250);
 }
+
+/* attach visa-sponsor info (recomputed every run, also for carried-over jobs) */
+SPONSORS = loadSponsors();
+let sponsored = 0;
+for (const j of all) {
+  const s = sponsorInfo(j.company);
+  if (s) { j.sponsor = s; sponsored++; } else delete j.sponsor;
+}
+log(`Visa-sponsor matches: ${sponsored} of ${all.length} jobs`);
 
 /* expire + de-duplicate (Greenhouse beats Jobicy) */
 const now = Date.now();

@@ -1,0 +1,17 @@
+{
+  "_note": "Job-board company name -> exact employer names in the DETE permit data. Hand-checked. Add a line only after confirming the names in data/permits/sponsors.json.",
+  "Stripe": ["Stripe Technology Company Limited", "Stripe Payments Europe Limited", "Stripe Technology Europe Limited"],
+  "Fin": ["Intercom R&D Unlimited Company", "Intercom R&D Unlimited"],
+  "Intercom": ["Intercom R&D Unlimited Company", "Intercom R&D Unlimited"],
+  "Datadog": ["Datadog Ireland Limited"],
+  "Okta": ["Okta Identity Ireland Limited"],
+  "Twilio": ["Twilio Ireland Limited"],
+  "Canonical": ["Canonical Support Services Ireland Limited"],
+  "Consensys": ["ConsenSys Software and Services Ireland DAC"],
+  "Paddle": ["Paddle Payments Limited"],
+  "Dropbox": ["Dropbox International Unlimited Company"],
+  "GitLab": ["GitLab Ireland Limited"],
+  "Coinbase": ["Coinbase Ireland Limited"],
+  "Airbnb": ["Airbnb Ireland Unlimited Company"],
+  "Asana": ["Asana Software Ireland Limited"]
+}

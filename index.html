@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#070B14" />
 <title>Tech with Kiran</title>
-<meta name="description" content="Free DevOps, cloud and AI guides, projects and live tech jobs in Ireland." />
+<meta name="description" content="Free DevOps, cloud and AI guides, live tech jobs in Ireland and the employers that sponsor work permits." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Tech with Kiran" />
-<meta property="og:description" content="Free DevOps, cloud and AI guides, projects and live tech jobs in Ireland." />
+<meta property="og:description" content="Free DevOps, cloud and AI guides, live tech jobs in Ireland and the employers that sponsor work permits." />
 <meta property="og:url" content="https://anugurthi.github.io/techwithkiran/" />
 <meta name="twitter:card" content="summary" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070B14'/%3E%3Cpath d='M9 11l-4 5 4 5M23 11l4 5-4 5M18 9l-4 14' stroke='%2306B6D4' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
@@ -30,13 +30,21 @@
   html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
   body {
     background: #070B14;
-    background-image: radial-gradient(50rem 24rem at 50% -8%, rgba(6,182,212,.08), transparent 65%);
+    background-image:
+      radial-gradient(46rem 22rem at 12% -6%, rgba(6,182,212,.16), transparent 65%),
+      radial-gradient(40rem 20rem at 92% 4%, rgba(139,92,246,.13), transparent 65%);
+    background-attachment: fixed;
     -webkit-tap-highlight-color: transparent;
     overflow-wrap: anywhere;
   }
-  .card { background: #0F172A; border: 1px solid rgba(148,163,184,.16); transition: border-color .2s; }
-  .card:hover { border-color: rgba(6,182,212,.45); }
-  .card-featured { background: linear-gradient(135deg, rgba(6,182,212,.10), #0F172A 55%); border-color: rgba(6,182,212,.4); }
+  .card { background: linear-gradient(160deg, #111c33, #0F172A 60%); border: 1px solid rgba(148,163,184,.16); transition: border-color .2s, transform .2s, box-shadow .2s; }
+  .card:hover { border-color: rgba(6,182,212,.5); box-shadow: 0 8px 28px -14px rgba(6,182,212,.45); }
+  @media (hover: hover) { .lift:hover { transform: translateY(-2px); } }
+  .card-featured { background: linear-gradient(135deg, rgba(6,182,212,.16), rgba(139,92,246,.10) 55%, #0F172A); border-color: rgba(6,182,212,.45); }
+  .hero { background: linear-gradient(135deg, rgba(6,182,212,.14), rgba(139,92,246,.10) 60%, rgba(15,23,42,.6)); border: 1px solid rgba(148,163,184,.18); }
+  .grad-text { background: linear-gradient(90deg, #fff 10%, #67e8f9 55%, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .stat { background: rgba(7,11,20,.55); border: 1px solid rgba(148,163,184,.16); transition: border-color .2s; }
+  .stat:hover { border-color: rgba(6,182,212,.55); }
   :focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; border-radius: 6px; }
   .skip { position: absolute; left: -9999px; top: 0; }
   .skip:focus { left: 8px; top: 8px; z-index: 100; background: #06B6D4; color: #070B14; padding: .6rem 1rem; border-radius: .5rem; font-weight: 700; }
@@ -46,6 +54,7 @@
   .shake { animation: shake .4s; }
   @keyframes pulse2 { 50% { opacity: .45; } }
   .skeleton { animation: pulse2 1.4s ease-in-out infinite; }
+  .bar { background: linear-gradient(90deg, #06B6D4, #8B5CF6); }
   input, button, a { touch-action: manipulation; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 </style>
@@ -58,10 +67,12 @@
 <header class="sticky top-0 z-30 border-b border-slate-800 bg-vault-bg/95" style="-webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); padding-top: env(safe-area-inset-top);">
   <div class="max-w-5xl mx-auto px-4 flex flex-wrap items-center gap-x-4">
     <a href="#resources" class="order-1 flex items-center gap-2 h-14 font-bold text-lg tracking-tight text-white">
-      <svg class="w-6 h-6 text-vault-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+      <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background: linear-gradient(135deg,#06B6D4,#8B5CF6)">
+        <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+      </span>
       Tech with Kiran
     </a>
-    <nav id="tabs" aria-label="Sections" class="order-3 sm:order-2 w-full sm:w-auto sm:ml-4 flex gap-1 pb-2 sm:pb-0"></nav>
+    <nav id="tabs" aria-label="Sections" class="order-3 sm:order-2 w-full sm:w-auto sm:ml-4 flex gap-1 pb-2 sm:pb-0 overflow-x-auto no-scrollbar"></nav>
     <div id="socials" class="order-2 sm:order-3 ml-auto flex items-center"></div>
   </div>
 </header>
@@ -69,18 +80,36 @@
 <main id="main" class="max-w-5xl mx-auto px-4 pb-16" tabindex="-1" style="outline:none">
 
   <!-- ============================ HERO ============================ -->
-  <section class="pt-7 pb-5">
-    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Tech with Kiran</h1>
-    <p class="mt-2 text-slate-300 max-w-xl">Free DevOps, cloud and AI guides, projects and live tech jobs.</p>
+  <section class="hero rounded-3xl mt-5 mb-6 p-5 sm:p-8">
+    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight grad-text">Tech with Kiran</h1>
+    <p class="mt-2 text-slate-200 sm:text-lg max-w-2xl hidden sm:block">Free DevOps, cloud and AI guides, live tech jobs in Ireland, and the employers that sponsor work permits.</p>
+    <div id="stats" class="mt-3 sm:mt-5 grid grid-cols-3 gap-2 sm:gap-3"></div>
   </section>
 
   <!-- ============================ PANELS (built from TABS config) ============================ -->
   <div id="panels"></div>
   <noscript><p class="mt-6 text-slate-300">This site needs JavaScript to show files and jobs. You can also find me on <a class="underline" href="https://www.instagram.com/kiran_anugurthi/">Instagram</a>.</p></noscript>
 
-  <footer class="mt-14 pt-6 border-t border-slate-800 text-sm text-slate-400 flex flex-wrap gap-x-6 gap-y-2 justify-between">
-    <span>© <span id="year"></span> Kiran Anugurthi</span>
-    <span>Remote job listings via <a class="underline hover:text-white" href="https://jobicy.com" target="_blank" rel="noopener noreferrer">Jobicy</a></span>
+  <footer class="mt-14 pt-8 border-t border-slate-800 text-sm text-slate-400">
+    <div class="grid gap-6 sm:grid-cols-3">
+      <div>
+        <p class="font-bold text-white">Tech with Kiran</p>
+        <p class="mt-1">Free resources and live tech jobs for engineers in and moving to Ireland.</p>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-200">Explore</p>
+        <ul id="footLinks" class="mt-1 space-y-1"></ul>
+      </div>
+      <div>
+        <p class="font-semibold text-slate-200">Data sources</p>
+        <ul class="mt-1 space-y-1">
+          <li>Remote jobs via <a class="underline hover:text-white" href="https://jobicy.com" target="_blank" rel="noopener noreferrer">Jobicy</a></li>
+          <li>Employer career boards (Greenhouse)</li>
+          <li>Permit data: <a class="underline hover:text-white" href="https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/statistics/" target="_blank" rel="noopener noreferrer">Dept. of Enterprise, Tourism and Employment</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="mt-6 flex flex-wrap gap-x-4 gap-y-1"><span>© <span id="year"></span> Kiran Anugurthi</span><a class="underline hover:text-white" href="./privacy.html">Privacy</a></p>
   </footer>
 </main>
 
@@ -89,7 +118,7 @@
    1) CONFIG
    ===================================================================== */
 
-// Optional keyword gate for the Resources tab only. Live Jobs is never gated.
+// Optional keyword gate for the Resources tab only. Live Jobs and Visa Sponsors are never gated.
 // NOTE: front-end only. The keyword and file URLs are visible in the page source.
 const REQUIRE_PASSCODE = false;
 const PASSCODE = 'DEVOPS2026';              // case-insensitive
@@ -111,10 +140,11 @@ const SOCIALS = [
 ];
 
 /* To add a section: add one object here and write its init(panelEl) function.
-   The router, tab bar and panel are created for you. */
+   The router, tab bar, footer link and panel are created for you. */
 const TABS = [
-  { id: 'resources', label: 'Resources', init: initResources },
-  { id: 'jobs',      label: 'Live Jobs', init: initJobs }
+  { id: 'resources', label: 'Resources',     icon: '<path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/>',                                          init: initResources },
+  { id: 'jobs',      label: 'Live Jobs',     icon: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>', init: initJobs },
+  { id: 'sponsors',  label: 'Sponsors',      icon: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',            init: initSponsors }
 ];
 
 /* =====================================================================
@@ -127,13 +157,14 @@ function h(tag, attrs = {}, ...kids) {
   const el = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
     if (v == null || v === false) continue;
-    if (k === 'class') el.className = v; else el.setAttribute(k, v === true ? '' : v);
+    if (k === 'class') el.className = v; else if (k === 'style') el.style.cssText = v; else el.setAttribute(k, v === true ? '' : v);
   }
   for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
   return el;
 }
 const safeHttps = (u) => { try { const x = new URL(u); return x.protocol === 'https:' ? x.href : ''; } catch { return ''; } };
 const daysAgo = (iso) => (Date.now() - new Date(iso).getTime()) / 864e5;
+const fmtNum = (n) => Number(n).toLocaleString('en-IE');
 function fmtDate(d) {
   const dt = new Date(/^\d{4}-\d{2}-\d{2}$/.test(d) ? d + 'T00:00:00' : d);
   return isNaN(dt) ? '' : dt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -145,28 +176,61 @@ function rel(iso) {
   if (d < 14) return Math.floor(d) + 'd ago';
   return fmtDate(iso);
 }
+/** fetch JSON once per URL (shared by the hero stats and the tabs). */
+const _json = {};
+const getJson = (u) => _json[u] || (_json[u] = fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).catch((e) => { delete _json[u]; throw e; }));
+
 const PILL_ON  = 'bg-vault-cyan text-vault-bg border-vault-cyan';
 const PILL_OFF = 'bg-vault-card text-slate-200 border-slate-700 hover:border-vault-cyan/60';
 const pillClass = (on) => `shrink-0 min-h-[44px] px-4 rounded-full text-sm font-semibold border transition ${on ? PILL_ON : PILL_OFF}`;
+const svg = (path, cls = 'w-4 h-4') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
 const searchBox = (id, placeholder, label) => `
   <div class="relative">
     <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="${id}" type="search" placeholder="${placeholder}" aria-label="${label}" autocomplete="off" autocapitalize="none" spellcheck="false"
            class="w-full h-12 pl-12 pr-4 rounded-xl bg-vault-card border border-slate-700 focus:border-vault-cyan text-base placeholder:text-slate-400" />
   </div>`;
+const sectionHead = (title, sub) => `<div class="mb-4"><h2 class="text-xl sm:text-2xl font-bold">${title}</h2><p class="mt-0.5 text-sm text-slate-300">${sub}</p></div>`;
+/** Coloured initial for a company, stable per name. */
+function avatar(name) {
+  let n = 0; for (const c of String(name)) n = (n * 31 + c.charCodeAt(0)) % 360;
+  return h('span', { class: 'w-10 h-10 shrink-0 rounded-full flex items-center justify-center font-bold text-sm', style: `background:hsl(${n} 45% 22%);color:hsl(${n} 85% 85%)`, 'aria-hidden': 'true' }, (String(name).trim()[0] || '?').toUpperCase());
+}
+const glassdoorUrl = (company) => 'https://www.glassdoor.ie/Search/results.htm?keyword=' + encodeURIComponent(company);
+const stripLegal = (name) => name.replace(/\b(limited|ltd|unlimited company|designated activity company|dac|plc|uc|clg)\b/gi, '').replace(/\s+/g, ' ').trim();
 
 /* =====================================================================
-   3) SHELL: tab bar, socials, hash router
+   3) SHELL: tab bar, socials, footer, hero stats, hash router
    ===================================================================== */
 function buildShell() {
   $('tabs').innerHTML = TABS.map((t) =>
-    `<a href="#${t.id}" data-tab="${t.id}" class="min-h-[44px] flex items-center px-4 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-vault-card aria-[current=page]:text-vault-cyan aria-[current=page]:bg-vault-card">${esc(t.label)}</a>`
+    `<a href="#${t.id}" data-tab="${t.id}" class="shrink-0 min-h-[44px] flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-vault-card aria-[current=page]:text-vault-cyan aria-[current=page]:bg-vault-card">${svg(t.icon, 'w-4 h-4 hidden sm:block')}${esc(t.label)}</a>`
   ).join('');
+  $('footLinks').innerHTML = TABS.map((t) => `<li><a class="underline hover:text-white" href="#${t.id}">${esc(t.label)}</a></li>`).join('');
   $('panels').append(...TABS.map((t) => h('section', { id: 'panel-' + t.id, 'aria-label': t.label, hidden: true })));
   $('socials').innerHTML = SOCIALS.map((s) =>
     `<a href="${s.href}" target="_blank" rel="noopener noreferrer" aria-label="${s.label}" class="w-11 h-11 flex items-center justify-center rounded-lg text-slate-300 hover:text-vault-cyan">
       <svg class="w-5 h-5" viewBox="0 0 24 24" ${s.stroke ? 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"' : 'fill="currentColor"'} aria-hidden="true">${s.svg}</svg></a>`
   ).join('');
+}
+
+/* Hero stat tiles: live numbers from the same JSON files the tabs use. */
+function countUp(el, to) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || to < 20) { el.textContent = fmtNum(to); return; }
+  const t0 = performance.now(), dur = 700;
+  (function step(t) { const p = Math.min(1, (t - t0) / dur); el.textContent = fmtNum(Math.round(to * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(step); })(t0);
+}
+function buildStats() {
+  const tiles = [
+    { tab: 'resources', label: 'Free resources', load: () => getJson('./resources.json').then((d) => (Array.isArray(d) ? d : d.resources || []).length) },
+    { tab: 'jobs', label: 'Jobs, last 15 days', load: () => getJson('./data/jobs.json').then((d) => (d.jobs || []).filter((j) => j.postedAt && daysAgo(j.postedAt) <= JOB_WINDOW_DAYS).length) },
+    { tab: 'sponsors', label: 'Permit sponsors', load: () => getJson('./data/permits/summary.json').then((d) => d.yearInfo[d.yearInfo.length - 1].employers) }
+  ];
+  $('stats').replaceChildren(...tiles.map((t) => {
+    const num = h('span', { class: 'block text-xl sm:text-3xl font-extrabold text-white' }, '–');
+    t.load().then((n) => countUp(num, n)).catch(() => {});
+    return h('a', { href: '#' + t.tab, class: 'stat rounded-2xl p-3 sm:p-4 block min-h-[44px]' }, num, h('span', { class: 'block text-[11px] sm:text-sm text-slate-300 leading-tight mt-0.5' }, t.label));
+  }));
 }
 
 let firstRoute = true;
@@ -181,7 +245,6 @@ function route() {
   }
   document.title = (tab === TABS[0] ? '' : tab.label + ' · ') + 'Tech with Kiran';
   if (!initialised.has(tab.id)) { initialised.add(tab.id); tab.init($('panel-' + tab.id)); }
-  if (typeof tab.onShow === 'function') tab.onShow();
   if (!firstRoute) window.scrollTo(0, 0);
   firstRoute = false;
 }
@@ -191,6 +254,12 @@ function route() {
    ===================================================================== */
 const PREFERRED_ORDER = ['DevOps', 'AWS', 'Roadmaps', 'Checklists'];
 const R = { all: [], cats: ['All'], q: '', cat: 'All' };
+const FILE_STYLE = {
+  PDF:  'bg-red-500/15 text-red-300 border-red-400/30',
+  DOCX: 'bg-blue-500/15 text-blue-300 border-blue-400/30', DOC: 'bg-blue-500/15 text-blue-300 border-blue-400/30',
+  XLSX: 'bg-emerald-500/15 text-emerald-300 border-emerald-400/30', XLS: 'bg-emerald-500/15 text-emerald-300 border-emerald-400/30', CSV: 'bg-emerald-500/15 text-emerald-300 border-emerald-400/30',
+  PPTX: 'bg-orange-500/15 text-orange-300 border-orange-400/30', PPT: 'bg-orange-500/15 text-orange-300 border-orange-400/30'
+};
 
 function isUnlocked() {
   if (!REQUIRE_PASSCODE) return true;
@@ -199,6 +268,7 @@ function isUnlocked() {
 
 async function initResources(panel) {
   panel.innerHTML = `
+    ${sectionHead('Free resources', 'Guides, roadmaps and projects. Tap Download, no account needed.')}
     <div id="rLock" hidden class="card rounded-2xl p-6 max-w-sm mx-auto text-center">
       <h2 class="text-xl font-bold">Vault locked</h2>
       <p class="mt-1 text-sm text-slate-300">Enter the keyword from the Reel to unlock the files.</p>
@@ -223,7 +293,6 @@ async function initResources(panel) {
       </div>
     </div>`;
 
-  // Keyword gate (Resources only)
   const locked = !isUnlocked();
   $('rLock').hidden = !locked; $('rBody').hidden = locked;
   $('rLockForm').addEventListener('submit', (e) => {
@@ -237,9 +306,7 @@ async function initResources(panel) {
   });
 
   try {
-    const res = await fetch('./resources.json', { cache: 'no-cache' });
-    if (!res.ok) throw new Error(res.status);
-    const data = await res.json();
+    const data = await getJson('./resources.json');
     R.all = Array.isArray(data) ? data : data.resources || [];
   } catch (e) {
     $('rMeta').textContent = 'Could not load the resource list. Please refresh.';
@@ -278,6 +345,7 @@ function previewHref(r) {
 
 function resourceCard(r, featured) {
   const isNew = r.dateAdded && daysAgo(r.dateAdded) <= 14;
+  const type = (r.fileType || 'PDF').toUpperCase();
   const fileName = decodeURIComponent(r.filePath.split('/').pop());
   const tag = (txt, cls) => `<span class="text-[11px] font-semibold tracking-wide px-2 py-0.5 rounded-md border ${cls}">${esc(txt)}</span>`;
   const badges = [
@@ -286,16 +354,20 @@ function resourceCard(r, featured) {
     tag(r.category, 'text-slate-300 border-slate-600')
   ].join('');
   return `
-  <article class="card ${featured ? 'card-featured sm:p-6' : ''} rounded-2xl p-4 flex flex-col ${featured ? 'mb-3' : ''}">
-    <div class="flex flex-wrap gap-1.5">${badges}</div>
-    <h2 class="mt-2 ${featured ? 'text-xl' : 'text-base'} font-bold leading-snug">${esc(r.title)}</h2>
-    ${r.description ? `<p class="mt-1 text-sm text-slate-300 ${featured ? '' : 'clamp2'} flex-1">${esc(r.description)}</p>` : '<div class="flex-1"></div>'}
-    <p class="mt-2 text-xs text-slate-400">${esc(r.fileType || 'PDF')} · ${esc(r.fileSize)}${r.dateAdded ? ' · Added ' + esc(fmtDate(r.dateAdded)) : ''}</p>
+  <article class="card lift ${featured ? 'card-featured sm:p-6 mb-3' : ''} rounded-2xl p-4 flex flex-col">
+    <div class="flex gap-3">
+      <span class="w-11 h-11 shrink-0 rounded-xl border flex items-center justify-center text-[11px] font-extrabold tracking-wide ${FILE_STYLE[type] || 'bg-slate-500/15 text-slate-300 border-slate-400/30'}" aria-hidden="true">${esc(type)}</span>
+      <div class="min-w-0 flex-1">
+        <div class="flex flex-wrap gap-1.5">${badges}</div>
+        <h3 class="mt-1.5 ${featured ? 'text-xl' : 'text-base'} font-bold leading-snug">${esc(r.title)}</h3>
+      </div>
+    </div>
+    ${r.description ? `<p class="mt-2 text-sm text-slate-300 ${featured ? '' : 'clamp2'} flex-1">${esc(r.description)}</p>` : '<div class="flex-1"></div>'}
+    <p class="mt-2 text-xs text-slate-400">${esc(type)} · ${esc(r.fileSize)}${r.dateAdded ? ' · Added ' + esc(fmtDate(r.dateAdded)) : ''}</p>
     <div class="mt-3 flex gap-2">
       <a href="${esc(r.filePath)}" download="${esc(fileName)}"
          class="flex-1 min-h-[44px] rounded-xl bg-vault-cyan text-vault-bg font-bold flex items-center justify-center gap-2 hover:brightness-110">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>
-        Download<span class="sr-only"> ${esc(r.title)}</span>
+        ${svg('<path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/>')}Download<span class="sr-only"> ${esc(r.title)}</span>
       </a>
       <a href="${previewHref(r)}" target="_blank" rel="noopener noreferrer"
          class="min-h-[44px] px-4 rounded-xl border border-slate-600 text-slate-200 font-semibold flex items-center justify-center hover:border-vault-cyan hover:text-vault-cyan">
@@ -332,7 +404,8 @@ const JOB_FILTERS = [
   { id: 'cloud', label: 'Cloud' },
   { id: 'software', label: 'Software' },
   { id: 'graduate', label: 'Graduate' },
-  { id: 'remote', label: 'Remote' }
+  { id: 'remote', label: 'Remote' },
+  { id: 'sponsor', label: 'Visa sponsors' }
 ];
 const PAGE = 20;
 const JOB_WINDOW_DAYS = 15;   // only show jobs posted in the last 15 days
@@ -340,22 +413,24 @@ const J = { all: [], f: 'all', q: '', shown: PAGE, updatedAt: null };
 
 async function initJobs(panel) {
   panel.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-      <p id="jMeta" class="text-sm text-slate-400" aria-live="polite">Loading jobs…</p>
-      <a href="https://applyirishjobs.com" target="_blank" rel="noopener noreferrer" class="min-h-[44px] flex items-center text-sm font-semibold text-vault-cyan hover:underline">More Irish jobs on applyirishjobs.com →</a>
-    </div>
+    ${sectionHead('Live tech jobs in Ireland', `Posted in the last ${JOB_WINDOW_DAYS} days. Refreshed automatically every 8 hours.`)}
     <section id="jAlerts" hidden class="mb-3 rounded-2xl border border-cyan-400/30 bg-cyan-400/5 p-4" aria-labelledby="jAlertsTitle"></section>
     <div id="jWarn" hidden role="status" class="mb-3 rounded-xl border border-amber-400/40 bg-amber-400/10 text-amber-100 text-sm p-3"></div>
     <div class="space-y-3">
       ${searchBox('jSearch', 'Search title, company or location', 'Search jobs')}
       <div id="jPills" class="flex gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Job filters"></div>
     </div>
+    <p id="jMeta" class="mt-3 text-sm text-slate-400" aria-live="polite">Loading jobs…</p>
     <div id="jList" class="mt-3 space-y-2" aria-busy="true"></div>
     <div id="jMore" hidden class="mt-4 text-center"><button id="jMoreBtn" class="min-h-[44px] px-6 rounded-xl border border-vault-cyan/60 text-vault-cyan font-semibold hover:bg-vault-cyan/10">Load more</button></div>
-    <p class="mt-6 text-xs text-slate-400">Remote roles open to Ireland are provided by <a class="underline" href="https://jobicy.com" target="_blank" rel="noopener noreferrer">Jobicy</a>. Other roles come from employer career boards. Listings can close at any time, so check the employer's page before applying.</p>`;
+    <section class="mt-6 card rounded-2xl p-4" aria-labelledby="jSearchMoreTitle">
+      <h3 id="jSearchMoreTitle" class="font-bold">Want more? Search the big boards</h3>
+      <p class="mt-0.5 text-sm text-slate-300">These open the same search on each site (Ireland, last two weeks).</p>
+      <div id="jExternal" class="mt-3 flex flex-wrap gap-2"></div>
+    </section>
+    <p class="mt-4 text-xs text-slate-400">Remote roles open to Ireland are provided by <a class="underline" href="https://jobicy.com" target="_blank" rel="noopener noreferrer">Jobicy</a>. Other roles come from employer career boards. "Visa sponsor" means the employer was issued work permits in the official Irish permit data. It does not guarantee sponsorship for a specific role. Listings can close at any time, so check the employer's page before applying.</p>`;
 
   $('jList').append(...[1, 2, 3, 4].map(() => h('div', { class: 'card rounded-xl h-24 skeleton' })));
-
   $('jSearch').addEventListener('input', (e) => { J.q = e.target.value.trim(); J.shown = PAGE; renderJobs(); });
   $('jPills').addEventListener('click', (e) => { const b = e.target.closest('[data-f]'); if (b) { J.f = b.dataset.f; J.shown = PAGE; renderJobs(); } });
   $('jMoreBtn').addEventListener('click', () => { J.shown += PAGE; renderJobs(); });
@@ -427,9 +502,7 @@ function initAlerts() {
 
 async function loadJobs() {
   try {
-    const res = await fetch('./data/jobs.json', { cache: 'no-cache' });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const data = await res.json();
+    const data = await getJson('./data/jobs.json');
     if (!Array.isArray(data.jobs)) throw new Error('bad format');
     J.all = data.jobs
       .filter((j) => j && j.title && safeHttps(j.applyUrl) && j.postedAt && daysAgo(j.postedAt) <= JOB_WINDOW_DAYS)
@@ -454,6 +527,7 @@ function initJobsRetry() { $('jList').replaceChildren(h('div', { class: 'card ro
 
 function jMatches(j) {
   if (J.f === 'remote') { if (j.workplace !== 'remote') return false; }
+  else if (J.f === 'sponsor') { if (!j.sponsor) return false; }
   else if (J.f !== 'all' && !(j.categories || []).includes(J.f)) return false;
   const q = J.q.toLowerCase();
   if (!q) return true;
@@ -466,35 +540,56 @@ function jobRow(j) {
   const wp = { remote: 'Remote', hybrid: 'Hybrid', 'on-site': 'On-site' }[j.workplace];
   const showWp = wp && !/remote/i.test(j.location || '');
   const bits = [j.company, j.location].filter(Boolean);
-  const chip = (t, cls) => h('span', { class: 'text-[11px] font-semibold px-2 py-0.5 rounded-md border ' + cls }, t);
-  return h('article', { class: 'card rounded-xl p-4 flex flex-col sm:flex-row sm:items-center gap-3' },
-    h('div', { class: 'flex-1 min-w-0' },
-      h('h3', { class: 'font-bold leading-snug' }, j.title),
-      h('p', { class: 'mt-0.5 text-sm text-slate-300' }, bits.join(' · ')),
-      h('p', { class: 'mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400' },
-        j.postedAt && daysAgo(j.postedAt) <= 2 && chip('New', 'text-emerald-200 border-emerald-400/40 bg-emerald-400/10'),
-        (j.categories || []).includes('graduate') && chip('Graduate', 'text-violet-200 border-violet-400/40 bg-violet-400/10'),
-        showWp && chip(wp, 'text-cyan-200 border-cyan-400/40 bg-cyan-400/10'),
-        j.postedAt && h('span', {}, 'Posted ' + rel(j.postedAt)),
-        j.salary && h('span', { class: 'text-slate-200' }, j.salary),
-        h('span', {}, 'via ' + (j.source || 'source'))
+  const chip = (t, cls, title) => h('span', { class: 'text-[11px] font-semibold px-2 py-0.5 rounded-md border ' + cls, title }, t);
+  const sp = j.sponsor;
+  return h('article', { class: 'card lift rounded-xl p-4 flex flex-col sm:flex-row sm:items-center gap-3' },
+    h('div', { class: 'flex gap-3 flex-1 min-w-0' },
+      avatar(j.company || '?'),
+      h('div', { class: 'min-w-0' },
+        h('h3', { class: 'font-bold leading-snug' }, j.title),
+        h('p', { class: 'mt-0.5 text-sm text-slate-300' }, bits.join(' · ')),
+        h('p', { class: 'mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400' },
+          j.postedAt && daysAgo(j.postedAt) <= 2 && chip('New', 'text-emerald-200 border-emerald-400/40 bg-emerald-400/10'),
+          sp && chip('Visa sponsor', 'text-violet-200 border-violet-400/40 bg-violet-400/10', `${j.company} was issued ${sp.permits} employment permit${sp.permits === 1 ? '' : 's'} in ${sp.year} (official DETE data). Not a guarantee for this role.`),
+          (j.categories || []).includes('graduate') && chip('Graduate', 'text-amber-200 border-amber-400/40 bg-amber-400/10'),
+          showWp && chip(wp, 'text-cyan-200 border-cyan-400/40 bg-cyan-400/10'),
+          j.postedAt && h('span', {}, 'Posted ' + rel(j.postedAt)),
+          j.salary && h('span', { class: 'text-slate-200' }, j.salary),
+          h('span', {}, 'via ' + (j.source || 'source')),
+          j.company && h('a', { href: glassdoorUrl(j.company), target: '_blank', rel: 'noopener noreferrer', class: 'underline hover:text-white', 'aria-label': `Reviews of ${j.company} on Glassdoor (opens in a new tab)` }, 'Reviews')
+        ),
+        sp && h('p', { class: 'mt-1 text-xs text-violet-200/90' }, `${sp.permits} work permit${sp.permits === 1 ? '' : 's'} issued in ${sp.year}`)
       )
     ),
     h('a', { href: url, target: '_blank', rel: 'noopener noreferrer nofollow', class: 'sm:w-28 min-h-[44px] rounded-xl bg-vault-cyan text-vault-bg font-bold flex items-center justify-center hover:brightness-110', 'aria-label': `Apply for ${j.title} at ${j.company || 'the company'} (opens in a new tab)` }, 'Apply')
   );
 }
 
+/* LinkedIn / Indeed searches that follow the current filter. Links only: no scraping. */
+function externalLinks() {
+  const kw = J.q || { all: 'software OR devops OR cloud engineer', devops: 'devops OR sre OR "site reliability"', cloud: 'cloud engineer OR aws OR azure',
+    software: 'software engineer', graduate: 'graduate software engineer', remote: 'remote software engineer', sponsor: 'software engineer visa sponsorship' }[J.f];
+  const q = encodeURIComponent(kw);
+  const links = [
+    { label: 'LinkedIn', href: `https://www.linkedin.com/jobs/search/?keywords=${q}&location=Ireland&f_TPR=r1296000${J.f === 'remote' ? '&f_WT=2' : ''}` },
+    { label: 'Indeed', href: `https://ie.indeed.com/jobs?q=${q}&l=Ireland&fromage=14` },
+    { label: 'applyirishjobs.com', href: 'https://applyirishjobs.com' }
+  ];
+  return links.map((l) => h('a', { href: l.href, target: '_blank', rel: 'noopener noreferrer', class: 'min-h-[44px] px-4 rounded-xl border border-slate-600 text-slate-100 font-semibold flex items-center gap-2 hover:border-vault-cyan hover:text-vault-cyan' }, l.label, ' ↗'));
+}
+
 function renderJobs() {
   const list = J.all.filter(jMatches);
   const page = list.slice(0, J.shown);
 
-  const countFor = (id) => J.all.filter((j) => id === 'all' || (id === 'remote' ? j.workplace === 'remote' : (j.categories || []).includes(id))).length;
+  const countFor = (id) => J.all.filter((j) => id === 'all' || (id === 'remote' ? j.workplace === 'remote' : id === 'sponsor' ? !!j.sponsor : (j.categories || []).includes(id))).length;
   $('jPills').replaceChildren(...JOB_FILTERS.map((f) => h('button', { type: 'button', 'data-f': f.id, 'aria-pressed': String(f.id === J.f), class: pillClass(f.id === J.f) }, `${f.label} (${countFor(f.id)})`)));
+  $('jExternal').replaceChildren(...externalLinks());
 
   if (!page.length) {
     $('jList').replaceChildren(h('div', { class: 'card rounded-xl p-6 text-center' },
       h('p', { class: 'font-semibold' }, J.all.length ? 'No jobs match your filters.' : `No jobs posted in the last ${JOB_WINDOW_DAYS} days right now.`),
-      h('p', { class: 'mt-1 text-sm text-slate-300' }, 'Try another filter, or browse applyirishjobs.com for more.')));
+      h('p', { class: 'mt-1 text-sm text-slate-300' }, 'Try another filter, or use the search links below.')));
   } else {
     $('jList').replaceChildren(...page.map(jobRow));
   }
@@ -511,10 +606,123 @@ function renderJobs() {
 }
 
 /* =====================================================================
-   6) BOOT
+   6) VISA SPONSORS TAB  (official DETE employment-permit statistics)
+   data/permits/summary.json (small) + sponsors.json (employer list, lazy)
+   ===================================================================== */
+const S = { summary: null, data: null, year: null, yi: 0, q: '', shown: 20, order: [] };
+const DIM_TITLES = { sector: 'Top sectors', county: 'Top counties', nationality: 'Top nationalities' };
+
+async function initSponsors(panel) {
+  panel.innerHTML = `
+    ${sectionHead('Employers that sponsor Irish work permits', 'Official data: which companies were issued employment permits each year.')}
+    <div class="card rounded-2xl p-4 text-sm text-slate-300">
+      Each year the Irish government publishes how many employment permits every employer was issued. A company on this list has hired from outside the EEA before.
+      <strong class="text-slate-100">It does not mean they are hiring now, or that they will sponsor your role.</strong> Always check the job ad.
+    </div>
+    <div id="sYears" class="mt-4 flex gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Year"></div>
+    <div id="sTiles" class="mt-3 grid grid-cols-2 gap-2 sm:gap-3"></div>
+    <div class="mt-4 space-y-3">${searchBox('sSearch', 'Search an employer, e.g. Google, Stripe, HSE', 'Search employers')}</div>
+    <p id="sMeta" class="mt-3 text-sm text-slate-400" aria-live="polite">Loading…</p>
+    <div id="sList" class="mt-2 space-y-2" aria-busy="true"></div>
+    <div id="sMore" hidden class="mt-4 text-center"><button id="sMoreBtn" class="min-h-[44px] px-6 rounded-xl border border-vault-cyan/60 text-vault-cyan font-semibold hover:bg-vault-cyan/10">Load more</button></div>
+    <h3 class="mt-8 mb-3 text-lg font-bold" id="sChartsTitle"></h3>
+    <div id="sCharts" class="grid gap-3 md:grid-cols-3"></div>
+    <p class="mt-6 text-xs text-slate-400">Source: <a class="underline" href="https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/statistics/" target="_blank" rel="noopener noreferrer">Department of Enterprise, Tourism and Employment, Employment Permit Statistics</a>. Spelling variants of the same employer are merged. The latest year is year to date.</p>`;
+
+  $('sList').append(...[1, 2, 3].map(() => h('div', { class: 'card rounded-xl h-16 skeleton' })));
+  try {
+    S.summary = await getJson('./data/permits/summary.json');
+  } catch (e) {
+    $('sMeta').textContent = '';
+    $('sList').replaceChildren(h('div', { class: 'card rounded-xl p-6 text-center', role: 'alert' }, h('p', { class: 'font-semibold' }, 'Could not load the permit data.'), h('p', { class: 'mt-1 text-sm text-slate-300' }, 'Please refresh and try again.')));
+    return;
+  }
+  const info = S.summary.yearInfo;
+  S.year = info[info.length - 1].year;
+
+  $('sYears').addEventListener('click', (e) => { const b = e.target.closest('[data-y]'); if (b) { S.year = Number(b.dataset.y); S.shown = 20; renderSponsors(); } });
+  $('sSearch').addEventListener('input', (e) => { S.q = e.target.value.trim().toLowerCase(); S.shown = 20; if (S.data) renderSponsorList(); });
+  $('sMoreBtn').addEventListener('click', () => { S.shown += 20; renderSponsorList(); });
+  renderSponsors();
+
+  try {
+    S.data = await getJson('./data/permits/sponsors.json');
+    renderSponsors();
+  } catch (e) {
+    $('sMeta').textContent = '';
+    $('sList').replaceChildren(h('div', { class: 'card rounded-xl p-6 text-center', role: 'alert' }, h('p', { class: 'font-semibold' }, 'Could not load the employer list.'), h('p', { class: 'mt-1 text-sm text-slate-300' }, 'Please refresh and try again.')));
+  }
+}
+
+function yearLabel(y) { const i = S.summary.yearInfo.find((x) => x.year === y); return i.partial ? `${y} (to ${i.throughMonthName})` : String(y); }
+
+function renderSponsors() {
+  const info = S.summary.yearInfo.find((x) => x.year === S.year);
+  $('sYears').replaceChildren(...[...S.summary.yearInfo].reverse().map((y) => h('button', { type: 'button', 'data-y': y.year, 'aria-pressed': String(y.year === S.year), class: pillClass(y.year === S.year) }, yearLabel(y.year))));
+  const tile = (n, label) => h('div', { class: 'stat rounded-2xl p-4' }, h('span', { class: 'block text-2xl sm:text-3xl font-extrabold text-white' }, fmtNum(n)), h('span', { class: 'block text-sm text-slate-300' }, label));
+  $('sTiles').replaceChildren(tile(info.permitsIssued, 'permits issued'), tile(info.employers, 'employers'));
+  $('sChartsTitle').textContent = `Where the ${yearLabel(S.year)} permits went`;
+  $('sCharts').replaceChildren(...['sector', 'county', 'nationality'].map((dim) => {
+    const rows = (S.summary.stats[S.year] || {})[dim] || [];
+    const max = Math.max(1, ...rows.map((r) => r[1]));
+    return h('section', { class: 'card rounded-2xl p-4', 'aria-label': DIM_TITLES[dim] },
+      h('h4', { class: 'font-bold mb-3' }, DIM_TITLES[dim]),
+      h('ul', { class: 'space-y-2.5' }, rows.map(([cat, n]) => h('li', {},
+        h('div', { class: 'flex justify-between gap-3 text-sm' }, h('span', { class: 'min-w-0' }, cat.replace(/^[A-Z] - /, '')), h('span', { class: 'font-semibold text-slate-100 shrink-0' }, fmtNum(n))),
+        h('div', { class: 'mt-1 h-1.5 rounded-full bg-slate-800', role: 'presentation' }, h('div', { class: 'bar h-1.5 rounded-full', style: `width:${Math.max(3, (n / max) * 100)}%` }))
+      ))));
+  }));
+  if (S.data) {
+    S.yi = S.data.years.indexOf(S.year);
+    const emp = S.data.employers;
+    S.order = emp.map((e, i) => i).filter((i) => emp[i][1][S.yi] > 0).sort((a, b) => emp[b][1][S.yi] - emp[a][1][S.yi] || emp[a][0].localeCompare(emp[b][0]));
+    renderSponsorList();
+  }
+}
+
+function sparkline(counts, yi) {
+  const max = Math.max(1, ...counts);
+  return h('span', { class: 'flex items-end justify-end gap-0.5 h-6', role: 'img', 'aria-label': 'Permits per year: ' + counts.join(', ') },
+    counts.map((c, i) => h('span', { class: 'w-1.5 rounded-sm ' + (i === yi ? 'bg-vault-cyan' : 'bg-slate-600'), style: `height:${Math.max(2, (c / max) * 24)}px` })));
+}
+
+function renderSponsorList() {
+  const emp = S.data.employers;
+  const list = S.q ? S.order.filter((i) => emp[i][0].toLowerCase().includes(S.q)) : S.order;
+  const page = list.slice(0, S.shown);
+  const max = Math.max(1, S.order.length ? emp[S.order[0]][1][S.yi] : 1);
+  $('sList').setAttribute('aria-busy', 'false');
+  if (!page.length) {
+    $('sList').replaceChildren(h('div', { class: 'card rounded-xl p-6 text-center' }, h('p', { class: 'font-semibold' }, 'No employer matches that name.'), h('p', { class: 'mt-1 text-sm text-slate-300' }, `Not listed for ${yearLabel(S.year)}. Try another year or spelling.`)));
+  } else {
+    $('sList').replaceChildren(...page.map((i) => {
+      const [name, counts] = emp[i];
+      const n = counts[S.yi];
+      const short = stripLegal(name) || name;
+      return h('article', { class: 'card rounded-xl p-3 sm:p-4 flex items-center gap-3' },
+        avatar(name),
+        h('div', { class: 'min-w-0 flex-1' },
+          h('h4', { class: 'font-semibold leading-snug' }, name),
+          h('div', { class: 'mt-1.5 h-1.5 rounded-full bg-slate-800', role: 'presentation' }, h('div', { class: 'bar h-1.5 rounded-full', style: `width:${Math.max(2, (n / max) * 100)}%` })),
+          h('p', { class: 'mt-1.5 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-400' },
+            h('a', { href: `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(short)}&location=Ireland`, target: '_blank', rel: 'noopener noreferrer', class: 'underline hover:text-white', 'aria-label': `Find jobs at ${name} on LinkedIn (opens in a new tab)` }, 'Find jobs'),
+            h('a', { href: glassdoorUrl(short), target: '_blank', rel: 'noopener noreferrer', class: 'underline hover:text-white', 'aria-label': `Reviews of ${name} on Glassdoor (opens in a new tab)` }, 'Reviews'))),
+        h('div', { class: 'shrink-0 text-right' },
+          h('span', { class: 'block text-xl font-extrabold text-white leading-none' }, fmtNum(n)),
+          h('span', { class: 'block text-[11px] text-slate-400 mb-1' }, n === 1 ? 'permit' : 'permits'),
+          sparkline(counts, S.yi)));
+    }));
+  }
+  $('sMore').hidden = list.length <= S.shown;
+  $('sMeta').textContent = S.q ? `${fmtNum(list.length)} employers match · ${yearLabel(S.year)}` : `Top employers, ${yearLabel(S.year)} · showing ${fmtNum(page.length)} of ${fmtNum(list.length)}`;
+}
+
+/* =====================================================================
+   7) BOOT
    ===================================================================== */
 $('year').textContent = new Date().getFullYear();
 buildShell();
+buildStats();
 window.addEventListener('hashchange', route);
 route();
 </script>
