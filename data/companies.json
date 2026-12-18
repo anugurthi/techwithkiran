@@ -1,0 +1,18 @@
+{
+  "_note": "Greenhouse board tokens. Each one was called and returned live jobs located in Ireland on 2026-12-18. To add one: open https://boards-api.greenhouse.io/v1/boards/<token>/jobs and check it returns jobs.",
+  "greenhouse": [
+    { "token": "stripe", "name": "Stripe" },
+    { "token": "mongodb", "name": "MongoDB" },
+    { "token": "intercom", "name": "Intercom" },
+    { "token": "toast", "name": "Toast" },
+    { "token": "datadog", "name": "Datadog" },
+    { "token": "okta", "name": "Okta" },
+    { "token": "elastic", "name": "Elastic" },
+    { "token": "gitlab", "name": "GitLab" },
+    { "token": "twilio", "name": "Twilio" },
+    { "token": "dropbox", "name": "Dropbox" },
+    { "token": "coinbase", "name": "Coinbase" },
+    { "token": "airbnb", "name": "Airbnb" },
+    { "token": "asana", "name": "Asana" }
+  ]
+}

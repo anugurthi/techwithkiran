@@ -1,0 +1,2682 @@
+{
+ "updatedAt": "2026-12-18T07:09:07.470Z",
+ "sources": {
+  "jobicy": {
+   "label": "Jobicy",
+   "status": "ok",
+   "count": 47
+  },
+  "gh:stripe": {
+   "label": "Greenhouse/Stripe",
+   "status": "ok",
+   "count": 16
+  },
+  "gh:mongodb": {
+   "label": "Greenhouse/MongoDB",
+   "status": "ok",
+   "count": 36
+  },
+  "gh:intercom": {
+   "label": "Greenhouse/Intercom",
+   "status": "ok",
+   "count": 18
+  },
+  "gh:toast": {
+   "label": "Greenhouse/Toast",
+   "status": "ok",
+   "count": 25
+  },
+  "gh:datadog": {
+   "label": "Greenhouse/Datadog",
+   "status": "ok",
+   "count": 1
+  },
+  "gh:okta": {
+   "label": "Greenhouse/Okta",
+   "status": "ok",
+   "count": 7
+  },
+  "gh:elastic": {
+   "label": "Greenhouse/Elastic",
+   "status": "ok",
+   "count": 13
+  },
+  "gh:gitlab": {
+   "label": "Greenhouse/GitLab",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:twilio": {
+   "label": "Greenhouse/Twilio",
+   "status": "ok",
+   "count": 3
+  },
+  "gh:dropbox": {
+   "label": "Greenhouse/Dropbox",
+   "status": "ok",
+   "count": 1
+  },
+  "gh:coinbase": {
+   "label": "Greenhouse/Coinbase",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:airbnb": {
+   "label": "Greenhouse/Airbnb",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:asana": {
+   "label": "Greenhouse/Asana",
+   "status": "ok",
+   "count": 1
+  }
+ },
+ "jobs": [
+  {
+   "id": "jobicy-162979",
+   "title": "Platform Engineer - Compute",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-18T02:30:41.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-18T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-150687",
+   "title": "Engineering Manager - EU",
+   "company": "Ashby",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-18T02:28:25.000Z",
+   "salary": "EUR 110k–185k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/150687-engineering-manager-eu",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-18T23:59:59.000Z"
+  },
+  {
+   "id": "gh-intercom-8497763",
+   "title": "Senior Principal Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-17T11:26:59.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8497763",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "jobicy-169589",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
+   "company": "Grafana Labs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-17T11:05:51.000Z",
+   "salary": "EUR 121k–151k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/169589-staff-machine-learning-engineer-ai-models-grafana-ai-ml-ireland-remote",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-162679",
+   "title": "Senior Systems Administrator",
+   "company": "Consensys",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-17T02:44:19.000Z",
+   "salary": "USD 139k–202k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-17T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-153227",
+   "title": "Senior Backend Engineer (Boosters)",
+   "company": "Playson",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-17T02:41:48.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/153227-senior-backend-engineer-boosters",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-17T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-146058",
+   "title": "Senior Software Engineer (Game Engine)",
+   "company": "Playson",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-17T02:41:31.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/146058-senior-software-engineer-game-engine",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-17T23:59:59.000Z"
+  },
+  {
+   "id": "gh-okta-8487716",
+   "title": "Senior Software Engineer",
+   "company": "Okta",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-16T13:35:09.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487716",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:okta"
+  },
+  {
+   "id": "jobicy-169480",
+   "title": "Site Reliability Engineer",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T10:48:02.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-15T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-169475",
+   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T10:47:36.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-15T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-164670",
+   "title": "Developer Advocate",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T03:00:42.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/164670-developer-advocate-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-162303",
+   "title": "Senior Security Platform Engineer - Secure Delivery",
+   "company": "Ashby",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T02:57:15.000Z",
+   "salary": "EUR 108k–145k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/162303-senior-security-platform-engineer-secure-delivery",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-162299",
+   "title": "Senior DevSecOps Engineer",
+   "company": "Ashby",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T02:56:53.000Z",
+   "salary": "EUR 108k–145k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/162299-senior-devsecops-engineer",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-162296",
+   "title": "Application Security Engineer - Agents platform",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T02:56:48.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/162296-application-security-engineer-agents-platform",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-155391",
+   "title": "Site Reliability Engineer",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T02:56:14.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-155389",
+   "title": "Platform Engineer, Managed Postgres",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T02:56:13.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-155385",
+   "title": "AI Platform Engineer",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T02:56:11.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-16T23:59:59.000Z"
+  },
+  {
+   "id": "gh-elastic-8487295",
+   "title": "Principal Software Engineer - Search Infra - Elasticsearch",
+   "company": "Elastic",
+   "location": "Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
+   "workplace": "",
+   "postedAt": "2026-12-15T13:49:06.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "jobicy-149060",
+   "title": "Offensive Security Engineer",
+   "company": "Sporty Group",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-15T03:22:16.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/149060-offensive-security-engineer",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-15T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-153130",
+   "title": "Staff DevOps Engineer (Platform)",
+   "company": "Phantom",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-15T03:22:05.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/153130-staff-devops-engineer-platform",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-15T23:59:59.000Z"
+  },
+  {
+   "id": "gh-intercom-8485156",
+   "title": "Senior Engineering Manager",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-14T15:52:55.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8485156",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-toast-8484650",
+   "title": "Senior Software Engineer - Fintech",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-14T10:52:08.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8484650",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "jobicy-168891",
+   "title": "Software Engineer - AI Tooling Infrastructure",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-14T08:26:54.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-168883",
+   "title": "Software Engineer - Turso",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-14T08:26:00.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168883-software-engineer-turso",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-168868",
+   "title": "Field Technical Lead – Data Center Deployments",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-14T04:58:31.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168868-field-technical-lead-data-center-deployments-3",
+   "categories": [
+    "cloud"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-168865",
+   "title": "Detection & Response Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-14T04:58:04.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168865-detection-response-engineer-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161933",
+   "title": "Frontend Software Engineer",
+   "company": "Wayflyer",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-14T03:22:46.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161933-frontend-software-engineer",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-14T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161930",
+   "title": "Full Stack Software Engineer",
+   "company": "Wayflyer",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-14T03:22:44.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161930-full-stack-software-engineer-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-14T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161926",
+   "title": "Backend Software Engineer",
+   "company": "Wayflyer",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-14T03:22:18.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161926-backend-software-engineer-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-14T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-168742",
+   "title": "Head of Security Engineering",
+   "company": "Solidgate",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T10:39:56.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168742-head-of-security-engineering-2",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-12T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161693",
+   "title": "FinOps Data Engineer",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:32:35.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161693-finops-data-engineer",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161687",
+   "title": "Senior Engineering Manager, Consumer / New Verticals",
+   "company": "Flex",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:32:27.000Z",
+   "salary": "USD 200k–300k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161687-senior-engineering-manager-consumer-new-verticals",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161669",
+   "title": "Engineering Manager - MLOps & Analytics",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:32:16.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161665",
+   "title": "Engineering Manager - App Stores",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:32:11.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161665-engineering-manager-app-stores",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161660",
+   "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:32:06.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161660-embedded-desktop-linux-systems-engineer-optimisation-2",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161678",
+   "title": "Linux Cryptography and Security Engineer",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:32:00.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161675",
+   "title": "Junior Ubuntu Software Engineer",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:31:58.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
+   "categories": [
+    "software",
+    "graduate"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161641",
+   "title": "Staff Software Engineer (L4)",
+   "company": "Twilio",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:31:48.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161641-staff-software-engineer-l4",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161588",
+   "title": "Senior Backend Engineer",
+   "company": "Fever",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:30:46.000Z",
+   "salary": "EUR 50k–75k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161588-senior-backend-engineer-15",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161525",
+   "title": "Staff Backend Engineer - Platform (f/m/d)",
+   "company": "Apaleo",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:29:43.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161525-staff-backend-engineer-platform-f-m-d",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-155099",
+   "title": "Engineering Manager (Subscriptions)",
+   "company": "Paddle",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:28:23.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/155099-engineering-manager-subscriptions",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-150364",
+   "title": "Software Engineer - Python - Container Images",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-13T03:28:12.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-13T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-168703",
+   "title": "Data Center Design Lead, EMEA",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-12T18:34:58.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168703-data-center-design-lead-emea",
+   "categories": [
+    "cloud"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-11T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161365",
+   "title": "Senior Ruby Engineer - Remote Europe",
+   "company": "Reedsy",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-12T03:47:57.000Z",
+   "salary": "EUR 70k–120k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161365-senior-ruby-engineer-remote-europe",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-12T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161371",
+   "title": "Senior Frontend Engineer - Remote Europe",
+   "company": "Reedsy",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-12T03:47:44.000Z",
+   "salary": "EUR 70k–100k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161371-senior-frontend-engineer-remote-europe",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-12T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161358",
+   "title": "Senior Software Engineer (Node/Vue/TypeScript) - Remote Europe",
+   "company": "Reedsy",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-12T03:47:30.000Z",
+   "salary": "EUR 70k–120k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161358-senior-software-engineer-node-vue-typescript-remote-europe",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-12T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-161264",
+   "title": "Senior Backend Engineer | Feeld",
+   "company": "GT",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-12T03:47:09.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/161264-senior-backend-engineer-feeld",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-12T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-155050",
+   "title": "Product Engineering",
+   "company": "Polar",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-12T03:45:31.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/155050-product-engineering",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-12T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-155048",
+   "title": "Platform Engineering",
+   "company": "Polar",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-12T03:45:28.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/155048-platform-engineering",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-12T23:59:59.000Z"
+  },
+  {
+   "id": "gh-toast-8476672",
+   "title": "Software Engineer II, Instant Deposit",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-11T16:57:47.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8476672",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-elastic-8476465",
+   "title": "Senior Software Engineer - Search Engineering - Elasticsearch",
+   "company": "Elastic",
+   "location": "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
+   "workplace": "",
+   "postedAt": "2026-12-11T14:53:31.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "jobicy-168504",
+   "title": "Software Engineer",
+   "company": "Carrot",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-11T12:45:46.000Z",
+   "salary": "USD 98k–120k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168504-software-engineer-19",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-10T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-168493",
+   "title": "Internal Developer Experience Engineer",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-11T12:37:18.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168493-internal-developer-experience-engineer",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-10T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-168467",
+   "title": "Mid/Senior Backend Engineer (Banking)",
+   "company": "Solidgate",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-11T08:27:19.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-10T23:59:59.000Z"
+  },
+  {
+   "id": "gh-toast-8472679",
+   "title": "Backend Software Engineer II, Funds Management",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-10T12:08:45.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8472679",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-mongodb-8083689",
+   "title": "Staff Engineer",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-09T16:24:39.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8083689",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-elastic-8468827",
+   "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
+   "company": "Elastic",
+   "location": "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
+   "workplace": "",
+   "postedAt": "2026-12-09T14:41:31.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-stripe-8405750",
+   "title": "Engineering Manager - Risk Engineering",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-09T10:47:40.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8405750",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-stripe-8419657",
+   "title": "Software Engineer, Differentiated Onboarding",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-08T17:54:24.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8419657",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-elastic-8418952",
+   "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-07T12:59:37.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8418952&gh_jid=8418952",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-mongodb-8447084",
+   "title": "Associate Solutions Architect",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-04T18:38:38.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8447084",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-toast-8446475",
+   "title": "Senior Software Engineer, Application Infrastructure",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-04T14:08:30.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8446475",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-intercom-8446044",
+   "title": "Senior Application Security Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-04T13:37:17.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8446044",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-elastic-8441086",
+   "title": "Senior Engineering Manager - Platform Infrastructure",
+   "company": "Elastic",
+   "location": "Greece; Ireland; Israel; Poland; Portugal; Spain; United Kingdom",
+   "workplace": "",
+   "postedAt": "2026-12-03T21:23:16.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-mongodb-8435738",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-03T12:22:59.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8435738",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8371679",
+   "title": "Software Engineer 3, Database Integration and Observability",
+   "company": "MongoDB",
+   "location": "Cork, Ireland; Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-03T12:11:06.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8371679",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8435741",
+   "title": "Software Engineer 3, Billing Platform",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-03T09:59:27.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8435741",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8438101",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-03T08:46:15.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8438101",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-elastic-8438485",
+   "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-02T18:00:24.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438485&gh_jid=8438485",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-mongodb-8419377",
+   "title": "Solutions Architect - Dutch Speaking",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-02T10:29:05.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8419377",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-toast-8405555",
+   "title": "Engineering Manager- Team Suite",
+   "company": "Toast",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-01T16:24:09.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8405555",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-mongodb-8394208",
+   "title": "Director, Identity & Access Management Engineering",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-01T12:01:42.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8394208",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-toast-8429804",
+   "title": "Software Engineer II - International, Payments",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-30T16:01:43.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8429804",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-elastic-8423008",
+   "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-28T19:29:18.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-mongodb-8412394",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-27T17:58:51.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8412394",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-intercom-8420946",
+   "title": "Senior AV Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland; London, England",
+   "workplace": "",
+   "postedAt": "2026-11-27T17:16:25.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8420946",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-twilio-8393933",
+   "title": "Staff Data Engineer",
+   "company": "Twilio",
+   "location": "Remote - Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-11-26T07:20:26.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:twilio"
+  },
+  {
+   "id": "gh-mongodb-8414057",
+   "title": "Software Engineer 3, Identity and Access Management",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-25T15:48:46.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8414057",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8414731",
+   "title": "Manager, Engineering",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-25T15:48:17.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8414731",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-stripe-8396176",
+   "title": "Solutions Architect, Platforms",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-25T14:07:24.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8396176",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-intercom-8412253",
+   "title": "Technical Support Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-24T18:41:15.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8412253",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-toast-8411824",
+   "title": "Senior Software Engineer- International",
+   "company": "Toast",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-23T17:20:33.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8411824",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-toast-8411809",
+   "title": "Senior Software Engineer-Timekeeping",
+   "company": "Toast",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-23T17:12:32.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8411809",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-mongodb-8403312",
+   "title": "Software Engineer 3 , Cloud Payments",
+   "company": "MongoDB",
+   "location": "Cork, Ireland; Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-23T11:44:42.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8403312",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-stripe-8407180",
+   "title": "Engineering Manager - Developer Tooling",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-22T20:55:37.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8407180",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-okta-8360107",
+   "title": "Senior Engineer, Core Service Interfaces (Auth0)",
+   "company": "Okta",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-22T08:57:24.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8360107",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:okta"
+  },
+  {
+   "id": "gh-elastic-8407513",
+   "title": "Principal Software Engineer - Vector Search - Elasticsearch",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-20T23:18:23.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8407513&gh_jid=8407513",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-elastic-8406166",
+   "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-20T17:15:23.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8406166&gh_jid=8406166",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-mongodb-8403318",
+   "title": "Senior Software Engineer, Cloud Payments",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-20T14:31:11.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8403318",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8401912",
+   "title": "Senior Solutions Architect - Application Modernisation",
+   "company": "MongoDB",
+   "location": "Cork, Ireland; Dublin; London",
+   "workplace": "",
+   "postedAt": "2026-11-20T12:42:14.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-datadog-8393631",
+   "title": "Director, Technical Support Engineering, Premier - EMEA",
+   "company": "Datadog",
+   "location": "Dublin, Ireland; Paris, France",
+   "workplace": "",
+   "postedAt": "2026-11-18T15:28:55.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.datadoghq.com/detail/8393631/?gh_jid=8393631",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:datadog"
+  },
+  {
+   "id": "gh-mongodb-8349265",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "location": "Dublin; Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-18T14:38:36.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8349265",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-toast-8399016",
+   "title": "Senior Software Engineer, International Payments",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-18T14:02:26.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8399016",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-mongodb-8349256",
+   "title": "Software Engineer 3, Enterprise Advanced",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-18T09:51:35.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8349256",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8349259",
+   "title": "Software Engineer 3, Kubernetes",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-17T14:43:51.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8349259",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8366599",
+   "title": "Senior Site Reliability Engineer, Agent Engine",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-13T16:23:24.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8366599",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-dropbox-8356939",
+   "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+   "company": "Dropbox",
+   "location": "Remote - Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-11-12T17:56:47.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:dropbox"
+  },
+  {
+   "id": "gh-toast-8382757",
+   "title": "Senior Software Engineer – Distributed Systems & Networking",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-12T12:52:24.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8382757",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-elastic-8378135",
+   "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-11T11:40:15.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8378135&gh_jid=8378135",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-elastic-8378079",
+   "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-11T11:30:52.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-toast-8358864",
+   "title": "Manager II, Software Engineering",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-11T10:11:09.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8358864",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-toast-8367009",
+   "title": "Staff Software Engineer, IQ Grow",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-09T17:40:05.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8367009",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-okta-8353207",
+   "title": "Senior Manager, Site Reliability Engineering",
+   "company": "Okta",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-09T15:15:57.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8353207",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:okta"
+  },
+  {
+   "id": "gh-toast-8318623",
+   "title": "Senior Software Engineer - Reporting",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-09T13:52:23.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8318623",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-mongodb-8278921",
+   "title": "Staff Site Reliability Engineer, InfraSec",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-06T21:23:14.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8278921",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8278897",
+   "title": "Senior Site Reliability Engineer, InfraSec",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-06T21:08:29.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8278897",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8337438",
+   "title": "Software Engineer 3, Kubernetes Platform",
+   "company": "MongoDB",
+   "location": "Cork, Ireland; Dublin; Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-06T17:31:27.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8337438",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8349239",
+   "title": "Senior Software Engineer, Cluster to Cluster Synchronization, Migration Tooling",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-06T13:59:03.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8349239",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-stripe-8336699",
+   "title": "Solutions Architect Manager, Startups & SMB",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-05T11:19:51.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8336699",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-toast-8267686",
+   "title": "Senior Software Engineer - Infrastructure",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-05T10:48:47.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8267686",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-okta-8184826",
+   "title": "Senior Site Reliability Engineer",
+   "company": "Okta",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-11-04T13:46:28.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:okta"
+  },
+  {
+   "id": "gh-stripe-8315954",
+   "title": "Full-Stack Software Engineer, Communication Tools",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-03T15:12:00.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8315954",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-toast-8248798",
+   "title": "Senior Software Engineer-International Mid-Market",
+   "company": "Toast",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-02T14:01:54.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8248798",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-stripe-8261010",
+   "title": "Staff Backend Engineer, Supportability Decisions",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-11-02T09:51:12.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8261010",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-mongodb-8334108",
+   "title": "Senior Manager, Engineering",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-30T14:57:58.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8334108",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-toast-8333416",
+   "title": "Android Software Engineer",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-29T09:32:12.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-toast-8267171",
+   "title": "Senior Engineering Manager - AI Foundations Team",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-29T09:15:29.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8267171",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-mongodb-8267099",
+   "title": "2027 - Summer Software Engineer Intern, Dublin",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-10-23T12:36:49.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
+   "categories": [
+    "software",
+    "graduate"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8286403",
+   "title": "Software Engineer 3, Query Optimization",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-23T11:37:23.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8286403",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8300245",
+   "title": "Senior Software Engineer, Query",
+   "company": "MongoDB",
+   "location": "Cork, Ireland; Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-21T07:16:02.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8300245",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-stripe-8267102",
+   "title": "Integration Engineer",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-10-20T14:18:32.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267102",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-okta-8300397",
+   "title": "Sustainability Data, Reporting & Automation Sr Data Analyst",
+   "company": "Okta",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-20T11:55:06.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8300397",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:okta"
+  },
+  {
+   "id": "gh-toast-8245420",
+   "title": "Staff Software Engineer- International",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-16T09:37:54.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8245420",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-elastic-8283713",
+   "title": "Senior Developer Advocate",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-15T02:04:33.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8283713&gh_jid=8283713",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-mongodb-8245668",
+   "title": "Technical Services Engineer",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-14T12:58:08.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8245668",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-stripe-8274582",
+   "title": "Staff Software Engineer - Stripe Tax",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-10-12T19:46:02.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8274582",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-stripe-8257892",
+   "title": "Security Engineer, New Grad",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-10-07T08:45:47.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8257892",
+   "categories": [
+    "cloud",
+    "software",
+    "graduate"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-mongodb-8207806",
+   "title": "Solutions Architect - French or Spanish Speaking",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-10-07T08:05:34.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8207806",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8249278",
+   "title": "Software Engineer 3, Server Programmability",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-05T14:14:57.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8249278",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-toast-8243136",
+   "title": "Staff Software Engineer, Infrastructure",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-02T15:08:45.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8243136",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-toast-8210638",
+   "title": "Senior Infrastructure Engineer, Compute & Storage Platform",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-10-02T14:46:16.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8210638",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-stripe-8175656",
+   "title": "Software Engineer, Security Business Enablement",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-09-30T15:40:42.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8175656",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-twilio-8240288",
+   "title": "Staff Software Engineer (L4)",
+   "company": "Twilio",
+   "location": "Remote - Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-09-29T20:59:49.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:twilio"
+  },
+  {
+   "id": "gh-elastic-8232037",
+   "title": "Site Reliability Engineer - Platform Reliability",
+   "company": "Elastic",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-09-24T21:25:16.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:elastic"
+  },
+  {
+   "id": "gh-toast-8185551",
+   "title": "Staff Software Engineer - Toast Connect",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-09-21T05:59:46.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8185551",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-stripe-8174984",
+   "title": "Security Engineer, ACE",
+   "company": "Stripe",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-09-18T14:43:59.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8174984",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-stripe-8174963",
+   "title": "Staff Security Engineer, Abuse Control",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-09-17T15:40:18.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8174963",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-toast-8190711",
+   "title": "Senior Software Engineer-Timekeeping",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-09-10T14:59:21.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8190711",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-stripe-8130881",
+   "title": "Software Engineer, New Grad",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-08-31T23:07:03.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130881",
+   "categories": [
+    "software",
+    "graduate"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-stripe-8097801",
+   "title": "Software Engineer, Intern (Summer or Winter)",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-08-17T13:46:14.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8097801",
+   "categories": [
+    "software",
+    "graduate"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-twilio-8108771",
+   "title": "Software Engineer (DevOps Observability)",
+   "company": "Twilio",
+   "location": "Remote - Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-08-05T15:42:36.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:twilio"
+  },
+  {
+   "id": "gh-toast-8068781",
+   "title": "Staff Software Engineer - Data Platform",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-07-30T08:27:19.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8068781",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-okta-8087739",
+   "title": "Staff Product Security Engineer, PSIRT",
+   "company": "Okta",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-07-29T19:02:16.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:okta"
+  },
+  {
+   "id": "gh-stripe-8076626",
+   "title": "Software Engineer, Stripe Tax",
+   "company": "Stripe",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-07-23T14:35:40.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8076626",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "gh-mongodb-8055471",
+   "title": "Senior Software Engineer, Query Execution",
+   "company": "MongoDB",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-07-14T08:36:39.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8055471",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-intercom-8028029",
+   "title": "Senior Cloud Security Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-06-26T16:00:38.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8028029",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-asana-8027399",
+   "title": "Solutions Architect",
+   "company": "Asana",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-06-24T21:30:25.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.asana.com/jobs/apply/8027399?gh_jid=8027399",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:asana"
+  },
+  {
+   "id": "gh-mongodb-7957589",
+   "title": "Manager, Site Reliability Engineering - Storage Layer Service",
+   "company": "MongoDB",
+   "location": "Cork",
+   "workplace": "",
+   "postedAt": "2026-05-26T13:43:54.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7957589",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-intercom-7820671",
+   "title": "Staff AI Infrastructure Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-04-17T10:55:05.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7820671",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-mongodb-7818635",
+   "title": "Manager, Site Reliability Engineering - Storage Layer Service",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-04-15T15:35:04.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7818635",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-intercom-7784684",
+   "title": "Senior Engineering Manager, AI Models Infrastructure",
+   "company": "Fin",
+   "location": "Dublin, Ireland; London, England",
+   "workplace": "",
+   "postedAt": "2026-04-07T11:01:40.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7784684",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-toast-7731560",
+   "title": "Staff Software Engineer-Scheduling",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-03-19T10:13:40.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=7731560",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
+   "id": "gh-mongodb-7613695",
+   "title": "Software Engineer 2",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-02-17T17:23:07.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7613695",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-okta-7560775",
+   "title": "Staff Software Engineer, Delegated Administration (Auth0)",
+   "company": "Okta",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-02-13T17:26:21.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=7560775",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:okta"
+  },
+  {
+   "id": "gh-intercom-7594453",
+   "title": "Senior Solutions Architect",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-02-12T13:48:34.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7594453",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-mongodb-7588895",
+   "title": "Senior Software Engineer, Atlas Clusters",
+   "company": "MongoDB",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-02-05T14:14:26.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7588895",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-intercom-7556413",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland; London, England",
+   "workplace": "",
+   "postedAt": "2026-01-26T09:22:25.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7556413",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-7411373",
+   "title": "Director of ML Science",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2025-11-20T18:05:49.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7411373",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-7393950",
+   "title": "Principal Product Engineer, AI",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2025-11-13T14:41:58.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393950",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-6654793",
+   "title": "Principal Machine Learning Scientist",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2025-02-22T09:11:09.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6654793",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-6531495",
+   "title": "Staff Machine Learning Scientist",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2025-01-11T07:13:00.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6531495",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-6386428",
+   "title": "Staff Product Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2024-11-10T00:16:20.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386428",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-6386426",
+   "title": "Principal Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2024-11-10T00:13:17.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386426",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-6276021",
+   "title": "Staff Product Engineer, AI",
+   "company": "Fin",
+   "location": "Dublin, Ireland; London, England",
+   "workplace": "",
+   "postedAt": "2024-09-27T16:23:38.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6276021",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  },
+  {
+   "id": "gh-intercom-6096533",
+   "title": "Senior Product Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2024-07-06T22:22:17.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6096533",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:intercom"
+  }
+ ]
+}

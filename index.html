@@ -4,8 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#070B14" />
-<title>Kiran Anugurthi · Digital Resource Vault</title>
-<meta name="description" content="Free DevOps, cloud and AI guides, projects and job lists by Kiran Anugurthi." />
+<title>Tech with Kiran</title>
+<meta name="description" content="Free DevOps, cloud and AI guides, projects and live tech jobs in Ireland. No signup." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070B14'/%3E%3Cpath d='M9 11l-4 5 4 5M23 11l4 5-4 5M18 9l-4 14' stroke='%2306B6D4' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
 <!-- Tailwind via CDN (zero build step) -->
 <script src="https://cdn.tailwindcss.com"></script>
@@ -14,346 +15,428 @@
     theme: {
       extend: {
         colors: { vault: { bg: '#070B14', card: '#0F172A', cyan: '#06B6D4' } },
-        fontFamily: {
-          mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace']
-        }
+        fontFamily: { mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'] }
       }
     }
   };
 </script>
 
 <style>
-  html { -webkit-text-size-adjust: 100%; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
   body {
     background: #070B14;
-    background-image:
-      radial-gradient(60rem 30rem at 50% -10%, rgba(6,182,212,.14), transparent 60%),
-      linear-gradient(rgba(6,182,212,.035) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(6,182,212,.035) 1px, transparent 1px);
-    background-size: auto, 44px 44px, 44px 44px;
+    background-image: radial-gradient(50rem 24rem at 50% -8%, rgba(6,182,212,.08), transparent 65%);
     -webkit-tap-highlight-color: transparent;
+    overflow-wrap: anywhere;
   }
-  /* Glassmorphic card */
-  .glass {
-    background: linear-gradient(145deg, rgba(15,23,42,.85), rgba(15,23,42,.55));
-    border: 1px solid rgba(148,163,184,.14);
-    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-    transition: border-color .25s, box-shadow .25s, transform .25s;
-  }
-  .glass:hover { border-color: rgba(6,182,212,.55); box-shadow: 0 0 28px -6px rgba(6,182,212,.45); }
-  .glow-text { text-shadow: 0 0 22px rgba(6,182,212,.55); }
-  .btn-glow { box-shadow: 0 0 20px -4px rgba(6,182,212,.65); }
-  /* Pulsing status dot */
-  @keyframes pulseDot { 0% { box-shadow: 0 0 0 0 rgba(34,211,238,.7);} 70% { box-shadow: 0 0 0 9px rgba(34,211,238,0);} 100% { box-shadow: 0 0 0 0 rgba(34,211,238,0);} }
-  .pulse-dot { animation: pulseDot 1.8s infinite; }
-  /* Card entrance + lock shake */
-  @keyframes rise { from { opacity: 0; transform: translateY(10px);} to { opacity: 1; transform: none;} }
-  .rise { animation: rise .4s ease both; }
-  @keyframes shake { 20%,60% { transform: translateX(-7px);} 40%,80% { transform: translateX(7px);} }
-  .shake { animation: shake .4s; }
-  /* Scrollable pills without scrollbar */
+  .card { background: #0F172A; border: 1px solid rgba(148,163,184,.16); transition: border-color .2s; }
+  .card:hover { border-color: rgba(6,182,212,.45); }
+  .card-featured { background: linear-gradient(135deg, rgba(6,182,212,.10), #0F172A 55%); border-color: rgba(6,182,212,.4); }
+  :focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; border-radius: 6px; }
+  .skip { position: absolute; left: -9999px; top: 0; }
+  .skip:focus { left: 8px; top: 8px; z-index: 100; background: #06B6D4; color: #070B14; padding: .6rem 1rem; border-radius: .5rem; font-weight: 700; }
   .no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
+  .clamp2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  @keyframes shake { 20%,60% { transform: translateX(-6px);} 40%,80% { transform: translateX(6px);} }
+  .shake { animation: shake .4s; }
+  @keyframes pulse2 { 50% { opacity: .45; } }
+  .skeleton { animation: pulse2 1.4s ease-in-out infinite; }
   input, button, a { touch-action: manipulation; }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 </style>
 </head>
 
-<body class="text-white font-sans antialiased min-h-screen">
+<body class="text-slate-100 font-sans antialiased min-h-screen">
+<a href="#main" class="skip" id="skipLink">Skip to content</a>
 
-<!-- ============================================================
-     VAULT LOCKED SCREEN (shown only when REQUIRE_PASSCODE = true)
-     ============================================================ -->
-<section id="lockScreen" class="hidden fixed inset-0 z-50 bg-vault-bg flex items-center justify-center p-5">
-  <div id="lockBox" class="glass rounded-3xl w-full max-w-sm p-7 text-center">
-    <div class="mx-auto w-16 h-16 rounded-2xl bg-vault-cyan/10 border border-vault-cyan/40 flex items-center justify-center btn-glow">
-      <svg class="w-8 h-8 text-vault-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-    </div>
-    <p class="mt-5 font-mono text-xs tracking-[.3em] text-red-400">ACCESS RESTRICTED</p>
-    <h1 class="mt-1 text-2xl font-bold tracking-wide glow-text">VAULT LOCKED</h1>
-    <p class="mt-2 text-sm text-slate-400">Enter the secret keyword from the Reel to unlock the files.</p>
-    <form id="lockForm" class="mt-6 space-y-3" autocomplete="off">
-      <input id="passInput" type="password" inputmode="text" autocapitalize="characters" autocorrect="off" spellcheck="false"
-             placeholder="ENTER KEYWORD" aria-label="Secret keyword"
-             class="w-full h-14 rounded-xl bg-vault-bg/80 border border-slate-700 focus:border-vault-cyan focus:outline-none text-center font-mono tracking-[.25em] text-lg placeholder:text-slate-600 placeholder:tracking-widest" />
-      <p id="lockError" class="hidden text-sm text-red-400 font-mono">&gt; ACCESS DENIED. Try again.</p>
-      <button type="submit" class="w-full h-14 rounded-xl bg-vault-cyan text-vault-bg font-bold tracking-widest btn-glow active:scale-[.98] transition">UNLOCK VAULT</button>
-    </form>
-  </div>
-</section>
-
-<!-- ============================================================
-     MAIN VAULT
-     ============================================================ -->
-<main id="vault" class="hidden max-w-5xl mx-auto px-4 pb-16" style="padding-top: max(1.25rem, env(safe-area-inset-top));">
-
-  <!-- Header & creator strip -->
-  <header class="text-center pt-3">
-    <div class="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/5 px-3.5 py-1.5 font-mono text-[11px] tracking-[.2em] text-cyan-300">
-      <span class="pulse-dot w-2 h-2 rounded-full bg-emerald-400"></span>
-      SYSTEM STATUS: ONLINE
-    </div>
-
-    <h1 class="mt-5 text-3xl sm:text-5xl font-extrabold tracking-tight glow-text">
-      Kiran's Digital Resource <span class="text-vault-cyan">Vault</span>
-    </h1>
-    <p class="mt-3 text-slate-400 text-sm sm:text-base max-w-md mx-auto">
-      Free DevOps, cloud and AI guides, projects and job lists. No signup. Just download.
-    </p>
-
-    <a href="https://www.instagram.com/kiran_anugurthi/" target="_blank" rel="noopener noreferrer"
-       class="mt-5 inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl bg-vault-cyan text-vault-bg font-bold btn-glow active:scale-[.98] transition">
-      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-      Follow on Instagram
+<!-- ============================ TOP BAR ============================ -->
+<header class="sticky top-0 z-30 border-b border-slate-800 bg-vault-bg/95" style="-webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); padding-top: env(safe-area-inset-top);">
+  <div class="max-w-5xl mx-auto px-4 flex flex-wrap items-center gap-x-4">
+    <a href="#resources" class="order-1 flex items-center gap-2 h-14 font-bold text-lg tracking-tight text-white">
+      <svg class="w-6 h-6 text-vault-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+      Tech with Kiran
     </a>
-    <div class="mt-3 flex items-center justify-center gap-3">
-      <a href="https://www.linkedin.com/in/anugurthi/" target="_blank" rel="noopener noreferrer"
-         class="h-11 px-4 rounded-xl border border-slate-700 text-slate-300 text-sm font-semibold flex items-center gap-2 hover:border-vault-cyan/60 active:scale-95 transition">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4z"/></svg>
-        LinkedIn
-      </a>
-      <a href="https://github.com/anugurthi" target="_blank" rel="noopener noreferrer"
-         class="h-11 px-4 rounded-xl border border-slate-700 text-slate-300 text-sm font-semibold flex items-center gap-2 hover:border-vault-cyan/60 active:scale-95 transition">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
-        GitHub
-      </a>
-    </div>
-  </header>
+    <nav id="tabs" aria-label="Sections" class="order-3 sm:order-2 w-full sm:w-auto sm:ml-4 flex gap-1 pb-2 sm:pb-0"></nav>
+    <div id="socials" class="order-2 sm:order-3 ml-auto flex items-center"></div>
+  </div>
+</header>
 
-  <!-- Search + category pills -->
-  <section class="mt-9 sticky top-0 z-20 -mx-4 px-4 py-3 bg-vault-bg/85" style="-webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);">
-    <div class="relative">
-      <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="searchInput" type="search" placeholder="Search title, topic or tag..." aria-label="Search resources"
-             autocomplete="off" autocapitalize="none" spellcheck="false"
-             class="w-full h-14 pl-12 pr-4 rounded-xl bg-vault-card/80 border border-slate-700/70 focus:border-vault-cyan focus:outline-none text-base placeholder:text-slate-500" />
-    </div>
-    <div id="pills" class="mt-3 flex gap-2 overflow-x-auto no-scrollbar" role="tablist" aria-label="Categories"></div>
+<main id="main" class="max-w-5xl mx-auto px-4 pb-16" tabindex="-1" style="outline:none">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="pt-7 pb-5">
+    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Tech with Kiran</h1>
+    <p class="mt-2 text-slate-300 max-w-xl">Free DevOps, cloud and AI guides, projects and live tech jobs. No signup.</p>
   </section>
 
-  <!-- Result meta -->
-  <p id="resultMeta" class="mt-3 mb-4 font-mono text-xs tracking-wider text-slate-500" aria-live="polite"></p>
+  <!-- ============================ PANELS (built from TABS config) ============================ -->
+  <div id="panels"></div>
 
-  <!-- Resource grid (rendered from RESOURCES array) -->
-  <section id="grid" class="grid gap-4 sm:grid-cols-2"></section>
-
-  <!-- Empty state -->
-  <div id="emptyState" class="hidden text-center py-16">
-    <p class="font-mono text-vault-cyan tracking-widest">&gt; NO FILES MATCH QUERY</p>
-    <p class="mt-2 text-slate-400 text-sm">Try another keyword or reset the filter.</p>
-    <button id="resetBtn" class="mt-5 h-12 px-6 rounded-xl border border-vault-cyan/50 text-vault-cyan font-semibold active:scale-[.98]">Reset filters</button>
-  </div>
-
-  <footer class="mt-14 text-center font-mono text-[11px] tracking-widest text-slate-600">
-    © <span id="year"></span> KIRAN ANUGURTHI · ALL FILES FREE TO USE
+  <footer class="mt-14 pt-6 border-t border-slate-800 text-sm text-slate-400 flex flex-wrap gap-x-6 gap-y-2 justify-between">
+    <span>© <span id="year"></span> Kiran Anugurthi</span>
+    <span>Remote job listings via <a class="underline hover:text-white" href="https://jobicy.com" target="_blank" rel="noopener noreferrer">Jobicy</a></span>
   </footer>
 </main>
 
 <script>
 /* =====================================================================
-   1) CONFIG  ·  edit these two things
+   1) CONFIG
    ===================================================================== */
 
-// Set to true to require a secret keyword before the vault opens.
-// NOTE: this is a front-end "speed bump", not real security. Anyone who
-// views the page source can read the keyword and the PDF URLs.
+// Optional keyword gate for the Resources tab only. Live Jobs is never gated.
+// NOTE: front-end only. The keyword and file URLs are visible in the page source.
 const REQUIRE_PASSCODE = false;
 const PASSCODE = 'DEVOPS2026';              // case-insensitive
 const STORAGE_KEY = 'vault_unlocked_v1';    // bump the suffix to re-lock everyone
 
-/* =====================================================================
-   2) RESOURCES  ·  loaded automatically from resources.json
-   resources.json is generated by `node build.js`, which scans /uploads.
-   To add a file: drop a PDF into /uploads/<Category>/ and push. That's it.
-   ===================================================================== */
-let RESOURCES = [];
-let CATEGORIES = ['All'];
-const PREFERRED_ORDER = ['DevOps', 'AWS', 'Roadmaps', 'Checklists'];
+const SOCIALS = [
+  { label: 'Instagram', href: 'https://www.instagram.com/kiran_anugurthi/',
+    svg: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>', stroke: true },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/anugurthi/',
+    svg: '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4z"/>' },
+  { label: 'GitHub', href: 'https://github.com/anugurthi',
+    svg: '<path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/>' }
+];
 
-async function loadResources() {
-  try {
-    const res = await fetch('./resources.json', { cache: 'no-cache' });
-    if (!res.ok) throw new Error(res.status);
-    const data = await res.json();
-    RESOURCES = Array.isArray(data) ? data : data.resources || [];
-  } catch (e) {
-    RESOURCES = [];
-    $('resultMeta').textContent = '> VAULT INDEX UNAVAILABLE. Run: node build.js';
+/* To add a section: add one object here and write its init(panelEl) function.
+   The router, tab bar and panel are created for you. */
+const TABS = [
+  { id: 'resources', label: 'Resources', init: initResources },
+  { id: 'jobs',      label: 'Live Jobs', init: initJobs }
+];
+
+/* =====================================================================
+   2) SHARED HELPERS
+   ===================================================================== */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+/** Build DOM safely: text goes in as text, never as HTML. */
+function h(tag, attrs = {}, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v; else el.setAttribute(k, v === true ? '' : v);
   }
-  // Category pills are built from the folders that actually contain files.
-  const found = [...new Set(RESOURCES.map((r) => r.category))];
-  const ordered = [
-    ...PREFERRED_ORDER.filter((c) => found.includes(c)),
-    ...found.filter((c) => !PREFERRED_ORDER.includes(c)).sort()
-  ];
-  CATEGORIES = ['All', ...ordered];
+  for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  return el;
+}
+const safeHttps = (u) => { try { const x = new URL(u); return x.protocol === 'https:' ? x.href : ''; } catch { return ''; } };
+const daysAgo = (iso) => (Date.now() - new Date(iso).getTime()) / 864e5;
+function fmtDate(d) {
+  const dt = new Date(/^\d{4}-\d{2}-\d{2}$/.test(d) ? d + 'T00:00:00' : d);
+  return isNaN(dt) ? '' : dt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+}
+function rel(iso) {
+  const d = daysAgo(iso);
+  if (isNaN(d)) return '';
+  if (d < 1) { const hrs = Math.max(1, Math.round(d * 24)); return hrs <= 1 ? 'Today' : hrs + 'h ago'; }
+  if (d < 14) return Math.floor(d) + 'd ago';
+  return fmtDate(iso);
+}
+const PILL_ON  = 'bg-vault-cyan text-vault-bg border-vault-cyan';
+const PILL_OFF = 'bg-vault-card text-slate-200 border-slate-700 hover:border-vault-cyan/60';
+const pillClass = (on) => `shrink-0 min-h-[44px] px-4 rounded-full text-sm font-semibold border transition ${on ? PILL_ON : PILL_OFF}`;
+const searchBox = (id, placeholder, label) => `
+  <div class="relative">
+    <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="${id}" type="search" placeholder="${placeholder}" aria-label="${label}" autocomplete="off" autocapitalize="none" spellcheck="false"
+           class="w-full h-12 pl-12 pr-4 rounded-xl bg-vault-card border border-slate-700 focus:border-vault-cyan text-base placeholder:text-slate-400" />
+  </div>`;
+
+/* =====================================================================
+   3) SHELL: tab bar, socials, hash router
+   ===================================================================== */
+function buildShell() {
+  $('tabs').innerHTML = TABS.map((t) =>
+    `<a href="#${t.id}" data-tab="${t.id}" class="min-h-[44px] flex items-center px-4 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-vault-card aria-[current=page]:text-vault-cyan aria-[current=page]:bg-vault-card">${esc(t.label)}</a>`
+  ).join('');
+  $('panels').append(...TABS.map((t) => h('section', { id: 'panel-' + t.id, 'aria-label': t.label, hidden: true })));
+  $('socials').innerHTML = SOCIALS.map((s) =>
+    `<a href="${s.href}" target="_blank" rel="noopener noreferrer" aria-label="${s.label}" class="w-11 h-11 flex items-center justify-center rounded-lg text-slate-300 hover:text-vault-cyan">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" ${s.stroke ? 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"' : 'fill="currentColor"'} aria-hidden="true">${s.svg}</svg></a>`
+  ).join('');
+}
+
+let firstRoute = true;
+const initialised = new Set();
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const tab = TABS.find((t) => t.id === id) || TABS[0];
+  for (const t of TABS) {
+    $('panel-' + t.id).hidden = t.id !== tab.id;
+    const a = document.querySelector(`[data-tab="${t.id}"]`);
+    if (t.id === tab.id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  }
+  document.title = (tab === TABS[0] ? '' : tab.label + ' · ') + 'Tech with Kiran';
+  if (!initialised.has(tab.id)) { initialised.add(tab.id); tab.init($('panel-' + tab.id)); }
+  if (typeof tab.onShow === 'function') tab.onShow();
+  if (!firstRoute) window.scrollTo(0, 0);
+  firstRoute = false;
 }
 
 /* =====================================================================
-   3) APP LOGIC
+   4) RESOURCES TAB
    ===================================================================== */
-const $ = (id) => document.getElementById(id);
-const state = { q: '', category: 'All' };
+const PREFERRED_ORDER = ['DevOps', 'AWS', 'Roadmaps', 'Checklists'];
+const R = { all: [], cats: ['All'], q: '', cat: 'All' };
 
-/* Escape text before injecting into HTML (keeps JSON edits safe) */
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
-
-/* ---------- Passcode gate ---------- */
 function isUnlocked() {
   if (!REQUIRE_PASSCODE) return true;
   try { return localStorage.getItem(STORAGE_KEY) === '1'; } catch (e) { return false; }
 }
-function openVault() {
-  $('lockScreen').classList.add('hidden');
-  $('vault').classList.remove('hidden');
-  document.body.style.overflow = '';
-}
-function showLock() {
-  $('vault').classList.add('hidden');
-  $('lockScreen').classList.remove('hidden');
-  document.body.style.overflow = 'hidden';
-}
-$('lockForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const val = $('passInput').value.trim().toUpperCase();
-  if (val === PASSCODE.toUpperCase()) {
-    try { localStorage.setItem(STORAGE_KEY, '1'); } catch (err) { /* private mode: still opens this visit */ }
-    openVault();
-  } else {
-    $('lockError').classList.remove('hidden');
-    const box = $('lockBox');
-    box.classList.remove('shake'); void box.offsetWidth; box.classList.add('shake');
-    $('passInput').value = '';
-  }
-});
 
-/* ---------- Deep linking: ?q=kubernetes&category=AWS ---------- */
-function readUrlParams() {
+async function initResources(panel) {
+  panel.innerHTML = `
+    <div id="rLock" hidden class="card rounded-2xl p-6 max-w-sm mx-auto text-center">
+      <h2 class="text-xl font-bold">Vault locked</h2>
+      <p class="mt-1 text-sm text-slate-300">Enter the keyword from the Reel to unlock the files.</p>
+      <form id="rLockForm" class="mt-4 space-y-3" autocomplete="off">
+        <input id="rPass" type="password" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-label="Secret keyword" placeholder="KEYWORD"
+               class="w-full h-12 rounded-xl bg-vault-bg border border-slate-700 focus:border-vault-cyan text-center font-mono tracking-widest" />
+        <p id="rLockErr" hidden class="text-sm text-red-300" role="alert">Wrong keyword. Try again.</p>
+        <button class="w-full h-12 rounded-xl bg-vault-cyan text-vault-bg font-bold">Unlock</button>
+      </form>
+    </div>
+    <div id="rBody">
+      <div class="space-y-3">
+        ${searchBox('rSearch', 'Search title, topic or tag', 'Search resources')}
+        <div id="rPills" class="flex gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Categories"></div>
+      </div>
+      <p id="rMeta" class="mt-3 mb-3 text-sm text-slate-400" aria-live="polite"></p>
+      <div id="rFeatured"></div>
+      <div id="rGrid" class="grid gap-3 sm:grid-cols-2"></div>
+      <div id="rEmpty" hidden class="text-center py-12">
+        <p class="font-semibold">No files match your search.</p>
+        <button id="rReset" class="mt-4 min-h-[44px] px-5 rounded-xl border border-vault-cyan/60 text-vault-cyan font-semibold">Reset filters</button>
+      </div>
+    </div>`;
+
+  // Keyword gate (Resources only)
+  const locked = !isUnlocked();
+  $('rLock').hidden = !locked; $('rBody').hidden = locked;
+  $('rLockForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if ($('rPass').value.trim().toUpperCase() === PASSCODE.toUpperCase()) {
+      try { localStorage.setItem(STORAGE_KEY, '1'); } catch (err) {}
+      $('rLock').hidden = true; $('rBody').hidden = false;
+    } else {
+      $('rLockErr').hidden = false; const b = $('rLock'); b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake'); $('rPass').value = '';
+    }
+  });
+
+  try {
+    const res = await fetch('./resources.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    R.all = Array.isArray(data) ? data : data.resources || [];
+  } catch (e) {
+    $('rMeta').textContent = 'Could not load the resource list. Please refresh.';
+    return;
+  }
+  const found = [...new Set(R.all.map((r) => r.category))];
+  R.cats = ['All', ...PREFERRED_ORDER.filter((c) => found.includes(c)), ...found.filter((c) => !PREFERRED_ORDER.includes(c)).sort()];
+
+  // Deep links: ?q=kubernetes&category=AWS
   const p = new URLSearchParams(location.search);
-  const q = p.get('q');
-  const cat = p.get('category');
-  if (q) state.q = q.trim();
-  if (cat) {
-    const match = CATEGORIES.find((c) => c.toLowerCase() === cat.trim().toLowerCase());
-    if (match) state.category = match;
-  }
-  $('searchInput').value = state.q;
-}
-function syncUrl() {
-  const p = new URLSearchParams();
-  if (state.q) p.set('q', state.q);
-  if (state.category !== 'All') p.set('category', state.category);
-  const qs = p.toString();
-  try { history.replaceState(null, '', qs ? '?' + qs : location.pathname); } catch (e) {}
+  if (p.get('q')) R.q = p.get('q').trim();
+  const want = (p.get('category') || '').trim().toLowerCase();
+  R.cat = R.cats.find((c) => c.toLowerCase() === want) || 'All';
+  $('rSearch').value = R.q;
+
+  $('rSearch').addEventListener('input', (e) => { R.q = e.target.value.trim(); renderResources(); });
+  $('rPills').addEventListener('click', (e) => { const b = e.target.closest('[data-cat]'); if (b) { R.cat = b.dataset.cat; renderResources(); } });
+  $('rReset').addEventListener('click', () => { R.q = ''; R.cat = 'All'; $('rSearch').value = ''; renderResources(); });
+  renderResources();
 }
 
-/* ---------- Rendering ---------- */
-function renderPills() {
-  $('pills').innerHTML = CATEGORIES.map((c) => {
-    const active = c === state.category;
-    return `<button role="tab" aria-selected="${active}" data-cat="${esc(c)}"
-      class="shrink-0 h-11 px-5 rounded-full text-sm font-semibold border transition active:scale-95 ${
-        active ? 'bg-vault-cyan text-vault-bg border-vault-cyan btn-glow'
-               : 'bg-vault-card/70 text-slate-300 border-slate-700 hover:border-vault-cyan/60'}">${esc(c)}</button>`;
-  }).join('');
+function rMatches(r) {
+  if (R.cat !== 'All' && r.category !== R.cat) return false;
+  const q = R.q.toLowerCase();
+  if (!q) return true;
+  const hay = [r.title, r.description, r.category, ...(r.tags || [])].join(' ').toLowerCase();
+  return q.split(/\s+/).every((w) => hay.includes(w));
 }
 
-function badgeHtml(b) {
-  if (!b) return '';
-  const u = b.toUpperCase();
-  const style = u === 'POPULAR' ? 'text-amber-300 border-amber-400/40 bg-amber-400/10'
-              : u === 'START HERE' ? 'text-cyan-300 border-cyan-400/50 bg-cyan-400/10'
-              : 'text-emerald-300 border-emerald-400/40 bg-emerald-400/10';
-  return `<span class="font-mono text-[10px] tracking-widest px-2 py-1 rounded-md border ${style}">${esc(b)}</span>`;
-}
-
-function fmtDate(d) {
-  const dt = new Date(d + 'T00:00:00');
-  return isNaN(dt) ? esc(d) : dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-}
-
-/* PDFs open directly. Office files open in Microsoft's online viewer
-   (works once the site is live on a public URL, not on localhost). */
 function previewHref(r) {
   const t = (r.fileType || 'PDF').toUpperCase();
-  if (['DOCX','DOC','XLSX','XLS','PPTX','PPT'].includes(t)) {
-    const abs = new URL(r.filePath, location.href).href;
-    return 'https://view.officeapps.live.com/op/view.aspx?src=' + encodeURIComponent(abs);
-  }
+  if (['DOCX', 'DOC', 'XLSX', 'XLS', 'PPTX', 'PPT'].includes(t))   // Office files: Microsoft online viewer (public URL only)
+    return 'https://view.officeapps.live.com/op/view.aspx?src=' + encodeURIComponent(new URL(r.filePath, location.href).href);
   return esc(r.filePath);
 }
 
-function cardHtml(r, i) {
-  // Classification code is based on the item's position in the master list, so it stays stable while filtering.
-  const code = 'DOC-' + String(RESOURCES.indexOf(r) + 1).padStart(2, '0');
+function resourceCard(r, featured) {
+  const isNew = r.dateAdded && daysAgo(r.dateAdded) <= 14;
   const fileName = decodeURIComponent(r.filePath.split('/').pop());
+  const tag = (txt, cls) => `<span class="text-[11px] font-semibold tracking-wide px-2 py-0.5 rounded-md border ${cls}">${esc(txt)}</span>`;
+  const badges = [
+    featured ? tag('START HERE', 'text-cyan-200 border-cyan-400/50 bg-cyan-400/10') : '',
+    isNew ? tag('NEW', 'text-emerald-200 border-emerald-400/40 bg-emerald-400/10') : '',
+    tag(r.category, 'text-slate-300 border-slate-600')
+  ].join('');
   return `
-  <article class="glass rise rounded-2xl p-5 flex flex-col" style="animation-delay:${Math.min(i, 8) * 60}ms">
-    <div class="flex items-center justify-between gap-2">
-      <span class="font-mono text-xs tracking-[.2em] text-vault-cyan">${code}</span>
-      <div class="flex items-center gap-2">
-        ${badgeHtml(r.badge)}
-        <span class="font-mono text-[10px] tracking-widest px-2 py-1 rounded-md border border-slate-600/60 text-slate-400">${esc(r.category.toUpperCase())}</span>
-      </div>
-    </div>
-    <h2 class="mt-3 text-lg font-bold leading-snug">${esc(r.title)}</h2>
-    <p class="mt-2 text-sm text-slate-400 leading-relaxed flex-1">${esc(r.description || '')}</p>
-    <div class="mt-4 flex items-center gap-4 font-mono text-[11px] text-slate-500">
-      <span>${esc(r.fileType || 'PDF')} · ${esc(r.fileSize)}</span>
-      <span>Added ${fmtDate(r.dateAdded)}</span>
-    </div>
-    <div class="mt-4 grid grid-cols-2 gap-3">
-      <a href="${previewHref(r)}" target="_blank" rel="noopener noreferrer"
-         class="h-12 rounded-xl border border-vault-cyan/50 text-vault-cyan font-semibold flex items-center justify-center gap-2 active:scale-[.97] transition hover:bg-vault-cyan/10">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
-        Preview
-      </a>
+  <article class="card ${featured ? 'card-featured sm:p-6' : ''} rounded-2xl p-4 flex flex-col ${featured ? 'mb-3' : ''}">
+    <div class="flex flex-wrap gap-1.5">${badges}</div>
+    <h2 class="mt-2 ${featured ? 'text-xl' : 'text-base'} font-bold leading-snug">${esc(r.title)}</h2>
+    ${r.description ? `<p class="mt-1 text-sm text-slate-300 ${featured ? '' : 'clamp2'} flex-1">${esc(r.description)}</p>` : '<div class="flex-1"></div>'}
+    <p class="mt-2 text-xs text-slate-400">${esc(r.fileType || 'PDF')} · ${esc(r.fileSize)}${r.dateAdded ? ' · Added ' + esc(fmtDate(r.dateAdded)) : ''}</p>
+    <div class="mt-3 flex gap-2">
       <a href="${esc(r.filePath)}" download="${esc(fileName)}"
-         class="h-12 rounded-xl bg-vault-cyan text-vault-bg font-bold flex items-center justify-center gap-2 btn-glow active:scale-[.97] transition">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>
-        Download
+         class="flex-1 min-h-[44px] rounded-xl bg-vault-cyan text-vault-bg font-bold flex items-center justify-center gap-2 hover:brightness-110">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>
+        Download<span class="sr-only"> ${esc(r.title)}</span>
+      </a>
+      <a href="${previewHref(r)}" target="_blank" rel="noopener noreferrer"
+         class="min-h-[44px] px-4 rounded-xl border border-slate-600 text-slate-200 font-semibold flex items-center justify-center hover:border-vault-cyan hover:text-vault-cyan">
+        Preview<span class="sr-only"> ${esc(r.title)} in a new tab</span>
       </a>
     </div>
   </article>`;
 }
 
-function matches(r) {
-  if (state.category !== 'All' && r.category !== state.category) return false;
-  const q = state.q.toLowerCase();
+function renderResources() {
+  const list = R.all.filter(rMatches);
+  const feat = list.find((r) => r.featured);
+  const rest = list.filter((r) => r !== feat);
+  $('rFeatured').innerHTML = feat ? resourceCard(feat, true) : '';
+  $('rGrid').innerHTML = rest.map((r) => resourceCard(r, false)).join('');
+  $('rEmpty').hidden = list.length > 0;
+  $('rMeta').textContent = `${list.length} of ${R.all.length} files`;
+  $('rPills').innerHTML = R.cats.map((c) => `<button type="button" data-cat="${esc(c)}" aria-pressed="${c === R.cat}" class="${pillClass(c === R.cat)}">${esc(c)}</button>`).join('');
+  if (location.hash === '#resources' || location.hash === '') {
+    const p = new URLSearchParams();
+    if (R.q) p.set('q', R.q);
+    if (R.cat !== 'All') p.set('category', R.cat);
+    const qs = p.toString();
+    try { history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash); } catch (e) {}
+  }
+}
+
+/* =====================================================================
+   5) LIVE JOBS TAB  (data/jobs.json is built by scripts/fetch-jobs.mjs)
+   ===================================================================== */
+const JOB_FILTERS = [
+  { id: 'all', label: 'All' },
+  { id: 'devops', label: 'DevOps/SRE' },
+  { id: 'cloud', label: 'Cloud' },
+  { id: 'software', label: 'Software' },
+  { id: 'graduate', label: 'Graduate' },
+  { id: 'remote', label: 'Remote' }
+];
+const PAGE = 20;
+const J = { all: [], f: 'all', q: '', shown: PAGE, updatedAt: null };
+
+async function initJobs(panel) {
+  panel.innerHTML = `
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+      <p id="jMeta" class="text-sm text-slate-400" aria-live="polite">Loading jobs…</p>
+      <a href="https://applyirishjobs.com" target="_blank" rel="noopener noreferrer" class="min-h-[44px] flex items-center text-sm font-semibold text-vault-cyan hover:underline">More Irish jobs on applyirishjobs.com →</a>
+    </div>
+    <div id="jWarn" hidden role="status" class="mb-3 rounded-xl border border-amber-400/40 bg-amber-400/10 text-amber-100 text-sm p-3"></div>
+    <div class="space-y-3">
+      ${searchBox('jSearch', 'Search title, company or location', 'Search jobs')}
+      <div id="jPills" class="flex gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Job filters"></div>
+    </div>
+    <div id="jList" class="mt-3 space-y-2" aria-busy="true"></div>
+    <div id="jMore" hidden class="mt-4 text-center"><button id="jMoreBtn" class="min-h-[44px] px-6 rounded-xl border border-vault-cyan/60 text-vault-cyan font-semibold hover:bg-vault-cyan/10">Load more</button></div>
+    <p class="mt-6 text-xs text-slate-400">Remote roles open to Ireland are provided by <a class="underline" href="https://jobicy.com" target="_blank" rel="noopener noreferrer">Jobicy</a>. Other roles come from employer career boards. Listings can close at any time, so check the employer's page before applying.</p>`;
+
+  $('jList').append(...[1, 2, 3, 4].map(() => h('div', { class: 'card rounded-xl h-24 skeleton' })));
+
+  $('jSearch').addEventListener('input', (e) => { J.q = e.target.value.trim(); J.shown = PAGE; renderJobs(); });
+  $('jPills').addEventListener('click', (e) => { const b = e.target.closest('[data-f]'); if (b) { J.f = b.dataset.f; J.shown = PAGE; renderJobs(); } });
+  $('jMoreBtn').addEventListener('click', () => { J.shown += PAGE; renderJobs(); });
+  await loadJobs();
+}
+
+async function loadJobs() {
+  try {
+    const res = await fetch('./data/jobs.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if (!Array.isArray(data.jobs)) throw new Error('bad format');
+    J.all = data.jobs
+      .filter((j) => j && j.title && safeHttps(j.applyUrl))
+      .sort((a, b) => String(b.postedAt || '').localeCompare(String(a.postedAt || '')));
+    J.updatedAt = data.updatedAt || null;
+    $('jList').setAttribute('aria-busy', 'false');
+    renderJobs();
+  } catch (e) {
+    $('jList').setAttribute('aria-busy', 'false');
+    $('jMeta').textContent = '';
+    $('jList').replaceChildren(
+      h('div', { class: 'card rounded-xl p-6 text-center', role: 'alert' },
+        h('p', { class: 'font-semibold' }, 'Could not load jobs right now.'),
+        h('p', { class: 'mt-1 text-sm text-slate-300' }, 'Please check your connection and try again.'),
+        h('button', { id: 'jRetry', class: 'mt-4 min-h-[44px] px-5 rounded-xl border border-vault-cyan/60 text-vault-cyan font-semibold' }, 'Try again')
+      )
+    );
+    $('jRetry').addEventListener('click', initJobsRetry);
+  }
+}
+function initJobsRetry() { $('jList').replaceChildren(h('div', { class: 'card rounded-xl h-24 skeleton' })); loadJobs(); }
+
+function jMatches(j) {
+  if (J.f === 'remote') { if (j.workplace !== 'remote') return false; }
+  else if (J.f !== 'all' && !(j.categories || []).includes(J.f)) return false;
+  const q = J.q.toLowerCase();
   if (!q) return true;
-  const hay = [r.title, r.description, r.category, ...(r.tags || [])].join(' ').toLowerCase();
-  // every word typed must appear somewhere (title, description, tags)
+  const hay = [j.title, j.company, j.location].join(' ').toLowerCase();
   return q.split(/\s+/).every((w) => hay.includes(w));
 }
 
-function render() {
-  const list = RESOURCES.filter(matches);
-  $('grid').innerHTML = list.map(cardHtml).join('');
-  $('emptyState').classList.toggle('hidden', list.length > 0);
-  $('resultMeta').textContent = `> ${list.length} OF ${RESOURCES.length} FILES ACCESSIBLE`;
-  renderPills();
-  syncUrl();
+function jobRow(j) {
+  const url = safeHttps(j.applyUrl);
+  const wp = { remote: 'Remote', hybrid: 'Hybrid', 'on-site': 'On-site' }[j.workplace];
+  const showWp = wp && !/remote/i.test(j.location || '');
+  const bits = [j.company, j.location].filter(Boolean);
+  const chip = (t, cls) => h('span', { class: 'text-[11px] font-semibold px-2 py-0.5 rounded-md border ' + cls }, t);
+  return h('article', { class: 'card rounded-xl p-4 flex flex-col sm:flex-row sm:items-center gap-3' },
+    h('div', { class: 'flex-1 min-w-0' },
+      h('h3', { class: 'font-bold leading-snug' }, j.title),
+      h('p', { class: 'mt-0.5 text-sm text-slate-300' }, bits.join(' · ')),
+      h('p', { class: 'mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400' },
+        showWp && chip(wp, 'text-cyan-200 border-cyan-400/40 bg-cyan-400/10'),
+        j.postedAt && h('span', {}, 'Posted ' + rel(j.postedAt)),
+        j.salary && h('span', { class: 'text-slate-200' }, j.salary),
+        h('span', {}, 'via ' + (j.source || 'source'))
+      )
+    ),
+    h('a', { href: url, target: '_blank', rel: 'noopener noreferrer nofollow', class: 'sm:w-28 min-h-[44px] rounded-xl bg-vault-cyan text-vault-bg font-bold flex items-center justify-center hover:brightness-110', 'aria-label': `Apply for ${j.title} at ${j.company || 'the company'} (opens in a new tab)` }, 'Apply')
+  );
 }
 
-/* ---------- Events ---------- */
-$('searchInput').addEventListener('input', (e) => { state.q = e.target.value.trim(); render(); });
-$('pills').addEventListener('click', (e) => {
-  const btn = e.target.closest('[data-cat]');
-  if (!btn) return;
-  state.category = btn.dataset.cat;
-  render();
-});
-$('resetBtn').addEventListener('click', () => {
-  state.q = ''; state.category = 'All'; $('searchInput').value = ''; render();
-});
+function renderJobs() {
+  const list = J.all.filter(jMatches);
+  const page = list.slice(0, J.shown);
 
-/* ---------- Boot ---------- */
+  $('jPills').replaceChildren(...JOB_FILTERS.map((f) => h('button', { type: 'button', 'data-f': f.id, 'aria-pressed': String(f.id === J.f), class: pillClass(f.id === J.f) }, f.label)));
+
+  if (!page.length) {
+    $('jList').replaceChildren(h('div', { class: 'card rounded-xl p-6 text-center' },
+      h('p', { class: 'font-semibold' }, J.all.length ? 'No jobs match your filters.' : 'No jobs are listed right now.'),
+      h('p', { class: 'mt-1 text-sm text-slate-300' }, 'Try another filter, or browse applyirishjobs.com for more.')));
+  } else {
+    $('jList').replaceChildren(...page.map(jobRow));
+  }
+  $('jMore').hidden = list.length <= J.shown;
+
+  const age = J.updatedAt ? daysAgo(J.updatedAt) : NaN;
+  const upd = J.updatedAt ? 'Last updated ' + rel(J.updatedAt) : 'Last updated unknown';
+  $('jMeta').textContent = `Showing ${page.length} of ${list.length} jobs · ${upd}`;
+  const warn = $('jWarn');
+  if (!J.updatedAt || age > 2) {
+    warn.hidden = false;
+    warn.textContent = J.updatedAt ? `This list was last refreshed ${Math.floor(age)} days ago, so some roles may have closed.` : 'We could not confirm when this list was last refreshed.';
+  } else warn.hidden = true;
+}
+
+/* =====================================================================
+   6) BOOT
+   ===================================================================== */
 $('year').textContent = new Date().getFullYear();
-loadResources().then(() => {
-  readUrlParams();
-  render();
-  if (!RESOURCES.length) $('emptyState').classList.add('hidden');
-});
-if (isUnlocked()) { openVault(); } else { showLock(); }
+buildShell();
+window.addEventListener('hashchange', route);
+route();
 </script>
 </body>
 </html>

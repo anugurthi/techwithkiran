@@ -2,13 +2,13 @@
   "Roadmaps/2027 DevOps roadmap.docx": {
     "title": "2027 DevOps Roadmap: Running AI Agents in Production",
     "description": "Why Docker plus Kubernetes is no longer enough, and the skills that get you hired: building agents, shipping them with CI/CD and GitOps, and monitoring cost and failures.",
-    "badge": "START HERE",
     "tags": [
       "ai agents",
       "gitops",
       "career",
       "2027"
-    ]
+    ],
+    "featured": true
   },
   "DevOps/7 AI + DevOps Projects.pdf": {
     "description": "Seven portfolio projects that mix AI and DevOps, from a Kubernetes troubleshooting agent to a cloud cost detective and an AI Kubernetes upgrader.",
@@ -55,7 +55,6 @@
   "AWS/AWS Hosting Under 2 Dollars Guide.docx": {
     "title": "Host a Website on AWS for Under $2 a Month",
     "description": "Step-by-step guide to a fast HTTPS site with S3, CloudFront and Route 53, backed by a real AWS bill breakdown.",
-    "badge": "NEW",
     "tags": [
       "s3",
       "cloudfront",

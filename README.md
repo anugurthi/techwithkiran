@@ -1,6 +1,8 @@
-# Kiran's Digital Resource Vault
+# Tech with Kiran
 
-A static "resource vault" site for sharing free PDFs, roadmaps and checklists (built for Instagram Reel traffic). Plain HTML, Tailwind via CDN and vanilla JS. Hosted on GitHub Pages.
+A small static hub with two sections: **Resources** (free guides, roadmaps and projects) and **Live Jobs** (tech roles in Ireland, refreshed automatically). Built for Instagram Reel traffic. Plain HTML, Tailwind via CDN and vanilla JS, no framework. Hosted on GitHub Pages.
+
+Sections have their own links: `#resources` (default) and `#jobs`.
 
 **Live:** https://anugurthi.github.io/techwithkiran/
 
@@ -15,35 +17,51 @@ A static "resource vault" site for sharing free PDFs, roadmaps and checklists (b
 
 - The **folder name is the category**. A new folder becomes a new filter pill automatically.
 - The **title** comes from the filename (`aws-iam-cheatsheet.pdf` becomes "AWS IAM Cheatsheet").
+- A file added in the last 14 days gets a **NEW** badge automatically. Mark one file `"featured": true` in `meta.json` to show it on top as **Start here**.
 - Supported types: `pdf`, `docx`, `doc`, `xlsx`, `xls`, `csv`, `pptx`, `ppt`, `zip`, `txt`, `md`.
 - PDFs preview directly. Office files preview through Microsoft's online viewer (public URL only). Download works for everything.
 
 ### Optional details
 
-Add a description, badge, tags or date for any file in `uploads/meta.json`, keyed by its path inside `uploads/`:
+Add a description, tags, a featured flag or a date for any file in `uploads/meta.json`, keyed by its path inside `uploads/`:
 
 ```json
 {
   "AWS/iam-cheatsheet.pdf": {
     "title": "AWS IAM Cheatsheet",
     "description": "Policies, roles and least privilege on one page.",
-    "badge": "NEW",
+    "featured": false,
     "tags": ["iam", "security"],
     "dateAdded": "2026-12-15"
   }
 }
 ```
 
-Badges: `NEW` or `POPULAR`. Files without an entry still show up.
+Files without an entry still show up.
+
+## Live Jobs
+
+`scripts/fetch-jobs.mjs` (Node, no dependencies, no API keys) writes `data/jobs.json`. The browser only ever reads that file and never calls a job API.
+
+- **Jobicy** (`https://jobicy.com/api/jobs?geo=ireland`): remote roles open to Ireland, shown as "Remote, open to Ireland". Jobicy is credited on the page, and Apply goes to the Jobicy listing URL from the feed (direct employer links need a paid Jobicy key).
+- **Greenhouse** boards listed in `data/companies.json`: only jobs located in the Republic of Ireland (never Northern Ireland). Add a company by checking `https://boards-api.greenhouse.io/v1/boards/<token>/jobs` returns jobs, then adding `{ "token", "name" }`.
+- Only tech roles are kept (title rules in the script), duplicates and expired jobs are removed, and no descriptions are stored.
+- If a source fails, its previous jobs are kept. `jobs.json` is only rewritten when something changed.
+- The page warns if the data is more than 48 hours old.
+
+`.github/workflows/fetch-jobs.yml` runs every 8 hours (and on manual trigger), commits `data/jobs.json` only if it changed, then starts the Pages deploy. It starts the deploy explicitly because commits made with the built-in token do not trigger other workflows.
+
+Run it by hand: `node scripts/fetch-jobs.mjs` (add `--dry` to preview without writing).
 
 ## Run locally
 
 ```bash
 node build.js --watch        # index uploads/ and re-index on every change
+node scripts/fetch-jobs.mjs  # refresh data/jobs.json (optional)
 python3 -m http.server 8000  # in a second terminal
 ```
 
-Open http://localhost:8000. Opening `index.html` directly (file://) won't work, because the page fetches `resources.json`.
+Open http://localhost:8000. Opening `index.html` directly (file://) won't work, because the page fetches JSON files.
 
 ## Deep links
 
@@ -55,21 +73,27 @@ Send followers to a filtered view:
 
 ## Passcode gate (optional)
 
-In `index.html`, set `REQUIRE_PASSCODE = true` and change `PASSCODE`. Unlocked state is stored in `localStorage`.
+In `index.html`, set `REQUIRE_PASSCODE = true` and change `PASSCODE`. It locks the Resources tab only; Live Jobs is never gated. Unlocked state is stored in `localStorage`.
 
 This is a front-end speed bump, not security. The keyword and file URLs are visible in the page source, and anything in this repo is public if the repo is public.
 
 ## Project layout
 
 ```
-index.html                    the whole site (UI + logic)
+index.html                    the whole site (UI, tabs, logic). Tabs are defined in the TABS array.
 build.js                      scans uploads/ and writes resources.json (no dependencies)
 resources.json                generated index, rebuilt on every deploy
 uploads/                      your files, one subfolder per category
-uploads/meta.json             optional titles, descriptions, badges, tags
-.github/workflows/pages.yml   builds and deploys to GitHub Pages on push to main
+uploads/meta.json             optional titles, descriptions, tags, featured flag
+scripts/fetch-jobs.mjs        job fetcher (Jobicy + Greenhouse)
+data/companies.json           Greenhouse boards to read
+data/jobs.json                generated job list (committed by the Action)
+.github/workflows/pages.yml       builds and deploys to GitHub Pages on push to main
+.github/workflows/fetch-jobs.yml  refreshes jobs every 8 hours
 ```
 
 ## Deploy setup (one time)
 
 Repo **Settings → Pages → Source → GitHub Actions**. The repo must be public for free Pages hosting.
+
+Also check **Settings → Actions → General → Workflow permissions**. The jobs workflow declares its own permissions, but a repo or organisation policy set to "read-only" can still block its commit. If `main` is a protected branch, allow `github-actions[bot]` to push to it.

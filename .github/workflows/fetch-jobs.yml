@@ -1,0 +1,46 @@
+# Refreshes data/jobs.json every 8 hours (and on demand), then triggers a Pages deploy.
+#
+# Why the explicit "gh workflow run" step: a commit pushed with the built-in
+# GITHUB_TOKEN does NOT trigger other workflows (including pages.yml's push
+# trigger). workflow_dispatch is the documented exception, so we call it here.
+name: Fetch jobs
+on:
+  schedule:
+    - cron: '23 */8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write   # commit data/jobs.json
+  actions: write    # start the Pages deploy workflow
+concurrency:
+  group: fetch-jobs
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch jobs
+        run: node scripts/fetch-jobs.mjs
+      - name: Commit if jobs.json changed
+        id: commit
+        run: |
+          if git diff --quiet -- data/jobs.json && [ -z "$(git ls-files --others --exclude-standard data/jobs.json)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No job changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/jobs.json
+            git commit -m "chore(jobs): refresh jobs.json"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Deploy to GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${{ github.ref_name }}"

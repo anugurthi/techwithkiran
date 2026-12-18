@@ -11,7 +11,7 @@
  *     "DevOps/kubernetes-cheat-sheet.pdf": {
  *       "title": "Kubernetes Cheat Sheet",
  *       "description": "One-page kubectl reference.",
- *       "badge": "POPULAR",
+ *       "featured": true,   (shown as "Start here" at the top)
  *       "tags": ["k8s", "kubectl"],
  *       "dateAdded": "2026-12-01"
  *     }
@@ -81,7 +81,7 @@ function build() {
       fileType: ext.toUpperCase(),
       fileSize: fmtSize(st.size),
       dateAdded: m.dateAdded || gitDate(abs) || st.mtime.toISOString().slice(0, 10),
-      badge: m.badge || '',
+      featured: !!m.featured,
       filePath: './uploads/' + parts.map(encodeURIComponent).join('/'),
       tags: [...new Set([...(m.tags || []), ...slug, category.toLowerCase()])]
     };

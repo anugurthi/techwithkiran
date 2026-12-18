@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:58:37.844Z",
+  "generated": "2026-12-18T07:08:08.516Z",
   "resources": [
     {
       "id": "Roadmaps/2027 DevOps roadmap.docx",
@@ -9,7 +9,7 @@
       "fileType": "DOCX",
       "fileSize": "983 KB",
       "dateAdded": "2026-12-15",
-      "badge": "START HERE",
+      "featured": true,
       "filePath": "./uploads/Roadmaps/2027%20DevOps%20roadmap.docx",
       "tags": [
         "ai agents",
@@ -29,7 +29,7 @@
       "fileType": "DOCX",
       "fileSize": "983 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "featured": false,
       "filePath": "./uploads/DevOps/Games%20part%201.docx",
       "tags": [
         "games",
@@ -50,7 +50,7 @@
       "fileType": "DOCX",
       "fileSize": "983 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "featured": false,
       "filePath": "./uploads/DevOps/Game%20Part%202.docx",
       "tags": [
         "games",
@@ -72,7 +72,7 @@
       "fileType": "PDF",
       "fileSize": "95 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "featured": false,
       "filePath": "./uploads/DevOps/7%20AI%20%2B%20DevOps%20Projects.pdf",
       "tags": [
         "ai",
@@ -91,7 +91,7 @@
       "fileType": "XLSX",
       "fileSize": "25 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "featured": false,
       "filePath": "./uploads/Jobs/Graduate_Jobs_Ireland_Nov2026.xlsx",
       "tags": [
         "ireland",
@@ -109,7 +109,7 @@
       "fileType": "DOCX",
       "fileSize": "16 KB",
       "dateAdded": "2026-12-15",
-      "badge": "NEW",
+      "featured": false,
       "filePath": "./uploads/AWS/AWS%20Hosting%20Under%202%20Dollars%20Guide.docx",
       "tags": [
         "s3",
@@ -132,7 +132,7 @@
       "fileType": "DOCX",
       "fileSize": "9 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "featured": false,
       "filePath": "./uploads/DevOps/Skills.docx",
       "tags": [
         "skills",
@@ -151,7 +151,7 @@
       "fileType": "DOCX",
       "fileSize": "9 KB",
       "dateAdded": "2026-12-15",
-      "badge": "",
+      "featured": false,
       "filePath": "./uploads/Jobs/The%20AI%20Job-Search%20Playbook%20for%20DevOps%2C%20SRE%20.docx",
       "tags": [
         "claude",
