@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-18T08:11:53.662Z",
+ "updatedAt": "2026-12-18T15:08:59.280Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 47
+   "count": 43
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
    "status": "ok",
-   "count": 16
+   "count": 17
   },
   "gh:mongodb": {
    "label": "Greenhouse/MongoDB",
@@ -74,7 +74,7 @@
   "gh:anthropic": {
    "label": "Greenhouse/Anthropic",
    "status": "ok",
-   "count": 2
+   "count": 1
   },
   "gh:contentful": {
    "label": "Greenhouse/Contentful",
@@ -99,7 +99,7 @@
   "gh:grafanalabs": {
    "label": "Greenhouse/Grafana Labs",
    "status": "ok",
-   "count": 4
+   "count": 3
   },
   "gh:hubspotjobs": {
    "label": "Greenhouse/HubSpot",
@@ -214,10 +214,56 @@
   "sr:version1": {
    "label": "SmartRecruiters/Version 1",
    "status": "ok",
-   "count": 25
+   "count": 28
   }
  },
  "jobs": [
+  {
+   "id": "sr-version1-744000167904136",
+   "title": "QA/Test Engineer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-18T14:55:11.634Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167904136",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
+   "id": "sr-version1-744000167905099",
+   "title": "Java Full Stack Developer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-18T14:52:40.983Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167905099",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
+   "id": "sr-version1-744000167903404",
+   "title": "Junior Java Developer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-18T14:50:15.378Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167903404",
+   "categories": [
+    "software",
+    "graduate"
+   ],
+   "_key": "sr:version1"
+  },
   {
    "id": "jobicy-162979",
    "title": "Platform Engineer - Compute",
@@ -433,6 +479,26 @@
    "_key": "gh:okta"
   },
   {
+   "id": "gh-stripe-8468513",
+   "title": "Business Systems Engineer, ProServ Operations",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-16T11:53:19.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8468513",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 67
+   },
+   "_key": "gh:stripe"
+  },
+  {
    "id": "jobicy-169480",
    "title": "Site Reliability Engineer",
    "company": "Elevenlabs",
@@ -445,22 +511,6 @@
    "categories": [
     "devops",
     "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-15T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-169475",
-   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T10:47:36.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
-   "categories": [
     "software"
    ],
    "_key": "jobicy",
@@ -1228,6 +1278,21 @@
    "_expires": "2027-01-12T23:59:59.000Z"
   },
   {
+   "id": "gh-toast-8476643",
+   "title": "Full Stack Software Engineer II, Fintech Intelligence & Reporting",
+   "company": "Toast",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-11T17:16:53.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8476643",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:toast"
+  },
+  {
    "id": "gh-toast-8476672",
    "title": "Software Engineer II, Instant Deposit",
    "company": "Toast",
@@ -1256,54 +1321,6 @@
     "software"
    ],
    "_key": "gh:elastic"
-  },
-  {
-   "id": "jobicy-168504",
-   "title": "Software Engineer",
-   "company": "Carrot",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-11T12:45:46.000Z",
-   "salary": "USD 98k–120k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168504-software-engineer-19",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-10T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-168493",
-   "title": "Internal Developer Experience Engineer",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-11T12:37:18.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168493-internal-developer-experience-engineer",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-10T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-168467",
-   "title": "Mid/Senior Backend Engineer (Banking)",
-   "company": "Solidgate",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-11T08:27:19.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-10T23:59:59.000Z"
   },
   {
    "id": "gh-toast-8472679",
@@ -1573,83 +1590,6 @@
     "software"
    ],
    "_key": "gh:elastic"
-  },
-  {
-   "id": "gh-mongodb-8435738",
-   "title": "Senior Software Engineer",
-   "company": "MongoDB",
-   "location": "Dublin",
-   "workplace": "",
-   "postedAt": "2026-12-03T12:22:59.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8435738",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 43
-   },
-   "_key": "gh:mongodb"
-  },
-  {
-   "id": "gh-mongodb-8371679",
-   "title": "Software Engineer 3, Database Integration and Observability",
-   "company": "MongoDB",
-   "location": "Cork, Ireland; Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-03T12:11:06.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8371679",
-   "categories": [
-    "devops",
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 43
-   },
-   "_key": "gh:mongodb"
-  },
-  {
-   "id": "gh-mongodb-8435741",
-   "title": "Software Engineer 3, Billing Platform",
-   "company": "MongoDB",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-03T09:59:27.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8435741",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 43
-   },
-   "_key": "gh:mongodb"
-  },
-  {
-   "id": "gh-mongodb-8438101",
-   "title": "Senior Software Engineer",
-   "company": "MongoDB",
-   "location": "Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-03T08:46:15.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8438101",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 43
-   },
-   "_key": "gh:mongodb"
   }
  ]
 }
