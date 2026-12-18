@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T07:51:02.412Z",
+ "updatedAt": "2026-12-18T08:11:53.662Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -70,6 +70,151 @@
    "label": "Greenhouse/Asana",
    "status": "ok",
    "count": 1
+  },
+  "gh:anthropic": {
+   "label": "Greenhouse/Anthropic",
+   "status": "ok",
+   "count": 2
+  },
+  "gh:contentful": {
+   "label": "Greenhouse/Contentful",
+   "status": "ok",
+   "count": 1
+  },
+  "gh:databricks": {
+   "label": "Greenhouse/Databricks",
+   "status": "ok",
+   "count": 1
+  },
+  "gh:figma": {
+   "label": "Greenhouse/Figma",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:flipdish": {
+   "label": "Greenhouse/Flipdish",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:grafanalabs": {
+   "label": "Greenhouse/Grafana Labs",
+   "status": "ok",
+   "count": 4
+  },
+  "gh:hubspotjobs": {
+   "label": "Greenhouse/HubSpot",
+   "status": "ok",
+   "count": 2
+  },
+  "gh:klaviyo": {
+   "label": "Greenhouse/Klaviyo",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:launchdarkly": {
+   "label": "Greenhouse/LaunchDarkly",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:monzo": {
+   "label": "Greenhouse/Monzo",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:newrelic": {
+   "label": "Greenhouse/New Relic",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:pinterest": {
+   "label": "Greenhouse/Pinterest",
+   "status": "ok",
+   "count": 2
+  },
+  "gh:qualtrics": {
+   "label": "Greenhouse/Qualtrics",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:squarespace": {
+   "label": "Greenhouse/Squarespace",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:sumup": {
+   "label": "Greenhouse/SumUp",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:tines": {
+   "label": "Greenhouse/Tines",
+   "status": "ok",
+   "count": 1
+  },
+  "gh:typeform": {
+   "label": "Greenhouse/Typeform",
+   "status": "ok",
+   "count": 2
+  },
+  "gh:fivetran": {
+   "label": "Greenhouse/Fivetran",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:reddit": {
+   "label": "Greenhouse/Reddit",
+   "status": "ok",
+   "count": 0
+  },
+  "gh:zoominfo": {
+   "label": "Greenhouse/ZoomInfo",
+   "status": "ok",
+   "count": 1
+  },
+  "ashby:notion": {
+   "label": "Ashby/Notion",
+   "status": "ok",
+   "count": 5
+  },
+  "ashby:paddle": {
+   "label": "Ashby/Paddle",
+   "status": "ok",
+   "count": 2
+  },
+  "ashby:wayflyer": {
+   "label": "Ashby/Wayflyer",
+   "status": "ok",
+   "count": 0
+  },
+  "ashby:workhuman": {
+   "label": "Ashby/Workhuman",
+   "status": "ok",
+   "count": 1
+  },
+  "ashby:openai": {
+   "label": "Ashby/OpenAI",
+   "status": "ok",
+   "count": 9
+  },
+  "ashby:snowflake": {
+   "label": "Ashby/Snowflake",
+   "status": "ok",
+   "count": 8
+  },
+  "ashby:docker": {
+   "label": "Ashby/Docker",
+   "status": "ok",
+   "count": 0
+  },
+  "lever:veeva": {
+   "label": "Lever/Veeva",
+   "status": "ok",
+   "count": 0
+  },
+  "sr:version1": {
+   "label": "SmartRecruiters/Version 1",
+   "status": "ok",
+   "count": 25
   }
  },
  "jobs": [
@@ -106,6 +251,21 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-18T23:59:59.000Z"
+  },
+  {
+   "id": "gh-anthropic-5513387008",
+   "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
+   "company": "Anthropic",
+   "location": "Dublin, IE",
+   "workplace": "",
+   "postedAt": "2026-12-17T12:45:29.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:anthropic"
   },
   {
    "id": "gh-intercom-8497763",
@@ -190,6 +350,68 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-17T23:59:59.000Z"
+  },
+  {
+   "id": "gh-grafanalabs-6296989004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
+   "company": "Grafana Labs",
+   "location": "Republic of Ireland (Remote)",
+   "workplace": "remote",
+   "postedAt": "2026-12-16T22:18:32.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004",
+   "categories": [
+    "software"
+   ],
+   "_key": "gh:grafanalabs"
+  },
+  {
+   "id": "sr-version1-744000167494319",
+   "title": "Information Security Architect",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-16T17:52:23.194Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167494319",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
+   "id": "sr-version1-744000167485314",
+   "title": "Senior Java Developer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-16T17:19:56.509Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167485314",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
+   "id": "gh-tines-6284944004",
+   "title": "Engineering Manager - Cloud & Infrastructure",
+   "company": "Tines",
+   "location": "Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-16T13:52:55.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/tines/jobs/6284944004",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:tines"
   },
   {
    "id": "gh-okta-8487716",
@@ -367,6 +589,21 @@
    "_expires": "2027-01-16T23:59:59.000Z"
   },
   {
+   "id": "ashby-snowflake-a7e02b19-d103-4ebe-9346-4f7be0b89949",
+   "title": "Principal Software Engineer, Enterprise Applications",
+   "company": "Snowflake",
+   "location": "US-CA-Dublin",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-15T19:01:59.254Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/snowflake/a7e02b19-d103-4ebe-9346-4f7be0b89949",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:snowflake"
+  },
+  {
    "id": "gh-elastic-8487295",
    "title": "Principal Software Engineer - Search Infra - Elasticsearch",
    "company": "Elastic",
@@ -380,6 +617,36 @@
     "software"
    ],
    "_key": "gh:elastic"
+  },
+  {
+   "id": "sr-version1-744000167218029",
+   "title": ".NET / Angular Software Developer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-15T13:35:03.364Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167218029",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
+   "id": "sr-version1-744000167214036",
+   "title": "Microsoft Dynamics CRM Software Developer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-15T13:25:44.763Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167214036",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
   },
   {
    "id": "jobicy-149060",
@@ -434,6 +701,36 @@
     "permits": 15
    },
    "_key": "gh:intercom"
+  },
+  {
+   "id": "sr-version1-744000166973159",
+   "title": "Mobile Applications Technical Lead",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-14T15:08:09.203Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000166973159",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
+   "id": "sr-version1-744000166969530",
+   "title": "Mobile Applications Developer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-14T15:06:28.333Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000166969530",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
   },
   {
    "id": "gh-toast-8484650",
@@ -1024,6 +1321,22 @@
    "_key": "gh:toast"
   },
   {
+   "id": "sr-version1-744000166424003",
+   "title": "Senior Cybersecurity Architect",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-10T11:23:01.646Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000166424003",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
    "id": "gh-mongodb-8083689",
    "title": "Staff Engineer",
    "company": "MongoDB",
@@ -1058,6 +1371,22 @@
    "_key": "gh:elastic"
   },
   {
+   "id": "gh-grafanalabs-6284998004",
+   "title": "AI Staff Application Security Engineer | Ireland | Remote",
+   "company": "Grafana Labs",
+   "location": "Republic of Ireland (Remote)",
+   "workplace": "remote",
+   "postedAt": "2026-12-09T11:17:18.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "gh:grafanalabs"
+  },
+  {
    "id": "gh-stripe-8405750",
    "title": "Engineering Manager - Risk Engineering",
    "company": "Stripe",
@@ -1075,6 +1404,37 @@
     "permits": 67
    },
    "_key": "gh:stripe"
+  },
+  {
+   "id": "ashby-snowflake-aed3879e-4337-469d-ae9a-97c9fd308f9a",
+   "title": "Analytics Engineer",
+   "company": "Snowflake",
+   "location": "US-CA-Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-09T00:59:46.013Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:snowflake"
+  },
+  {
+   "id": "ashby-snowflake-875b5512-fefb-4ffb-9062-d6c6c8655d76",
+   "title": "Principal Security Engineer",
+   "company": "Snowflake",
+   "location": "US-CA-Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-08T19:26:07.496Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/snowflake/875b5512-fefb-4ffb-9062-d6c6c8655d76",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "ashby:snowflake"
   },
   {
    "id": "gh-stripe-8419657",
@@ -1096,6 +1456,21 @@
    "_key": "gh:stripe"
   },
   {
+   "id": "sr-version1-744000165936009",
+   "title": "AI IP Architect",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-08T09:22:13.517Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000165936009",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
+  {
    "id": "gh-elastic-8418952",
    "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
    "company": "Elastic",
@@ -1109,6 +1484,21 @@
     "software"
    ],
    "_key": "gh:elastic"
+  },
+  {
+   "id": "sr-version1-744000165536529",
+   "title": "Microsoft Dynamics 365 Solution Architect",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-06T10:27:47.224Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000165536529",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
   },
   {
    "id": "gh-mongodb-8447084",

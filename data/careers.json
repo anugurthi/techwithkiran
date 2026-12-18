@@ -1,0 +1,733 @@
+{
+ "_note": "Official careers pages for the biggest employers in the permit data. URLs were checked on 2026-12-18 (HTTP 200, or 403/429 when the site blocks automated checks). 'employers' are exact names from data/permits/sponsors.json. Add an entry by hand; do not guess URLs.",
+ "entries": [
+  {
+   "name": "Google",
+   "url": "https://www.google.com/about/careers/applications/locations/dublin/",
+   "employers": [
+    "Google Cloud EMEA Limited",
+    "Google Ireland Limited"
+   ]
+  },
+  {
+   "name": "Tata Consultancy Services",
+   "url": "https://www.tcs.com/careers",
+   "employers": [
+    "Tata Consultancy Services Ireland Limited",
+    "Tata Consultancy Services Limited"
+   ]
+  },
+  {
+   "name": "Ernst & Young",
+   "url": "https://www.ey.com/en_ie/careers",
+   "employers": [
+    "EY Law Ireland",
+    "Ernst & Young",
+    "Ernst and Young Services (Ireland) Limited"
+   ]
+  },
+  {
+   "name": "Accenture",
+   "url": "https://www.accenture.com/ie-en/careers",
+   "employers": [
+    "Accenture Global Solutions Limited",
+    "Accenture International Limited",
+    "Accenture Limited"
+   ]
+  },
+  {
+   "name": "Amazon",
+   "url": "https://www.amazon.jobs/en/locations/dublin-ireland",
+   "employers": [
+    "Amazon Data Services Ireland Limited",
+    "Amazon Development Centre Ireland Limited",
+    "Amazon EU Sarl, Irish Branch",
+    "Amazon Ireland Support Services Limited",
+    "Amazon Web Services EMEA SARL"
+   ]
+  },
+  {
+   "name": "Applied Materials",
+   "url": "https://careers.appliedmaterials.com/careers",
+   "employers": [
+    "Applied Materials Ireland Limited"
+   ]
+  },
+  {
+   "name": "Deloitte",
+   "url": "https://www.deloitte.com/ie/en/careers.html",
+   "employers": [
+    "Deloitte Ireland LLP",
+    "Deloitte Services Unlimited Company",
+    "Deloitte Technology & Transformation Unlimited Company"
+   ]
+  },
+  {
+   "name": "Analog Devices",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External",
+   "employers": [
+    "Analog Devices International Unlimited Company"
+   ]
+  },
+  {
+   "name": "Mastercard",
+   "url": "https://careers.mastercard.com/us/en",
+   "employers": [
+    "Mastercard Ireland Limited"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "url": "https://careers.microsoft.com/v2/global/en/locations/dublin.html",
+   "employers": [
+    "Microsoft Ireland Operations Limited",
+    "Microsoft Ireland Research Unlimited Company",
+    "Microsoft RL Unlimited Company"
+   ]
+  },
+  {
+   "name": "Intel",
+   "url": "https://jobs.intel.com/en",
+   "employers": [
+    "Intel Ireland Limited",
+    "Intel Research and Development Ireland Limited",
+    "Intel Research and Development Limited"
+   ]
+  },
+  {
+   "name": "Infosys",
+   "url": "https://www.infosys.com/careers/",
+   "employers": [
+    "Infosys BPM Limited",
+    "Infosys Fluido Ireland Limited",
+    "Infosys Limited"
+   ]
+  },
+  {
+   "name": "Eli Lilly",
+   "url": "https://careers.lilly.com/us/en",
+   "employers": [
+    "Eli Lilly & Company (Ireland) Ltd",
+    "Eli Lilly Cork Limited",
+    "Eli Lilly Kinsale Limited"
+   ]
+  },
+  {
+   "name": "Grant Thornton",
+   "url": "https://www.grantthornton.ie/careers/",
+   "employers": [
+    "Grant Thornton",
+    "Grant Thornton Corporate Finance Limited",
+    "Grant Thornton Financial and Taxation Consultants Limited"
+   ]
+  },
+  {
+   "name": "Cognizant",
+   "url": "https://careers.cognizant.com/global/en",
+   "employers": [
+    "Cognizant Technology Solutions Ireland Limited"
+   ]
+  },
+  {
+   "name": "ESB",
+   "url": "https://esb.ie/careers",
+   "employers": [
+    "Electricity Supply Board"
+   ]
+  },
+  {
+   "name": "Stripe",
+   "url": "https://stripe.com/jobs/search?office_locations=Europe+Ireland",
+   "employers": [
+    "Stripe Payments Europe Limited",
+    "Stripe Technology Company Limited",
+    "Stripe Technology Europe Limited"
+   ]
+  },
+  {
+   "name": "Optum",
+   "url": "https://careers.unitedhealthgroup.com/",
+   "employers": [
+    "Optum Health Solutions (Ireland) Limited",
+    "Optum Services (Ireland) Limited"
+   ]
+  },
+  {
+   "name": "Salesforce",
+   "url": "https://careers.salesforce.com/en/jobs/",
+   "employers": [
+    "SFDC Ireland Limited"
+   ]
+  },
+  {
+   "name": "HSE",
+   "url": "https://www.hse.ie/eng/staff/jobs/",
+   "employers": [
+    "HSE (CHO 4)",
+    "HSE (CHO 4) Cork Kerry Community Healthcare",
+    "HSE - Cork Kerry Community Healthcare",
+    "HSE CHO Dublin City and County",
+    "HSE CHO Dublin North City and County",
+    "HSE Community Health Organisation",
+    "HSE Community Healthcare East",
+    "HSE DSKWW Community Healthcare",
+    "HSE Health Identity Management Services",
+    "HSE Intergrated Health Area (IHA) - Louth Meath",
+    "HSE MRH Portlaoise",
+    "HSE Mid West",
+    "HSE National Drug Treatment Centre",
+    "HSE North Dublin Mental Health Services",
+    "HSE Service Executive (CHO 5)",
+    "HSE South-East (Kilkenny)",
+    "HSE West (Galway)",
+    "HSE West (Limerick)",
+    "HSE West and North West",
+    "HSE/University Limerick Hospitals Group"
+   ]
+  },
+  {
+   "name": "Children's Health Ireland",
+   "url": "https://www.childrenshealth.ie/careers/",
+   "employers": [
+    "Children's Health Ireland",
+    "Children's Health Ireland at Temple Street"
+   ]
+  },
+  {
+   "name": "Tusla",
+   "url": "https://www.tusla.ie/careers/",
+   "employers": [
+    "TUSLA - Child and Family Agency"
+   ]
+  },
+  {
+   "name": "Bon Secours",
+   "url": "https://www.bonsecours.ie/careers",
+   "employers": [
+    "Bon Secours Care Village - St Joseph's",
+    "Bon Secours Health System CLG",
+    "Bon Secours Health System CLG T/A Bon Secours Hospital Tralee",
+    "Bon Secours Health Systems"
+   ]
+  },
+  {
+   "name": "KPMG",
+   "url": "https://kpmg.com/ie/en/home/careers.html",
+   "employers": [
+    "KPMG"
+   ]
+  },
+  {
+   "name": "Apple",
+   "url": "https://jobs.apple.com/en-ie/search",
+   "employers": [
+    "Apple Distribution International Limited",
+    "Apple Operations Europe",
+    "Apple Operations International Limited",
+    "Apple Operations Limited"
+   ]
+  },
+  {
+   "name": "J.P. Morgan",
+   "url": "https://careers.jpmorgan.com/",
+   "employers": [
+    "J. P. Morgan Bank Luxembourg S.A. – Dublin Branch",
+    "J.P. Morgan Bank (Ireland) Public Limited Company",
+    "J.P. Morgan Hedge Fund Services (Ireland) Limited",
+    "J.P. Morgan S.E. Dublin Branch",
+    "J.P. Morgan SE",
+    "JPMorgan Hedge Fund Services (Ireland) Limited"
+   ]
+  },
+  {
+   "name": "BNY Mellon",
+   "url": "https://www.bny.com/corporate/global/en/about-us/careers.html",
+   "employers": [
+    "BNY Mellon Fund Services (Ireland) Designated Activity Company"
+   ]
+  },
+  {
+   "name": "KLA",
+   "url": "https://www.kla.com/careers",
+   "employers": [
+    "KLA-Tencor Ireland Limited"
+   ]
+  },
+  {
+   "name": "Bus Éireann",
+   "url": "https://www.buseireann.ie/careers",
+   "employers": [
+    "Bus Eireann",
+    "Bus Éireann - Irish Bus"
+   ]
+  },
+  {
+   "name": "Thermo Fisher",
+   "url": "https://jobs.thermofisher.com/",
+   "employers": [
+    "PPD Development Ireland Limited",
+    "Thermo Fisher Diagnostics Ireland Limited",
+    "Thermo Fisher Scientific Cork Limited"
+   ]
+  },
+  {
+   "name": "LinkedIn",
+   "url": "https://careers.linkedin.com/",
+   "employers": [
+    "LinkedIn Ireland Unlimited Company"
+   ]
+  },
+  {
+   "name": "Oracle",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/jobs",
+   "employers": [
+    "Oracle Cerner Ireland Limited",
+    "Oracle Emea Ltd",
+    "Oracle Financial Services Software B.V",
+    "Oracle Financial Services Software BV",
+    "Oracle Sovereign Cloud Ireland Limited"
+   ]
+  },
+  {
+   "name": "IBM",
+   "url": "https://www.ibm.com/careers",
+   "employers": [
+    "IBM Global Services Limited",
+    "IBM Ireland Limited",
+    "IBM Ireland Product Distribution Limited"
+   ]
+  },
+  {
+   "name": "Dell",
+   "url": "https://jobs.dell.com/",
+   "employers": [
+    "Dell Bank International Designated Activity Company",
+    "Dell Products Unlimited Company"
+   ]
+  },
+  {
+   "name": "Cisco",
+   "url": "https://jobs.cisco.com/",
+   "employers": [
+    "Cisco Limited",
+    "Cisco Systems Internetworking (Ireland) Limited"
+   ]
+  },
+  {
+   "name": "PayPal",
+   "url": "https://paypal.eightfold.ai/careers",
+   "employers": [
+    "PayPal Europe Services Limited"
+   ]
+  },
+  {
+   "name": "State Street",
+   "url": "https://www.statestreet.com/careers",
+   "employers": [
+    "State Street Global Advisors Ireland Limited",
+    "State Street International (Ireland) Limited",
+    "State Street Technology (Ireland) Limited"
+   ]
+  },
+  {
+   "name": "Bank of America",
+   "url": "https://campus.bankofamerica.com/",
+   "employers": [
+    "Bank of America Europe Designated Activity Company",
+    "Bank of America Merrill Lynch International DAC"
+   ]
+  },
+  {
+   "name": "Pfizer",
+   "url": "https://www.pfizer.com/about/careers",
+   "employers": [
+    "Pfizer Healthcare Ireland",
+    "Pfizer Ireland Pharmaceuticals Unlimited Company",
+    "Pfizer Manufacturing Ireland Unlimited Company",
+    "Pfizer Services Company Ireland",
+    "Pfizer Shared Services Unlimited Company",
+    "Pfizer Worldwide Services Unlimited Company"
+   ]
+  },
+  {
+   "name": "PwC",
+   "url": "https://www.pwc.ie/careers.html",
+   "employers": [
+    "PwC Tax Services Limited."
+   ]
+  },
+  {
+   "name": "Fenergo",
+   "url": "https://www.fenergo.com/careers/",
+   "employers": [
+    "Fenergo Limited"
+   ]
+  },
+  {
+   "name": "Zendesk",
+   "url": "https://jobs.zendesk.com/",
+   "employers": [
+    "Zendesk International Limited"
+   ]
+  },
+  {
+   "name": "Version 1",
+   "url": "https://www.version1.com/careers/",
+   "employers": [
+    "Version 1 Software Limited"
+   ]
+  },
+  {
+   "name": "Kainos",
+   "url": "https://www.kainos.com/careers",
+   "employers": [
+    "Kainos Software Ireland Limited"
+   ]
+  },
+  {
+   "name": "Wipro",
+   "url": "https://careers.wipro.com/",
+   "employers": [
+    "Wipro Limited",
+    "Wipro Limited - Irish Branch",
+    "Wipro Outsourcing Services (Ireland) Limited"
+   ]
+  },
+  {
+   "name": "HCL",
+   "url": "https://www.hcltech.com/careers",
+   "employers": [
+    "HCL (Ireland) Information Systems Limited",
+    "HCL Technologies Limited"
+   ]
+  },
+  {
+   "name": "Genesys",
+   "url": "https://www.genesys.com/company/careers",
+   "employers": [
+    "Genesys Cloud Services Ireland Limited",
+    "Genesys Telecommunications Laboratories Limited"
+   ]
+  },
+  {
+   "name": "Zalando",
+   "url": "https://jobs.zalando.com/en/",
+   "employers": [
+    "Zalando Ireland Limited"
+   ]
+  },
+  {
+   "name": "Vodafone",
+   "url": "https://careers.vodafone.com/",
+   "employers": [
+    "Vodafone Ireland Limited"
+   ]
+  },
+  {
+   "name": "Three Ireland",
+   "url": "https://www.three.ie/careers/",
+   "employers": [
+    "Three Ireland (Hutchison) Limited"
+   ]
+  },
+  {
+   "name": "AIB",
+   "url": "https://aib.ie/careers",
+   "employers": [
+    "AIB JV Designated Activity Company"
+   ]
+  },
+  {
+   "name": "Bank of Ireland",
+   "url": "https://careers.bankofireland.com/",
+   "employers": [
+    "Bank of Ireland Group PLC"
+   ]
+  },
+  {
+   "name": "Permanent TSB",
+   "url": "https://www.permanenttsb.ie/careers/",
+   "employers": [
+    "Permanent TSB Public Limited Company",
+    "Permanent tsb p.l.c"
+   ]
+  },
+  {
+   "name": "Revolut",
+   "url": "https://www.revolut.com/careers/",
+   "employers": [
+    "REVOLUT LTD",
+    "Revolut Payments Ireland Limited"
+   ]
+  },
+  {
+   "name": "Intercom",
+   "url": "https://www.intercom.com/careers",
+   "employers": [
+    "Intercom R&D Unlimited",
+    "Intercom R&D Unlimited Company"
+   ]
+  },
+  {
+   "name": "Datadog",
+   "url": "https://careers.datadoghq.com/",
+   "employers": [
+    "Datadog Ireland Limited"
+   ]
+  },
+  {
+   "name": "Okta",
+   "url": "https://www.okta.com/company/careers/",
+   "employers": [
+    "Okta Identity Ireland Limited"
+   ]
+  },
+  {
+   "name": "Dropbox",
+   "url": "https://jobs.dropbox.com/",
+   "employers": [
+    "Dropbox International Unlimited Company"
+   ]
+  },
+  {
+   "name": "Twilio",
+   "url": "https://www.twilio.com/en-us/company/jobs",
+   "employers": [
+    "Twilio Ireland Limited"
+   ]
+  },
+  {
+   "name": "HubSpot",
+   "url": "https://www.hubspot.com/careers",
+   "employers": [
+    "HubSpot Ireland Limited"
+   ]
+  },
+  {
+   "name": "Airbnb",
+   "url": "https://careers.airbnb.com/",
+   "employers": [
+    "Airbnb Ireland Unlimited Company"
+   ]
+  },
+  {
+   "name": "Coinbase",
+   "url": "https://www.coinbase.com/careers",
+   "employers": [
+    "Coinbase Ireland Limited"
+   ]
+  },
+  {
+   "name": "Indeed",
+   "url": "https://www.indeed.jobs/",
+   "employers": [
+    "Indeed Ireland Operations Limited"
+   ]
+  },
+  {
+   "name": "Logitech",
+   "url": "https://www.logitech.com/en-ie/careers.html",
+   "employers": [
+    "Logitech Ireland Services Limited"
+   ]
+  },
+  {
+   "name": "Boston Scientific",
+   "url": "https://jobs.bostonscientific.com/",
+   "employers": [
+    "Boston Scientific Clonmel Limited",
+    "Boston Scientific Cork",
+    "Boston Scientific Ireland Limited",
+    "Boston Scientific Limited"
+   ]
+  },
+  {
+   "name": "Abbott",
+   "url": "https://www.jobs.abbott/",
+   "employers": [
+    "Abbott Diagnostics",
+    "Abbott Ireland",
+    "Abbott Ireland (Irish Branch)",
+    "Abbott Medical Ireland Limited",
+    "Abbott Rapid Dx International Limited"
+   ]
+  },
+  {
+   "name": "Johnson & Johnson",
+   "url": "https://www.careers.jnj.com/",
+   "employers": [
+    "Johnson and Johnson (Ireland) Limited",
+    "Johnson and Johnson Vision Care Ireland Unlimited Company",
+    "Johnson and Johnson Vision Care Ireland Unlimited_x000D_ Company"
+   ]
+  },
+  {
+   "name": "Takeda",
+   "url": "https://www.takedajobs.com/",
+   "employers": [
+    "Takeda Dunboyne Biologics Limited",
+    "Takeda Ireland Limited",
+    "Takeda Pharmaceuticals International AG Ireland Branch"
+   ]
+  },
+  {
+   "name": "AbbVie",
+   "url": "https://careers.abbvie.com/",
+   "employers": [
+    "AbbVie Ireland NL B.V.",
+    "AbbVie Ireland NL BV",
+    "AbbVie Limited",
+    "AbbVie Manufacturing Management Unlimited"
+   ]
+  },
+  {
+   "name": "Novartis",
+   "url": "https://www.novartis.com/careers",
+   "employers": [
+    "Novartis Gene Therapies EU Limited",
+    "Novartis Ireland Limited",
+    "Novartis Ringaskiddy Limited"
+   ]
+  },
+  {
+   "name": "MSD",
+   "url": "https://jobs.msd.com/",
+   "employers": [
+    "MSD Accountants Limited",
+    "MSD IRELAND (DUNBOYNE BIOLOGICS)",
+    "MSD International GmBh",
+    "MSD International GmBh T/A MSD Ireland (Ballydine)",
+    "MSD International GmBh T/A MSD Ireland (Biotech Dublin)",
+    "MSD International GmBh T/A MSD Ireland (Brinny)",
+    "MSD International GmBh T/A MSD Ireland (Carlow)",
+    "MSD International GmBh T/A MSD Ireland (Dunboyne Biologics)",
+    "MSD Shared Business Services EMEA Limited"
+   ]
+  },
+  {
+   "name": "Regeneron",
+   "url": "https://careers.regeneron.com/",
+   "employers": [
+    "Regeneron Ireland DAC"
+   ]
+  },
+  {
+   "name": "Amgen",
+   "url": "https://careers.amgen.com/",
+   "employers": [
+    "Amgen Technology (Ireland) Unlimited Company"
+   ]
+  },
+  {
+   "name": "Sanofi",
+   "url": "https://www.sanofi.com/en/careers",
+   "employers": [
+    "Sanofi - Aventis Ireland Ltd"
+   ]
+  },
+  {
+   "name": "SAP",
+   "url": "https://jobs.sap.com/",
+   "employers": [
+    "SAP Ireland Limited",
+    "SAP Service and Support Centre (Ireland) Limited"
+   ]
+  },
+  {
+   "name": "Ericsson",
+   "url": "https://www.ericsson.com/en/careers",
+   "employers": [
+    "Ericsson Software Technology Ireland Limited"
+   ]
+  },
+  {
+   "name": "Nokia",
+   "url": "https://www.nokia.com/about-us/careers/",
+   "employers": [
+    "Nokia Ireland Limited"
+   ]
+  },
+  {
+   "name": "Allianz",
+   "url": "https://www.allianz.com/en/careers.html",
+   "employers": [
+    "Allianz Global Life DAC",
+    "Allianz Re Dublin dac",
+    "Allianz Technology SE",
+    "Allianz plc"
+   ]
+  },
+  {
+   "name": "Zurich",
+   "url": "https://www.zurich.ie/careers",
+   "employers": [
+    "Zurich Insurance Company Ltd",
+    "Zurich Insurance Europe AG",
+    "Zurich Insurance Public Limited Company",
+    "Zurich Life Assurance Plc",
+    "Zurich Treasury Services Limited"
+   ]
+  },
+  {
+   "name": "Aon",
+   "url": "https://jobs.aon.com/",
+   "employers": [
+    "Aon Assessment Ireland Limited",
+    "Aon Broking Technology Limited",
+    "Aon Centre for Innovation and Analytics",
+    "Aon Employee Benefits Limited",
+    "Aon Insurance Managers (Dublin) Ltd",
+    "Aon Insurance Managers (Shannon) Limited",
+    "Aon Ireland Limited",
+    "Aon Solutions Ireland Limited"
+   ]
+  },
+  {
+   "name": "Marsh",
+   "url": "https://www.marshmclennan.com/careers.html",
+   "employers": [
+    "Marsh & McLennan Innovation Centre Limited",
+    "Marsh Employee Benefits Limited",
+    "Marsh Management Services (Dublin) Limited"
+   ]
+  },
+  {
+   "name": "Fiserv",
+   "url": "https://www.fiserv.com/en/about-fiserv/careers.html",
+   "employers": [
+    "Fiserv Solutions (Europe) Limited"
+   ]
+  },
+  {
+   "name": "Visa",
+   "url": "https://www.visa.ie/en_ie/jobs/",
+   "employers": [
+    "Visa Europe Management Services (Ireland) Private Limited"
+   ]
+  },
+  {
+   "name": "Western Union",
+   "url": "https://careers.westernunion.com/",
+   "employers": [
+    "Western Union International Limited",
+    "Western Union Payment Services Ireland Limited"
+   ]
+  },
+  {
+   "name": "Equinix",
+   "url": "https://www.equinix.com/careers",
+   "employers": [
+    "Equinix (Ireland) Limited",
+    "Equinix Ireland Enterprises Limited"
+   ]
+  },
+  {
+   "name": "Citi",
+   "url": "https://jobs.citi.com/",
+   "employers": [
+    "Citibank Europe Public Limited Company",
+    "Citibank N.A."
+   ]
+  }
+ ]
+}

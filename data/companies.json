@@ -1,18 +1,179 @@
 {
-  "_note": "Greenhouse board tokens. Each one was called and returned live jobs located in Ireland on 2026-12-18. To add one: open https://boards-api.greenhouse.io/v1/boards/<token>/jobs and check it returns jobs.",
+  "_note": "Job-board tokens. Each was called on 2026-12-18 and returned live jobs located in Ireland for the named company. To add one, open the board's public feed (see README) and check the jobs and the company name before adding it. Do not guess tokens.",
   "greenhouse": [
-    { "token": "stripe", "name": "Stripe" },
-    { "token": "mongodb", "name": "MongoDB" },
-    { "token": "intercom", "name": "Intercom" },
-    { "token": "toast", "name": "Toast" },
-    { "token": "datadog", "name": "Datadog" },
-    { "token": "okta", "name": "Okta" },
-    { "token": "elastic", "name": "Elastic" },
-    { "token": "gitlab", "name": "GitLab" },
-    { "token": "twilio", "name": "Twilio" },
-    { "token": "dropbox", "name": "Dropbox" },
-    { "token": "coinbase", "name": "Coinbase" },
-    { "token": "airbnb", "name": "Airbnb" },
-    { "token": "asana", "name": "Asana" }
+    {
+      "token": "stripe",
+      "name": "Stripe"
+    },
+    {
+      "token": "mongodb",
+      "name": "MongoDB"
+    },
+    {
+      "token": "intercom",
+      "name": "Intercom"
+    },
+    {
+      "token": "toast",
+      "name": "Toast"
+    },
+    {
+      "token": "datadog",
+      "name": "Datadog"
+    },
+    {
+      "token": "okta",
+      "name": "Okta"
+    },
+    {
+      "token": "elastic",
+      "name": "Elastic"
+    },
+    {
+      "token": "gitlab",
+      "name": "GitLab"
+    },
+    {
+      "token": "twilio",
+      "name": "Twilio"
+    },
+    {
+      "token": "dropbox",
+      "name": "Dropbox"
+    },
+    {
+      "token": "coinbase",
+      "name": "Coinbase"
+    },
+    {
+      "token": "airbnb",
+      "name": "Airbnb"
+    },
+    {
+      "token": "asana",
+      "name": "Asana"
+    },
+    {
+      "token": "anthropic",
+      "name": "Anthropic"
+    },
+    {
+      "token": "contentful",
+      "name": "Contentful"
+    },
+    {
+      "token": "databricks",
+      "name": "Databricks"
+    },
+    {
+      "token": "figma",
+      "name": "Figma"
+    },
+    {
+      "token": "flipdish",
+      "name": "Flipdish"
+    },
+    {
+      "token": "grafanalabs",
+      "name": "Grafana Labs"
+    },
+    {
+      "token": "hubspotjobs",
+      "name": "HubSpot"
+    },
+    {
+      "token": "klaviyo",
+      "name": "Klaviyo"
+    },
+    {
+      "token": "launchdarkly",
+      "name": "LaunchDarkly"
+    },
+    {
+      "token": "monzo",
+      "name": "Monzo"
+    },
+    {
+      "token": "newrelic",
+      "name": "New Relic"
+    },
+    {
+      "token": "pinterest",
+      "name": "Pinterest"
+    },
+    {
+      "token": "qualtrics",
+      "name": "Qualtrics"
+    },
+    {
+      "token": "squarespace",
+      "name": "Squarespace"
+    },
+    {
+      "token": "sumup",
+      "name": "SumUp"
+    },
+    {
+      "token": "tines",
+      "name": "Tines"
+    },
+    {
+      "token": "typeform",
+      "name": "Typeform"
+    },
+    {
+      "token": "fivetran",
+      "name": "Fivetran"
+    },
+    {
+      "token": "reddit",
+      "name": "Reddit"
+    },
+    {
+      "token": "zoominfo",
+      "name": "ZoomInfo"
+    }
+  ],
+  "ashby": [
+    {
+      "token": "notion",
+      "name": "Notion"
+    },
+    {
+      "token": "paddle",
+      "name": "Paddle"
+    },
+    {
+      "token": "wayflyer",
+      "name": "Wayflyer"
+    },
+    {
+      "token": "workhuman",
+      "name": "Workhuman"
+    },
+    {
+      "token": "openai",
+      "name": "OpenAI"
+    },
+    {
+      "token": "snowflake",
+      "name": "Snowflake"
+    },
+    {
+      "token": "docker",
+      "name": "Docker"
+    }
+  ],
+  "lever": [
+    {
+      "token": "veeva",
+      "name": "Veeva"
+    }
+  ],
+  "smartrecruiters": [
+    {
+      "token": "version1",
+      "name": "Version 1"
+    }
   ]
 }

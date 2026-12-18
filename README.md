@@ -44,7 +44,13 @@ Files without an entry still show up.
 `scripts/fetch-jobs.mjs` (Node, no dependencies, no API keys) writes `data/jobs.json`. The browser only ever reads that file and never calls a job API.
 
 - **Jobicy** (`https://jobicy.com/api/jobs?geo=ireland`): remote roles open to Ireland, shown as "Remote, open to Ireland". Jobicy is credited on the page, and Apply goes to the Jobicy listing URL from the feed (direct employer links need a paid Jobicy key).
-- **Greenhouse** boards listed in `data/companies.json`: only jobs located in the Republic of Ireland (never Northern Ireland). Add a company by checking `https://boards-api.greenhouse.io/v1/boards/<token>/jobs` returns jobs, then adding `{ "token", "name" }`.
+- **Employer career boards** listed in `data/companies.json`, only jobs located in the Republic of Ireland (never Northern Ireland). Four systems are supported. To add a company, open its public feed, confirm it returns jobs in Ireland for the right company, then add `{ "token", "name" }` under the matching key:
+  - `greenhouse`: `https://boards-api.greenhouse.io/v1/boards/<token>/jobs`
+  - `ashby`: `https://api.ashbyhq.com/posting-api/job-board/<token>`
+  - `lever`: `https://api.lever.co/v0/postings/<token>?mode=json`
+  - `smartrecruiters`: `https://api.smartrecruiters.com/v1/companies/<token>/postings?country=ie`
+  Do not guess tokens. Companies on other systems (Workday, SuccessFactors, custom sites) are not fetched.
+- The Live Jobs tab has a location switch (All / In Ireland / Remote). Filters are shareable, for example `#jobs?loc=ie&f=devops`.
 - Only jobs posted in the last 15 days are kept, and only tech roles (title rules in the script), duplicates and expired jobs are removed, and no descriptions are stored.
 - If a source fails, its previous jobs are kept. `jobs.json` is only rewritten when something changed.
 - The page warns if the data is more than 48 hours old.
@@ -54,6 +60,8 @@ Files without an entry still show up.
 Run it by hand: `node scripts/fetch-jobs.mjs` (add `--dry` to preview without writing).
 
 ## Visa Sponsors
+
+The Sponsors tab shows a **Careers** link for employers listed in `data/careers.json` (about 85 well-known employers, 212 legal entity names). URLs were checked for reachability on 2026-12-18. To add one, add an entry with the official page and the exact employer names from `data/permits/sponsors.json`.
 
 Built from the official employment-permit statistics published by the Department of Enterprise, Tourism and Employment (DETE).
 
@@ -114,12 +122,13 @@ build.js                      scans uploads/ and writes resources.json (no depen
 resources.json                generated index, rebuilt on every deploy
 uploads/                      your files, one subfolder per category
 uploads/meta.json             optional titles, descriptions, tags, featured flag
-scripts/fetch-jobs.mjs        job fetcher (Jobicy + Greenhouse), tags visa sponsors
+scripts/fetch-jobs.mjs        job fetcher (Jobicy + Greenhouse, Ashby, Lever, SmartRecruiters), tags visa sponsors
 scripts/update_permits.py     downloads and validates the DETE permit statistics
 scripts/build-sponsors.mjs    builds the small files the Sponsors tab loads
 data/permits/                 permit data (generated)
 data/sponsor-aliases.json     hand-checked company name matches
-data/companies.json           Greenhouse boards to read
+data/companies.json           employer job boards to read
+data/careers.json             official careers pages for the top sponsors (hand-checked)
 data/jobs.json                generated job list (committed by the Action)
 .github/workflows/pages.yml       builds and deploys to GitHub Pages on push to main
 .github/workflows/fetch-jobs.yml  refreshes jobs every 8 hours

@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
  * Fetches tech jobs for Ireland and writes data/jobs.json.
- * Sources: Jobicy (remote roles open to Ireland) and Greenhouse boards listed
- * in data/companies.json. No dependencies, no API keys. Node 18+.
+ * Sources: Jobicy (remote roles open to Ireland) and the Greenhouse, Ashby, Lever
+ * and SmartRecruiters boards listed in data/companies.json. No dependencies,
+ * no API keys. Node 18+.
  *
  *   node scripts/fetch-jobs.mjs            normal run
  *   node scripts/fetch-jobs.mjs --dry      fetch and report, write nothing
@@ -221,12 +222,90 @@ async function fetchGreenhouse(token, name) {
   return { jobs, raw };
 }
 
+async function fetchAshby(token, name) {
+  const d = await getJson(`https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(token)}`);
+  const jobs = [];
+  const raw = (d.jobs || []).length;
+  for (const j of d.jobs || []) {
+    if (j.isListed === false) continue;
+    const locs = [j.location, ...(j.secondaryLocations || []).map((x) => x.location)].map((x) => clean(x, 120)).filter(Boolean);
+    const country = clean(j.address?.postalAddress?.addressCountry, 60);
+    const loc = locs.find(inIreland) || (/^ireland$/i.test(country) ? locs[0] || 'Ireland' : '');
+    if (!loc) continue;
+    const title = clean(j.title);
+    const applyUrl = httpsUrl(j.jobUrl);
+    if (!title || !applyUrl) continue;
+    const categories = classify(title);
+    if (!categories) continue;
+    jobs.push({
+      id: `ashby-${token}-${clean(j.id, 60)}`,
+      title, company: name, location: loc,
+      workplace: /hybrid/i.test(j.workplaceType || '') ? 'hybrid' : /remote/i.test(j.workplaceType || '') ? 'remote' : /on.?site/i.test(j.workplaceType || '') ? 'onsite' : workplace(loc),
+      postedAt: isoDate(j.publishedAt), salary: '', source: 'Ashby', applyUrl, categories, sponsor: undefined, _key: 'ashby:' + token
+    });
+  }
+  return { jobs, raw };
+}
+
+async function fetchLever(token, name) {
+  const d = await getJson(`https://api.lever.co/v0/postings/${encodeURIComponent(token)}?mode=json`);
+  const list = Array.isArray(d) ? d : [];
+  const jobs = [];
+  for (const j of list) {
+    const locs = [j.categories?.location, ...(j.categories?.allLocations || [])].map((x) => clean(x, 120)).filter(Boolean);
+    const loc = locs.find(inIreland) || (j.country === 'IE' ? locs[0] || 'Ireland' : '');
+    if (!loc) continue;
+    const title = clean(j.text);
+    const applyUrl = httpsUrl(j.hostedUrl);
+    if (!title || !applyUrl) continue;
+    const categories = classify(title);
+    if (!categories) continue;
+    const wt = String(j.workplaceType || '').toLowerCase();
+    jobs.push({
+      id: `lever-${token}-${clean(j.id, 60)}`,
+      title, company: name, location: loc,
+      workplace: wt === 'hybrid' ? 'hybrid' : wt === 'remote' ? 'remote' : wt === 'on-site' ? 'onsite' : workplace(loc),
+      postedAt: isoDate(j.createdAt), salary: '', source: 'Lever', applyUrl, categories, sponsor: undefined, _key: 'lever:' + token
+    });
+  }
+  return { jobs, raw: list.length };
+}
+
+async function fetchSmartRecruiters(token, name) {
+  const jobs = [];
+  let raw = 0;
+  for (let offset = 0; offset < 500; offset += 100) {
+    const d = await getJson(`https://api.smartrecruiters.com/v1/companies/${encodeURIComponent(token)}/postings?country=ie&limit=100&offset=${offset}`);
+    const list = d.content || [];
+    raw += list.length;
+    for (const j of list) {
+      if (String(j.location?.country || '').toLowerCase() !== 'ie') continue;
+      const title = clean(j.name);
+      const ident = clean(j.company?.identifier || token, 60);
+      const applyUrl = httpsUrl(`https://jobs.smartrecruiters.com/${encodeURIComponent(ident)}/${encodeURIComponent(String(j.id))}`);
+      if (!title || !applyUrl) continue;
+      const categories = classify(title);
+      if (!categories) continue;
+      const loc = clean(j.location?.fullLocation || [j.location?.city, 'Ireland'].filter(Boolean).join(', '), 120);
+      jobs.push({
+        id: `sr-${token}-${clean(j.id, 60)}`,
+        title, company: clean(j.company?.name || name, 80), location: loc,
+        workplace: j.location?.remote ? 'remote' : j.location?.hybrid ? 'hybrid' : '',
+        postedAt: isoDate(j.releasedDate), salary: '', source: 'SmartRecruiters', applyUrl, categories, sponsor: undefined, _key: 'sr:' + token
+      });
+    }
+    if (list.length < 100) break;
+    await sleep(300);
+  }
+  return { jobs, raw };
+}
+
 /* ---------------- main ---------------- */
 const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { jobs: [] };
 const prevJobs = Array.isArray(prev.jobs) ? prev.jobs : [];
 const prevByKey = (key) => prevJobs.filter((j) => (j._key || '') === key);
 
-const boards = JSON.parse(fs.readFileSync(COMPANIES, 'utf8')).greenhouse || [];
+const cfg = JSON.parse(fs.readFileSync(COMPANIES, 'utf8'));
 const report = {};
 let all = [];
 
@@ -246,9 +325,17 @@ async function runSource(key, label, fn) {
 }
 
 await runSource('jobicy', 'Jobicy', fetchJobicy);
-for (const b of boards) {
-  await runSource('gh:' + b.token, 'Greenhouse/' + b.name, () => fetchGreenhouse(b.token, b.name));
-  await sleep(250);
+const BOARD_SOURCES = [
+  ['greenhouse', 'gh', 'Greenhouse', fetchGreenhouse],
+  ['ashby', 'ashby', 'Ashby', fetchAshby],
+  ['lever', 'lever', 'Lever', fetchLever],
+  ['smartrecruiters', 'sr', 'SmartRecruiters', fetchSmartRecruiters]
+];
+for (const [field, prefix, label, fn] of BOARD_SOURCES) {
+  for (const b of cfg[field] || []) {
+    await runSource(prefix + ':' + b.token, label + '/' + b.name, () => fn(b.token, b.name));
+    await sleep(250);
+  }
 }
 
 /* attach visa-sponsor info (recomputed every run, also for carried-over jobs) */
@@ -269,7 +356,8 @@ all = all.filter((j) => {
 });
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const seen = new Map();
-for (const j of all.sort((a, b) => (a.source === 'Greenhouse' ? -1 : 1) - (b.source === 'Greenhouse' ? -1 : 1))) {
+const rank = (j) => (j.source === 'Jobicy' ? 1 : 0);   // company boards beat Jobicy when both list a job
+for (const j of all.sort((a, b) => rank(a) - rank(b))) {
   const k = [norm(j.company), norm(j.title), j.source === 'Jobicy' ? 'r' : norm(j.location)].join('|');
   if (!seen.has(k)) seen.set(k, j);
 }
