@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-19T14:24:37.263Z",
+ "updatedAt": "2026-12-19T19:54:27.142Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 43
+   "count": 44
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,46 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-170021",
+   "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+   "company": "Dropbox",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-19T12:20:27.000Z",
+   "salary": "EUR 90k–122k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-18T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-169979",
+   "title": "Senior Platform Engineer (Azure) | NDA (2-3 months contract)",
+   "company": "GT",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-19T11:44:07.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/169979-senior-platform-engineer-azure-nda-2-3-months-contract",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-18T23:59:59.000Z"
+  },
   {
    "id": "jobicy-163124",
    "title": "Mobile Engineer",
@@ -1313,22 +1353,6 @@
    "_expires": "2027-01-13T23:59:59.000Z"
   },
   {
-   "id": "jobicy-168703",
-   "title": "Data Center Design Lead, EMEA",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-12T18:34:58.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168703-data-center-design-lead-emea",
-   "categories": [
-    "cloud"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-11T23:59:59.000Z"
-  },
-  {
    "id": "gh-toast-8476643",
    "title": "Full Stack Software Engineer II, Fintech Intelligence & Reporting",
    "company": "Toast",
@@ -1567,26 +1591,6 @@
     "software"
    ],
    "_key": "sr:version1"
-  },
-  {
-   "id": "gh-mongodb-8447084",
-   "title": "Associate Solutions Architect",
-   "company": "MongoDB",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-04T18:38:38.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8447084",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 43
-   },
-   "_key": "gh:mongodb"
   }
  ]
 }
