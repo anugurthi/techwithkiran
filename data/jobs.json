@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-18T20:39:18.485Z",
+ "updatedAt": "2026-12-19T05:30:13.838Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 44
+   "count": 38
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -194,7 +194,7 @@
   "ashby:openai": {
    "label": "Ashby/OpenAI",
    "status": "ok",
-   "count": 9
+   "count": 11
   },
   "ashby:snowflake": {
    "label": "Ashby/Snowflake",
@@ -218,6 +218,36 @@
   }
  },
  "jobs": [
+  {
+   "id": "ashby-openai-14494e4c-59a1-4d79-a757-2d203bb7e8e1",
+   "title": "AI Support Engineer, Ads - Dublin (Weekend Shift)",
+   "company": "OpenAI",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-18T21:59:15.711Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/openai/14494e4c-59a1-4d79-a757-2d203bb7e8e1",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:openai"
+  },
+  {
+   "id": "ashby-openai-942a1e32-4026-43eb-a802-f4a807a424b5",
+   "title": "AI Support Engineer, Ads - Dublin",
+   "company": "OpenAI",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-18T21:59:12.357Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/openai/942a1e32-4026-43eb-a802-f4a807a424b5",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:openai"
+  },
   {
    "id": "gh-mongodb-8337432",
    "title": "Manager, Engineering",
@@ -1219,104 +1249,6 @@
    "_expires": "2027-01-11T23:59:59.000Z"
   },
   {
-   "id": "jobicy-161365",
-   "title": "Senior Ruby Engineer - Remote Europe",
-   "company": "Reedsy",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-12T03:47:57.000Z",
-   "salary": "EUR 70k–120k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/161365-senior-ruby-engineer-remote-europe",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-12T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-161371",
-   "title": "Senior Frontend Engineer - Remote Europe",
-   "company": "Reedsy",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-12T03:47:44.000Z",
-   "salary": "EUR 70k–100k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/161371-senior-frontend-engineer-remote-europe",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-12T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-161358",
-   "title": "Senior Software Engineer (Node/Vue/TypeScript) - Remote Europe",
-   "company": "Reedsy",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-12T03:47:30.000Z",
-   "salary": "EUR 70k–120k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/161358-senior-software-engineer-node-vue-typescript-remote-europe",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-12T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-161264",
-   "title": "Senior Backend Engineer | Feeld",
-   "company": "GT",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-12T03:47:09.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/161264-senior-backend-engineer-feeld",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-12T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-155050",
-   "title": "Product Engineering",
-   "company": "Polar",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-12T03:45:31.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/155050-product-engineering",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-12T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-155048",
-   "title": "Platform Engineering",
-   "company": "Polar",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-12T03:45:28.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/155048-platform-engineering",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-12T23:59:59.000Z"
-  },
-  {
    "id": "gh-toast-8476643",
    "title": "Full Stack Software Engineer II, Fintech Intelligence & Reporting",
    "company": "Toast",
@@ -1612,23 +1544,6 @@
     "permits": 15
    },
    "_key": "gh:intercom"
-  },
-  {
-   "id": "gh-elastic-8441086",
-   "title": "Senior Engineering Manager - Platform Infrastructure",
-   "company": "Elastic",
-   "location": "Greece; Ireland; Israel; Poland; Portugal; Spain; United Kingdom",
-   "workplace": "",
-   "postedAt": "2026-12-03T21:23:16.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "gh:elastic"
   }
  ]
 }
