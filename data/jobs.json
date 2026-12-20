@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-20T14:41:58.947Z",
+ "updatedAt": "2026-12-20T20:12:30.492Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 37
+   "count": 38
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,22 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-170195",
+   "title": "Senior Engineering Manager",
+   "company": "FirstPrinciples",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-20T14:59:50.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-19T23:59:59.000Z"
+  },
   {
    "id": "jobicy-170170",
    "title": "Senior Data Scientist / ML Engineer",
