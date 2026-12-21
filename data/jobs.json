@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-20T20:12:30.492Z",
+ "updatedAt": "2026-12-21T05:57:09.451Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 38
+   "count": 33
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,22 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-163586",
+   "title": "Software Engineer (Go)",
+   "company": "Paddle",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-21T01:11:49.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/163586-software-engineer-go-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-21T23:59:59.000Z"
+  },
   {
    "id": "jobicy-170195",
    "title": "Senior Engineering Manager",
@@ -650,22 +666,6 @@
     "permits": 15
    },
    "_key": "gh:intercom"
-  },
-  {
-   "id": "jobicy-169589",
-   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
-   "company": "Grafana Labs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-17T11:05:51.000Z",
-   "salary": "EUR 121k–151k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/169589-staff-machine-learning-engineer-ai-models-grafana-ai-ml-ireland-remote",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-16T23:59:59.000Z"
   },
   {
    "id": "jobicy-162679",
@@ -1137,98 +1137,6 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-13T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-168868",
-   "title": "Field Technical Lead – Data Center Deployments",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-14T04:58:31.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168868-field-technical-lead-data-center-deployments-3",
-   "categories": [
-    "cloud"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-13T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-168865",
-   "title": "Detection & Response Engineer",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-14T04:58:04.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168865-detection-response-engineer-3",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-13T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-161933",
-   "title": "Frontend Software Engineer",
-   "company": "Wayflyer",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-14T03:22:46.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/161933-frontend-software-engineer",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 3
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-14T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-161930",
-   "title": "Full Stack Software Engineer",
-   "company": "Wayflyer",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-14T03:22:44.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/161930-full-stack-software-engineer-3",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 3
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-14T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-161926",
-   "title": "Backend Software Engineer",
-   "company": "Wayflyer",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-14T03:22:18.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/161926-backend-software-engineer-3",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 3
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-14T23:59:59.000Z"
   },
   {
    "id": "gh-toast-8476643",
