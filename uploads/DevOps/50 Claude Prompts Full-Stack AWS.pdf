@@ -1,0 +1,301 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+4 0 obj
+<< /Length 1729 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 52 38 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 393 38 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.95 0.45 0.05 rg 0 702 595 140 re f
+1 1 1 rg BT /F2 30 Tf 52 790 Td (50 Claude Prompts) Tj ET
+1 1 1 rg BT /F2 26 Tf 52 756 Td (Build a Full-Stack App) Tj ET
+1 1 1 rg BT /F2 26 Tf 52 724 Td (Deploy It on AWS) Tj ET
+0.1 0.12 0.18 rg BT /F3 11.5 Tf 52 670 Td (Build it like a developer. Deploy it like a DevOps engineer. Prompts 1-30 build the) Tj ET
+0.1 0.12 0.18 rg BT /F3 11.5 Tf 52 654 Td (app, 31-50 ship it on AWS \(EKS, Terraform, GitHub Actions, Argo CD\).) Tj ET
+0.35 0.38 0.45 rg BT /F1 10.5 Tf 52 638 Td (Never paste secrets, tokens or customer data into any AI tool.) Tj ET
+0.96 0.96 0.97 rg 52 608 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 617 Td (How to use \(fast\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 578 Td (1. Paste the Project Spec below into Claude once.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 564 Td (2. Run prompts in order: 1-30 build, 31-50 deploy.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 550 Td (3. After each prompt: run it, confirm it works, commit, move on.) Tj ET
+0.96 0.96 0.97 rg 52 520 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 529 Td (Project Spec \(paste once first\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 490 Td (APP: [name] | GOAL: [one sentence] | USERS: [who]) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 476 Td (FEATURES: [core list] | STACK: React + Node/Express + PostgreSQL) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 462 Td (AUTH: [email/password / OAuth / none] | DEPLOY: AWS EKS, Terraform, GitHub Actions) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 448 Td (STYLE: clean UI, mobile-first, accessible) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 2860 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 52 38 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 393 38 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.96 0.96 0.97 rg 52 772 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 781 Td (What we are building - AWS architecture) Tj ET
+0.3 0.55 0.9 RG 1.6 w 197 700 200 56 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 280.0 732 Td (Users) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 265.8 714 Td (web + mobile) Tj ET
+0.3 0.55 0.9 RG 1.4 w 297 700 m 297 678 l S
+0.95 0.45 0.05 RG 1.6 w 172 622 250 56 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 242.6 654 Td (CloudFront + ALB) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 239.8 636 Td (HTTPS - load balancing) Tj ET
+0.3 0.55 0.9 RG 1.4 w 297 622 m 180 578 l S
+0.1 0.65 0.4 RG 1.6 w 52 372 491 206 re S
+0.1 0.65 0.4 rg BT /F2 11 Tf 66 552 Td (AWS VPC - private subnets, 2 AZs) Tj ET
+0.1 0.65 0.4 RG 1.6 w 72 462 210 64 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 143.0 502 Td (Amazon EKS) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 138.0 484 Td (Kubernetes pods) Tj ET
+0.1 0.65 0.4 RG 1.6 w 312 462 210 64 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 369.4 502 Td (RDS PostgreSQL) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 372.8 484 Td (Multi-AZ database) Tj ET
+0.3 0.55 0.9 RG 1.4 w 282 494 m 312 494 l S
+0.1 0.65 0.4 RG 1.6 w 72 392 210 56 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 139.6 424 Td (ElastiCache) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 148.4 406 Td (Redis cache) Tj ET
+0.3 0.55 0.9 RG 1.4 w 177 462 m 177 448 l S
+0.1 0.65 0.4 RG 1.6 w 312 392 210 56 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 386.4 424 Td (Amazon S3) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 372.8 406 Td (uploads + backups) Tj ET
+0.3 0.55 0.9 RG 1.4 w 417 462 m 417 448 l S
+0.55 0.35 0.85 RG 1.6 w 52 282 150 60 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 79.4 318 Td (GitHub Actions) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 85.4 300 Td (CI: test + build) Tj ET
+0.55 0.35 0.85 RG 1.6 w 222 282 150 60 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 263.0 318 Td (Amazon ECR) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 263.2 300 Td (Docker images) Tj ET
+0.3 0.55 0.9 RG 1.4 w 202 312 m 222 312 l S
+0.55 0.35 0.85 RG 1.6 w 392 282 150 60 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 443.2 318 Td (Argo CD) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 433.2 300 Td (GitOps deploy) Tj ET
+0.3 0.55 0.9 RG 1.4 w 372 312 m 392 312 l S
+0.3 0.55 0.9 RG 1.4 w 467 342 m 282 462 l S
+0.9 0.35 0.4 RG 1.6 w 52 196 230 60 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 136.4 232 Td (Terraform) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 122.8 214 Td (all infra as code) Tj ET
+0.9 0.35 0.4 RG 1.6 w 312 196 230 60 re S
+0.1 0.12 0.18 rg BT /F2 11 Tf 359.0 232 Td (Prometheus + Grafana) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 385.4 214 Td (metrics - alerts) Tj ET
+0.1 0.12 0.18 rg BT /F3 11 Tf 52 168 Td (Prompts 1-30 build the app that runs here. Prompts 31-50 create this architecture and) Tj ET
+0.1 0.12 0.18 rg BT /F3 11 Tf 52 153 Td (ship to it.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 4882 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 52 38 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 393 38 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.96 0.96 0.97 rg 52 772 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 781 Td (Part 1 - Plan the app \(1-6\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 742 Td (1.  Act as a senior product engineer. From my Project Spec, define the MVP scope: must-) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 728 Td (have vs nice-to-have, key user flows, and data entities with relationships. Keep it) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 714 Td (short and actionable.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 697 Td (2.  Create the system architecture for this full-stack app: frontend pages, backend) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 683 Td (modules, database tables, auth approach, error handling and logging. Bullet list plus a) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 669 Td (simple text diagram.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 652 Td (3.  Design the REST API contract first: endpoints, methods, request/response JSON,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 638 Td (validation rules, standard error shape, pagination and filtering.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 621 Td (4.  Design the PostgreSQL schema: tables, columns, types, constraints, relationships,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 607 Td (indexes that matter, and seed data plan. Return SQL.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 590 Td (5.  Propose the repo structure \(frontend/, backend/, shared/\) with scripts for dev, test) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 576 Td (and build.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 559 Td (6.  Write a local setup checklist for a fresh machine: prerequisites, env vars, run) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 545 Td (database, backend and frontend, plus fixes for common port/env errors.) Tj ET
+0.96 0.96 0.97 rg 52 512 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 521 Td (Part 2 - Build the frontend \(7-14\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 482 Td (7.  Generate the frontend starter: React + Vite + TypeScript, routing, global layout,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 468 Td (API client wrapper, environment config. Exact commands plus file contents.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 451 Td (8.  Create a minimal design system: spacing and typography scales,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 437 Td (Button/Input/Card/Modal/Toast components, accessible labels and focus states.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 420 Td (9.  List the MVP pages with quick text wireframes, including empty, loading and error) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 406 Td (states for each page.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 389 Td (10.  Plan state management with React Query: what is server state vs UI state, caching) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 375 Td (rules, loading and error UX.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 358 Td (11.  Generate auth screens: sign up, sign in, forgot password, with validation and) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 344 Td (inline error messages.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 327 Td (12.  Generate the main dashboard: data table or cards, search/filter, create/edit) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 313 Td (dialogs, responsive layout.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 296 Td (13.  Add a detail page with view and edit modes, validation, save/cancel, optimistic) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 282 Td (updates where safe.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 265 Td (14.  Add protected routes: redirect unauthenticated users to login, preserve) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 251 Td (destination, handle token expiry gracefully. Plus an error boundary with retry.) Tj ET
+0.96 0.96 0.97 rg 52 218 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 227 Td (Part 3 - Build the backend \(15-24\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 188 Td (15.  Generate the backend starter: Node.js + Express + TypeScript, env handling, health) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 174 Td (endpoint, structured logging, linting. Commands, file tree and key files.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 157 Td (16.  Implement the database layer with Prisma: connection, migrations, repository) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 143 Td (pattern, sample queries.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 126 Td (17.  Implement auth: password hashing, JWT/session handling, refresh strategy, secure) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 112 Td (cookies, auth middleware and example routes.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 95 Td (18.  Create the user entity: register, login, get current user \(/me\), with validation) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 81 Td (and consistent error responses.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 4797 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 52 38 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 393 38 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 778 Td (19.  Implement Create for the main entity: validation, authorisation, database write,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 764 Td (JSON matching the API contract.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 747 Td (20.  Implement List: pagination, filtering/search, sorting, total count, plus index) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 733 Td (notes.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 716 Td (21.  Implement Get-by-id and Update \(PATCH\): 404 handling, authorisation, partial) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 702 Td (updates, updated_at concurrency check.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 685 Td (22.  Implement Delete: soft vs hard delete decision, audit fields, authorisation,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 671 Td (standard response.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 654 Td (23.  Add protection: rate limiting on auth routes, security headers, CORS for the) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 640 Td (frontend origin. Explain each setting.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 623 Td (24.  Add a central error handler and request logging with request IDs and timing. Show) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 609 Td (an example log line.) Tj ET
+0.96 0.96 0.97 rg 52 576 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 585 Td (Part 4 - Make it production-ready \(25-30\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 546 Td (25.  Write backend tests: unit tests for services, integration tests for routes with a) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 532 Td (test database. At least 2 sample tests.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 515 Td (26.  Generate the OpenAPI spec and show how to render Swagger UI, with examples per) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 501 Td (endpoint.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 484 Td (27.  Set up migrations properly: create, apply, rollback strategy, scripts and best) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 470 Td (practices. Add seed data for local dev.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 453 Td (28.  Review the schema for indexes and constraints: unique, foreign keys, check) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 439 Td (constraints. Show the SQL and explain each.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 422 Td (29.  Security review: auth/session handling, input validation, injection risks, secrets) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 408 Td (management. Return a checklist with quick fixes.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 391 Td (30.  Write a smoke test script hitting /health, the auth flow, and one) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 377 Td (create/read/update path. Runnable bash or Node.) Tj ET
+0.96 0.96 0.97 rg 52 344 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 353 Td (Part 5 - Containerise and provision AWS \(31-38\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 314 Td (31.  Write production Dockerfiles for frontend and backend: multi-stage, non-root user,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 300 Td (small image, healthcheck. Plus docker-compose for local full stack.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 283 Td (32.  Design the AWS architecture for this app: CloudFront, ALB, EKS in private subnets) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 269 Td (across 2 AZs, RDS PostgreSQL Multi-AZ, ElastiCache, S3. Text diagram, each service) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 255 Td (justified.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 238 Td (33.  Write Terraform for the VPC: public/private subnets, NAT, route tables, security) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 224 Td (groups. Variables, outputs, tags. Explain each block.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 207 Td (34.  Write Terraform for EKS with a managed node group, IRSA basics, and least-privilege) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 193 Td (IAM roles.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 176 Td (35.  Write Terraform for RDS PostgreSQL Multi-AZ and ElastiCache Redis: backups,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 162 Td (encryption, private subnets only.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 145 Td (36.  Write Terraform for S3 \(uploads + backups\) and ECR, with lifecycle rules and image) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 131 Td (scanning.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 114 Td (37.  Review this Terraform plan output and flag anything that destroys or replaces) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 100 Td (resources: [paste plan]) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 83 Td (38.  Estimate the monthly AWS cost of this architecture and show the top 5 ways to) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 4304 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 52 38 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 393 38 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 778 Td (reduce it without hurting reliability.) Tj ET
+0.96 0.96 0.97 rg 52 745 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 754 Td (Part 6 - Ship it: CI/CD and GitOps \(39-44\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 715 Td (39.  Write a GitHub Actions workflow: lint, test, build Docker images, push to ECR on) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 701 Td (every merge to main.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 684 Td (40.  Add AWS OIDC authentication to this workflow - no long-lived access keys: [paste) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 670 Td (workflow]) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 653 Td (41.  Write Kubernetes manifests for frontend and backend: Deployment, Service, Ingress,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 639 Td (resource requests/limits, readiness and liveness probes.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 622 Td (42.  Move secrets and config into Kubernetes Secrets/ConfigMaps and AWS Secrets Manager.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 608 Td (Show what goes where and why.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 591 Td (43.  Write an Argo CD Application manifest syncing this repo to the cluster, with) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 577 Td (automated sync and self-heal.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 560 Td (44.  Write the release checklist: migrations, config checks, monitoring checks, rollback) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 546 Td (steps. Short and realistic.) Tj ET
+0.96 0.96 0.97 rg 52 513 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 522 Td (Part 7 - Run it like a DevOps engineer \(45-50\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 483 Td (45.  Add observability: Prometheus metrics, Grafana dashboard panels for this app,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 469 Td (structured logs, liveness/readiness health checks.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 452 Td (46.  Write Prometheus alert rules for error rate, latency and pod restarts, with) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 438 Td (sensible thresholds. Explain each.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 421 Td (47.  My pod is in CrashLoopBackOff. Logs: [paste]. Root cause and exact fix, step by) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 407 Td (step.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 390 Td (48.  Here is my kubectl describe output: [paste]. Explain the problem in simple words) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 376 Td (and tell me what to change.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 359 Td (49.  Draft an incident update and a blameless postmortem template for [issue]: impact,) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 345 Td (timeline, root cause, action items.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 328 Td (50.  When I report a production bug, ask for exact error/logs, environment and steps to) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 314 Td (reproduce, then propose likely causes, investigation steps and the safest fix. Return) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 300 Td (this as a reusable instruction prompt.) Tj ET
+0.96 0.96 0.97 rg 52 267 491 28 re f
+0.1 0.12 0.18 rg BT /F2 13 Tf 64 276 Td (Bonus - Architecture deep-dives \(51-55\)) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 237 Td (51.  Review this architecture and find single points of failure. Suggest fixes ranked by) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 223 Td (cost.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 206 Td (52.  Compare EKS vs ECS vs EC2 for this workload on cost, effort and scaling. Recommend) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 192 Td (one.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 175 Td (53.  How would you scale this app from 100 to 100,000 users? What breaks first at each) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 161 Td (stage?) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 144 Td (54.  Write an architecture decision record \(ADR\) for choosing EKS over ECS for this app.) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 127 Td (55.  Explain this architecture component by component, like I am preparing for a DevOps) Tj ET
+0.1 0.12 0.18 rg BT /F1 10.5 Tf 62 113 Td (interview.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 396 >>
+stream
+0.35 0.38 0.45 rg BT /F1 9 Tf 52 38 Td (@kiran_anugurthi  |  Tech with Kiran) Tj ET
+0.35 0.38 0.45 rg BT /F1 9 Tf 393 38 Td (anugurthi.github.io/techwithkiran) Tj ET
+0.95 0.45 0.05 rg BT /F3 11 Tf 52 778 Td (More free DevOps and Cloud resources: anugurthi.github.io/techwithkiran) Tj ET
+0.95 0.45 0.05 rg BT /F3 11 Tf 52 763 Td (Book a 1:1 or get a free roadmap: topmate.io/kiran_anugurthi) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 8 0 R >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+16 0 obj
+<< /Type /Pages /Kids [10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] /Count 6 >>
+endobj
+17 0 obj
+<< /Type /Catalog /Pages 16 0 R >>
+endobj
+18 0 obj
+<< /Title (50 Claude Prompts - Full-Stack App on AWS) /Author (Kiran Anugurthi) >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000232 00000 n 
+0000002013 00000 n 
+0000004925 00000 n 
+0000009859 00000 n 
+0000014708 00000 n 
+0000019064 00000 n 
+0000019511 00000 n 
+0000019659 00000 n 
+0000019807 00000 n 
+0000019955 00000 n 
+0000020103 00000 n 
+0000020251 00000 n 
+0000020399 00000 n 
+0000020493 00000 n 
+0000020544 00000 n 
+trailer
+<< /Size 19 /Root 17 0 R /Info 18 0 R >>
+startxref
+20643
+%%EOF
