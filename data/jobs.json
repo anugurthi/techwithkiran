@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T05:57:09.451Z",
+ "updatedAt": "2026-12-21T18:00:26.290Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -14,7 +14,7 @@
   "gh:mongodb": {
    "label": "Greenhouse/MongoDB",
    "status": "ok",
-   "count": 37
+   "count": 38
   },
   "gh:intercom": {
    "label": "Greenhouse/Intercom",
@@ -34,7 +34,7 @@
   "gh:okta": {
    "label": "Greenhouse/Okta",
    "status": "ok",
-   "count": 7
+   "count": 6
   },
   "gh:elastic": {
    "label": "Greenhouse/Elastic",
@@ -104,7 +104,7 @@
   "gh:hubspotjobs": {
    "label": "Greenhouse/HubSpot",
    "status": "ok",
-   "count": 2
+   "count": 0
   },
   "gh:klaviyo": {
    "label": "Greenhouse/Klaviyo",
@@ -199,7 +199,7 @@
   "ashby:snowflake": {
    "label": "Ashby/Snowflake",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   "ashby:docker": {
    "label": "Ashby/Docker",
@@ -214,10 +214,95 @@
   "sr:version1": {
    "label": "SmartRecruiters/Version 1",
    "status": "ok",
-   "count": 28
+   "count": 29
   }
  },
  "jobs": [
+  {
+   "id": "gh-mongodb-8306655",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-21T14:40:15.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8306655",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-stripe-8318745",
+   "title": "Backend Engineer, Datalake",
+   "company": "Stripe",
+   "location": "Dublin",
+   "workplace": "",
+   "postedAt": "2026-12-21T14:31:58.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8318745",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 67
+   },
+   "_key": "gh:stripe"
+  },
+  {
+   "id": "jobicy-170272",
+   "title": "Staff AI Engineer, Grafana AI/ML | Ireland | Remote",
+   "company": "Grafana Labs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-21T10:43:28.000Z",
+   "salary": "EUR 121k–151k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-20T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-170269",
+   "title": "LLM Engineer — Post-Training (Remote - Ireland)",
+   "company": "EverAI",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-21T10:43:21.000Z",
+   "salary": "EUR 75k–125k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-20T23:59:59.000Z"
+  },
+  {
+   "id": "sr-version1-744000168200434",
+   "title": "Senior AI Data Engineer",
+   "company": "Version 1",
+   "location": "Dublin, County Dublin, Ireland",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-21T10:23:29.233Z",
+   "salary": "",
+   "source": "SmartRecruiters",
+   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000168200434",
+   "categories": [
+    "software"
+   ],
+   "_key": "sr:version1"
+  },
   {
    "id": "jobicy-163586",
    "title": "Software Engineer (Go)",
@@ -1105,40 +1190,6 @@
    "_key": "gh:toast"
   },
   {
-   "id": "jobicy-168891",
-   "title": "Software Engineer - AI Tooling Infrastructure",
-   "company": "Supabase",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-14T08:26:54.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-13T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-168883",
-   "title": "Software Engineer - Turso",
-   "company": "Supabase",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-14T08:26:00.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/168883-software-engineer-turso",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-13T23:59:59.000Z"
-  },
-  {
    "id": "gh-toast-8476643",
    "title": "Full Stack Software Engineer II, Fintech Intelligence & Reporting",
    "company": "Toast",
@@ -1362,21 +1413,6 @@
     "software"
    ],
    "_key": "gh:elastic"
-  },
-  {
-   "id": "sr-version1-744000165536529",
-   "title": "Microsoft Dynamics 365 Solution Architect",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-06T10:27:47.224Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000165536529",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
   }
  ]
 }
