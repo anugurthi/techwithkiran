@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:59:41.392Z",
+ "updatedAt": "2026-12-22T21:36:09.472Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -39,7 +39,7 @@
   "gh:elastic": {
    "label": "Greenhouse/Elastic",
    "status": "ok",
-   "count": 12
+   "count": 11
   },
   "gh:gitlab": {
    "label": "Greenhouse/GitLab",
@@ -179,7 +179,7 @@
   "ashby:paddle": {
    "label": "Ashby/Paddle",
    "status": "ok",
-   "count": 2
+   "count": 3
   },
   "ashby:wayflyer": {
    "label": "Ashby/Wayflyer",
@@ -218,6 +218,21 @@
   }
  },
  "jobs": [
+  {
+   "id": "ashby-paddle-426f38b1-0dae-44fe-8da0-a3b0418e837d",
+   "title": "Engineering Manager (Seller Risk)",
+   "company": "Paddle",
+   "location": "Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-22T17:27:35.994Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/paddle/426f38b1-0dae-44fe-8da0-a3b0418e837d",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:paddle"
+  },
   {
    "id": "ashby-workhuman-4841177a-27a1-47c6-8f47-60a1a199523e",
    "title": "AI Principal Engineer",
