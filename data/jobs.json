@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:52:40.532Z",
+ "updatedAt": "2026-12-22T15:59:41.392Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -14,7 +14,7 @@
   "gh:mongodb": {
    "label": "Greenhouse/MongoDB",
    "status": "ok",
-   "count": 38
+   "count": 39
   },
   "gh:intercom": {
    "label": "Greenhouse/Intercom",
@@ -24,7 +24,7 @@
   "gh:toast": {
    "label": "Greenhouse/Toast",
    "status": "ok",
-   "count": 25
+   "count": 24
   },
   "gh:datadog": {
    "label": "Greenhouse/Datadog",
@@ -189,7 +189,7 @@
   "ashby:workhuman": {
    "label": "Ashby/Workhuman",
    "status": "ok",
-   "count": 1
+   "count": 2
   },
   "ashby:openai": {
    "label": "Ashby/OpenAI",
@@ -218,6 +218,59 @@
   }
  },
  "jobs": [
+  {
+   "id": "ashby-workhuman-4841177a-27a1-47c6-8f47-60a1a199523e",
+   "title": "AI Principal Engineer",
+   "company": "Workhuman",
+   "location": "Dublin, Ireland (HQ)",
+   "workplace": "hybrid",
+   "postedAt": "2026-12-22T14:19:38.980Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/workhuman/4841177a-27a1-47c6-8f47-60a1a199523e",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:workhuman"
+  },
+  {
+   "id": "gh-mongodb-8306658",
+   "title": "Software Engineer 3",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-22T10:52:21.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8306658",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "gh-mongodb-8326871",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "location": "Cork, Ireland; Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-22T10:32:40.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8326871",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
+   "_key": "gh:mongodb"
+  },
   {
    "id": "jobicy-163677",
    "title": "Senior Security Engineer - Corporate Security",
@@ -1011,7 +1064,7 @@
   },
   {
    "id": "gh-stripe-8468513",
-   "title": "Business Systems Engineer, ProServ Operations",
+   "title": "Business Systems Engineer",
    "company": "Stripe",
    "location": "Dublin",
    "workplace": "",
@@ -1486,21 +1539,6 @@
     "software"
    ],
    "_key": "sr:version1"
-  },
-  {
-   "id": "gh-elastic-8418952",
-   "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
-   "company": "Elastic",
-   "location": "Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-07T12:59:37.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8418952&gh_jid=8418952",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:elastic"
   }
  ]
 }
