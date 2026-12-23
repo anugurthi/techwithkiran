@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-22T21:36:09.472Z",
+ "updatedAt": "2026-12-23T06:19:38.220Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 38
+   "count": 32
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -1114,112 +1114,6 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-15T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-162303",
-   "title": "Senior Security Platform Engineer - Secure Delivery",
-   "company": "Ashby",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T02:57:15.000Z",
-   "salary": "EUR 108k–145k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/162303-senior-security-platform-engineer-secure-delivery",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-16T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-162299",
-   "title": "Senior DevSecOps Engineer",
-   "company": "Ashby",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T02:56:53.000Z",
-   "salary": "EUR 108k–145k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/162299-senior-devsecops-engineer",
-   "categories": [
-    "devops",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-16T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-162296",
-   "title": "Application Security Engineer - Agents platform",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T02:56:48.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/162296-application-security-engineer-agents-platform",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-16T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-155391",
-   "title": "Site Reliability Engineer",
-   "company": "Supabase",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T02:56:14.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-16T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-155389",
-   "title": "Platform Engineer, Managed Postgres",
-   "company": "Supabase",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T02:56:13.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-16T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-155385",
-   "title": "AI Platform Engineer",
-   "company": "Supabase",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T02:56:11.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/155385-ai-platform-engineer",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-16T23:59:59.000Z"
   },
   {
    "id": "ashby-snowflake-a7e02b19-d103-4ebe-9346-4f7be0b89949",
