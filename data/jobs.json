@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-23T15:53:50.147Z",
+ "updatedAt": "2026-12-23T21:25:23.684Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 36
+   "count": 37
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -179,7 +179,7 @@
   "ashby:paddle": {
    "label": "Ashby/Paddle",
    "status": "ok",
-   "count": 3
+   "count": 5
   },
   "ashby:wayflyer": {
    "label": "Ashby/Wayflyer",
@@ -219,8 +219,54 @@
  },
  "jobs": [
   {
+   "id": "jobicy-170902",
+   "title": "206840 - Data Architect-Snr",
+   "company": "Orion Innovation",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T17:31:14.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-22T23:59:59.000Z"
+  },
+  {
+   "id": "ashby-paddle-c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
+   "title": "Staff Data Scientist",
+   "company": "Paddle",
+   "location": "Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T17:05:17.512Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/paddle/c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:paddle"
+  },
+  {
+   "id": "ashby-paddle-c3b18b38-90c3-4bc8-8905-4161cfc8dc09",
+   "title": "Senior AI Engineer",
+   "company": "Paddle",
+   "location": "Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T17:03:46.675Z",
+   "salary": "",
+   "source": "Ashby",
+   "applyUrl": "https://jobs.ashbyhq.com/paddle/c3b18b38-90c3-4bc8-8905-4161cfc8dc09",
+   "categories": [
+    "software"
+   ],
+   "_key": "ashby:paddle"
+  },
+  {
    "id": "gh-mongodb-8487669",
-   "title": "Software Engineer 3",
+   "title": "Software Engineer 3, Atlas Growth",
    "company": "MongoDB",
    "location": "Dublin, Ireland",
    "workplace": "",
@@ -1479,41 +1525,6 @@
     "software"
    ],
    "_key": "ashby:snowflake"
-  },
-  {
-   "id": "ashby-snowflake-875b5512-fefb-4ffb-9062-d6c6c8655d76",
-   "title": "Principal Security Engineer",
-   "company": "Snowflake",
-   "location": "US-CA-Dublin",
-   "workplace": "",
-   "postedAt": "2026-12-08T19:26:07.496Z",
-   "salary": "",
-   "source": "Ashby",
-   "applyUrl": "https://jobs.ashbyhq.com/snowflake/875b5512-fefb-4ffb-9062-d6c6c8655d76",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "_key": "ashby:snowflake"
-  },
-  {
-   "id": "gh-stripe-8419657",
-   "title": "Software Engineer, Differentiated Onboarding",
-   "company": "Stripe",
-   "location": "Dublin",
-   "workplace": "",
-   "postedAt": "2026-12-08T17:54:24.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8419657",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 67
-   },
-   "_key": "gh:stripe"
   }
  ]
 }
