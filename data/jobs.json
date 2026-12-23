@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-23T06:19:38.220Z",
+ "updatedAt": "2026-12-23T15:53:50.147Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 32
+   "count": 36
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -14,7 +14,7 @@
   "gh:mongodb": {
    "label": "Greenhouse/MongoDB",
    "status": "ok",
-   "count": 39
+   "count": 40
   },
   "gh:intercom": {
    "label": "Greenhouse/Intercom",
@@ -79,7 +79,7 @@
   "gh:contentful": {
    "label": "Greenhouse/Contentful",
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   "gh:databricks": {
    "label": "Greenhouse/Databricks",
@@ -99,7 +99,7 @@
   "gh:grafanalabs": {
    "label": "Greenhouse/Grafana Labs",
    "status": "ok",
-   "count": 3
+   "count": 2
   },
   "gh:hubspotjobs": {
    "label": "Greenhouse/HubSpot",
@@ -219,6 +219,105 @@
  },
  "jobs": [
   {
+   "id": "gh-mongodb-8487669",
+   "title": "Software Engineer 3",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-23T11:12:10.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8487669",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 43
+   },
+   "_key": "gh:mongodb"
+  },
+  {
+   "id": "jobicy-170808",
+   "title": "Microsoft 365 Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T09:22:45.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170808-microsoft-365-engineer-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-22T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-170804",
+   "title": "Lead Software Engineer (YDB Team)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T09:22:04.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170804-lead-software-engineer-ydb-team",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-22T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-170800",
+   "title": "Head of Mechanical Engineering EMEA",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T09:21:57.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170800-head-of-mechanical-engineering-emea",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-22T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-170796",
+   "title": "Head of Electrical Engineering EMEA",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T09:21:03.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170796-head-of-electrical-engineering-emea",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-22T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-170786",
+   "title": "Application Integration Developer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-23T09:19:54.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/170786-application-integration-developer-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-22T23:59:59.000Z"
+  },
+  {
    "id": "ashby-paddle-426f38b1-0dae-44fe-8da0-a3b0418e837d",
    "title": "Engineering Manager (Seller Risk)",
    "company": "Paddle",
@@ -250,7 +349,7 @@
   },
   {
    "id": "gh-mongodb-8306658",
-   "title": "Software Engineer 3",
+   "title": "Software Engineer 3, Search Developer and Agentic Experience",
    "company": "MongoDB",
    "location": "Dublin, Ireland",
    "workplace": "",
@@ -1098,24 +1197,6 @@
    "_key": "gh:stripe"
   },
   {
-   "id": "jobicy-169480",
-   "title": "Site Reliability Engineer",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T10:48:02.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-15T23:59:59.000Z"
-  },
-  {
    "id": "ashby-snowflake-a7e02b19-d103-4ebe-9346-4f7be0b89949",
    "title": "Principal Software Engineer, Enterprise Applications",
    "company": "Snowflake",
@@ -1433,21 +1514,6 @@
     "permits": 67
    },
    "_key": "gh:stripe"
-  },
-  {
-   "id": "sr-version1-744000165936009",
-   "title": "AI IP Architect",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-08T09:22:13.517Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000165936009",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
   }
  ]
 }
