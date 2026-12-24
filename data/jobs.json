@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T15:47:39.358Z",
+ "updatedAt": "2026-12-24T21:22:32.462Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -1392,25 +1392,6 @@
     "software"
    ],
    "_key": "sr:version1"
-  },
-  {
-   "id": "gh-mongodb-8083689",
-   "title": "Staff Engineer",
-   "company": "MongoDB",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-09T16:24:39.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8083689",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 43
-   },
-   "_key": "gh:mongodb"
   }
  ]
 }
