@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-23T21:25:23.684Z",
+ "updatedAt": "2026-12-24T06:27:46.422Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 37
+   "count": 34
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -1089,55 +1089,6 @@
    "_key": "gh:intercom"
   },
   {
-   "id": "jobicy-162679",
-   "title": "Senior Systems Administrator",
-   "company": "Consensys",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-17T02:44:19.000Z",
-   "salary": "USD 139k–202k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
-   "categories": [
-    "devops",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-17T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-153227",
-   "title": "Senior Backend Engineer (Boosters)",
-   "company": "Playson",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-17T02:41:48.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/153227-senior-backend-engineer-boosters",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-17T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-146058",
-   "title": "Senior Software Engineer (Game Engine)",
-   "company": "Playson",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-17T02:41:31.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/146058-senior-software-engineer-game-engine",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-17T23:59:59.000Z"
-  },
-  {
    "id": "sr-version1-744000167494319",
    "title": "Information Security Architect",
    "company": "Version 1",
@@ -1510,21 +1461,6 @@
     "permits": 67
    },
    "_key": "gh:stripe"
-  },
-  {
-   "id": "ashby-snowflake-aed3879e-4337-469d-ae9a-97c9fd308f9a",
-   "title": "Analytics Engineer",
-   "company": "Snowflake",
-   "location": "US-CA-Dublin",
-   "workplace": "",
-   "postedAt": "2026-12-09T00:59:46.013Z",
-   "salary": "",
-   "source": "Ashby",
-   "applyUrl": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
-   "categories": [
-    "software"
-   ],
-   "_key": "ashby:snowflake"
   }
  ]
 }
