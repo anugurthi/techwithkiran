@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T06:27:46.422Z",
+ "updatedAt": "2026-12-24T15:47:39.358Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -1411,56 +1411,6 @@
     "permits": 43
    },
    "_key": "gh:mongodb"
-  },
-  {
-   "id": "gh-elastic-8468827",
-   "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
-   "company": "Elastic",
-   "location": "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
-   "workplace": "",
-   "postedAt": "2026-12-09T14:41:31.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:elastic"
-  },
-  {
-   "id": "gh-grafanalabs-6284998004",
-   "title": "AI Staff Application Security Engineer | Ireland | Remote",
-   "company": "Grafana Labs",
-   "location": "Republic of Ireland (Remote)",
-   "workplace": "remote",
-   "postedAt": "2026-12-09T11:17:18.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "_key": "gh:grafanalabs"
-  },
-  {
-   "id": "gh-stripe-8405750",
-   "title": "Engineering Manager - Risk Engineering",
-   "company": "Stripe",
-   "location": "Dublin",
-   "workplace": "",
-   "postedAt": "2026-12-09T10:47:40.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8405750",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 67
-   },
-   "_key": "gh:stripe"
   }
  ]
 }
