@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-25T15:51:21.953Z",
+ "updatedAt": "2026-12-25T21:24:35.179Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 42
+   "count": 51
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,155 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-171583",
+   "title": "Offensive Security Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T16:23:42.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171583-offensive-security-engineer-4",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171581",
+   "title": "Network Security Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T16:23:23.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171581-network-security-engineer-3",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171570",
+   "title": "Staff Security Engineer",
+   "company": "OpenSea",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T15:25:14.000Z",
+   "salary": "USD 200k–295k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171570-staff-security-engineer-6",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171568",
+   "title": "Forward Deployed Engineer",
+   "company": "Enode",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T15:23:11.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171568-forward-deployed-engineer-22",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171527",
+   "title": "Staff Software Engineer",
+   "company": "saas.group",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T13:17:47.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171526",
+   "title": "Senior Software Engineer",
+   "company": "saas.group",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T13:17:34.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171526-senior-software-engineer-44",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171524",
+   "title": "Senior Platform Engineer",
+   "company": "saas.group",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T13:17:18.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171524-senior-platform-engineer-5",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171522",
+   "title": "Lead Software Engineer",
+   "company": "saas.group",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T13:17:15.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171522-lead-software-engineer-4",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171520",
+   "title": "Full-Stack Engineer",
+   "company": "saas.group",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T13:17:12.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171520-full-stack-engineer-14",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
   {
    "id": "jobicy-171516",
    "title": "MLOps Field Engineer",
