@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-25T06:35:07.517Z",
+ "updatedAt": "2026-12-25T15:51:21.953Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 37
+   "count": 42
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,125 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-171516",
+   "title": "MLOps Field Engineer",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T12:17:35.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171516-mlops-field-engineer",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171487",
+   "title": "Senior Backend Engineer, Cloud Platform",
+   "company": "ClickUp",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T11:12:16.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171487-senior-backend-engineer-cloud-platform-2",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171460",
+   "title": "Senior Site Reliability Engineer - Public Cloud",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T08:22:06.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171455",
+   "title": "Engineering Manager - Distributed Systems, Python / Go",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T08:20:52.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171454",
+   "title": "Engineering Manager, Commercial Systems",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T08:20:51.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171452",
+   "title": "Engineering Manager- Ceph & Distributed Storage",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T08:20:31.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
   {
    "id": "jobicy-171326",
    "title": "Senior Growth Engineer, Acquisitions",
@@ -1097,22 +1216,6 @@
    "_key": "sr:version1"
   },
   {
-   "id": "jobicy-169831",
-   "title": "Kazakh Localization QA Tester / Proofreader",
-   "company": "Welo Global",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-18T12:45:55.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/169831-kazakh-localization-qa-tester-proofreader-2",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-17T23:59:59.000Z"
-  },
-  {
    "id": "gh-anthropic-5513387008",
    "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
    "company": "Anthropic",
@@ -1419,37 +1522,6 @@
     "software"
    ],
    "_key": "gh:elastic"
-  },
-  {
-   "id": "gh-toast-8472679",
-   "title": "Backend Software Engineer II, Funds Management",
-   "company": "Toast",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-10T12:08:45.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8472679",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:toast"
-  },
-  {
-   "id": "sr-version1-744000166424003",
-   "title": "Senior Cybersecurity Architect",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-10T11:23:01.646Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000166424003",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "_key": "sr:version1"
   }
  ]
 }
