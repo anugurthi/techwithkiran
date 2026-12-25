@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-24T21:22:32.462Z",
+ "updatedAt": "2026-12-25T06:35:07.517Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 34
+   "count": 37
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,98 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-171326",
+   "title": "Senior Growth Engineer, Acquisitions",
+   "company": "Sanity",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-25T00:13:03.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171326-senior-growth-engineer-acquisitions",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-24T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171305",
+   "title": "Engineering Director - Commercial Systems",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-24T22:15:41.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-23T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171303",
+   "title": "Staff Android Engineer",
+   "company": "AlphaSense",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-24T22:15:38.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171303-staff-android-engineer-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-23T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171301",
+   "title": "Engineering Director - Business Data",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-24T22:15:17.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-23T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171269",
+   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-24T19:12:06.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-23T23:59:59.000Z"
+  },
   {
    "id": "jobicy-170902",
    "title": "206840 - Data Architect-Snr",
@@ -1019,40 +1111,6 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-17T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-162979",
-   "title": "Platform Engineer - Compute",
-   "company": "Supabase",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-18T02:30:41.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/162979-platform-engineer-compute",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-18T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-150687",
-   "title": "Engineering Manager - EU",
-   "company": "Ashby",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-18T02:28:25.000Z",
-   "salary": "EUR 110k–185k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/150687-engineering-manager-eu",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-18T23:59:59.000Z"
   },
   {
    "id": "gh-anthropic-5513387008",
