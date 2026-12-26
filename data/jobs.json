@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T06:19:36.562Z",
+ "updatedAt": "2026-12-26T15:00:24.280Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 49
+   "count": 53
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,104 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-171824",
+   "title": "Senior Software Engineer (AI Tooling Platform)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T11:31:29.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171824-senior-software-engineer-ai-tooling-platform",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171823",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T11:31:14.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171823-senior-software-developer-inference-infrastructure-token-factory",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171821",
+   "title": "Senior Product Analyst / Data Scientist",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T11:31:10.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171821-senior-product-analyst-data-scientist-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171820",
+   "title": "Senior HPC Cluster Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T11:31:09.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171820-senior-hpc-cluster-engineer-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171819",
+   "title": "Senior Fullstack Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T11:31:08.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171819-senior-fullstack-engineer-7",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171818",
+   "title": "Senior Data Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T11:31:06.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171818-senior-data-engineer-18",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
   {
    "id": "jobicy-171632",
    "title": "Senior AI Engineer",
@@ -1198,46 +1296,6 @@
    "_expires": "2027-01-20T23:59:59.000Z"
   },
   {
-   "id": "jobicy-170021",
-   "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-   "company": "Dropbox",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-19T12:20:27.000Z",
-   "salary": "EUR 90k–122k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "sponsor": {
-    "year": 2025,
-    "permits": 1
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-18T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-169979",
-   "title": "Senior Platform Engineer (Azure) | NDA (2-3 months contract)",
-   "company": "GT",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-19T11:44:07.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/169979-senior-platform-engineer-azure-nda-2-3-months-contract",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-18T23:59:59.000Z"
-  },
-  {
    "id": "ashby-openai-14494e4c-59a1-4d79-a757-2d203bb7e8e1",
    "title": "AI Support Engineer, Ads - Dublin (Weekend Shift)",
    "company": "OpenAI",
@@ -1624,21 +1682,6 @@
     "software"
    ],
    "_key": "gh:toast"
-  },
-  {
-   "id": "gh-elastic-8476465",
-   "title": "Senior Software Engineer - Search Engineering - Elasticsearch",
-   "company": "Elastic",
-   "location": "Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
-   "workplace": "",
-   "postedAt": "2026-12-11T14:53:31.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:elastic"
   }
  ]
 }
