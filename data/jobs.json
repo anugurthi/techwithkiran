@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T15:00:24.280Z",
+ "updatedAt": "2026-12-26T20:14:35.466Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 53
+   "count": 57
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -34,7 +34,7 @@
   "gh:okta": {
    "label": "Greenhouse/Okta",
    "status": "ok",
-   "count": 6
+   "count": 5
   },
   "gh:elastic": {
    "label": "Greenhouse/Elastic",
@@ -218,6 +218,83 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-171887",
+   "title": "Senior Machine Learning Engineer, Ads - Quora",
+   "company": "Quora",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T17:00:28.000Z",
+   "salary": "USD 190k–275k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171844",
+   "title": "Cloud Engineering Manager",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T13:30:44.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171838",
+   "title": "Alliances Field Engineer",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T13:30:34.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171832",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T12:36:04.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
   {
    "id": "jobicy-171824",
    "title": "Senior Software Engineer (AI Tooling Platform)",
@@ -1648,36 +1725,6 @@
    "salary": "",
    "source": "Greenhouse",
    "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8484650",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:toast"
-  },
-  {
-   "id": "gh-toast-8476643",
-   "title": "Full Stack Software Engineer II, Fintech Intelligence & Reporting",
-   "company": "Toast",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-11T17:16:53.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8476643",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:toast"
-  },
-  {
-   "id": "gh-toast-8476672",
-   "title": "Software Engineer II, Instant Deposit",
-   "company": "Toast",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-11T16:57:47.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8476672",
    "categories": [
     "software"
    ],
