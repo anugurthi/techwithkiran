@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T20:14:35.466Z",
+ "updatedAt": "2026-12-27T06:07:32.241Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 57
+   "count": 67
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,195 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-172060",
+   "title": "Safety Engineer (Backend Leaning)",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-27T02:42:18.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-26T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-172058",
+   "title": "Infrastructure Security Engineer",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-27T02:41:42.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/172058-infrastructure-security-engineer-2",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-26T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-172057",
+   "title": "Full-Stack Engineer",
+   "company": "Elevenlabs",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-27T02:41:40.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-26T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171965",
+   "title": "System Engineer (Token Factory)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T19:37:13.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171964",
+   "title": "Software Engineer in Network Infrastructure",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T19:36:54.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3",
+   "categories": [
+    "devops",
+    "cloud",
+    "software",
+    "graduate"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171914",
+   "title": "Site Reliability Engineer in Network Infrastructure",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T18:01:12.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171914-site-reliability-engineer-in-network-infrastructure-3",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171913",
+   "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T18:01:11.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171913-site-reliability-engineer-gpu-cluster-qualification-performance",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171908",
+   "title": "Senior System Engineer (Virtual Private Cloud Team)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T18:00:49.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171908-senior-system-engineer-virtual-private-cloud-team-3",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171907",
+   "title": "Senior System Engineer (Storage Virtualization Team)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T18:00:47.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171907-senior-system-engineer-storage-virtualization-team",
+   "categories": [
+    "devops",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171905",
+   "title": "Senior Software Engineer (Repository team)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T18:00:20.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171905-senior-software-engineer-repository-team",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-171904",
+   "title": "Senior Software Engineer (Internal Developer Platform team)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-26T18:00:18.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/171904-senior-software-engineer-internal-developer-platform-team",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-25T23:59:59.000Z"
+  },
   {
    "id": "jobicy-171887",
    "title": "Senior Machine Learning Engineer, Ads - Quora",
@@ -1355,22 +1544,6 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-19T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-155936",
-   "title": "Developer Experience Engineer",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T02:46:53.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/155936-developer-experience-engineer",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-20T23:59:59.000Z"
   },
   {
    "id": "ashby-openai-14494e4c-59a1-4d79-a757-2d203bb7e8e1",
