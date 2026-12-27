@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-27T06:07:32.241Z",
+ "updatedAt": "2026-12-27T15:29:10.431Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 67
+   "count": 60
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -1426,124 +1426,6 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-21T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170195",
-   "title": "Senior Engineering Manager",
-   "company": "FirstPrinciples",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T14:59:50.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-19T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170170",
-   "title": "Senior Data Scientist / ML Engineer",
-   "company": "Cloudbeds",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T09:20:13.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-19T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170160",
-   "title": "Full-Stack Engineer - Creative Agents",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T09:18:58.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-19T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170153",
-   "title": "Software Engineer Supernetwork",
-   "company": "Twilio",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T09:17:32.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170153-software-engineer-supernetwork",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 3
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-19T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170151",
-   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T09:17:28.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-19T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170135",
-   "title": "Principal Software Architect",
-   "company": "Testlio",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T09:14:52.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170135-principal-software-architect-3",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-19T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170131",
-   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-   "company": "Elevenlabs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-20T09:14:42.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-19T23:59:59.000Z"
   },
   {
    "id": "ashby-openai-14494e4c-59a1-4d79-a757-2d203bb7e8e1",
