@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-27T15:29:10.431Z",
+ "updatedAt": "2026-12-27T20:48:57.259Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 60
+   "count": 62
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,38 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-172172",
+   "title": "Senior Hypervisor Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-27T13:37:29.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-26T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-172163",
+   "title": "Staff Software Engineer - Revenue Intelligence",
+   "company": "Cloudbeds",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-27T12:36:20.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-26T23:59:59.000Z"
+  },
   {
    "id": "jobicy-172060",
    "title": "Safety Engineer (Backend Leaning)",
