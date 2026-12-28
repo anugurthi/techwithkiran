@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:02:25.035Z",
+ "updatedAt": "2026-12-28T19:16:08.261Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
@@ -99,7 +99,7 @@
   "gh:grafanalabs": {
    "label": "Greenhouse/Grafana Labs",
    "status": "ok",
-   "count": 2
+   "count": 1
   },
   "gh:hubspotjobs": {
    "label": "Greenhouse/HubSpot",
@@ -218,6 +218,40 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-172421",
+   "title": "Platform Engineer - Database",
+   "company": "Supabase",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-28T08:15:52.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-27T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-172376",
+   "title": "Staff Machine Learning Engineer, Recommendation Systems - Quora",
+   "company": "Quora",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-28T04:57:28.000Z",
+   "salary": "USD 211k–304k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/172376-staff-machine-learning-engineer-recommendation-systems-quora-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-27T23:59:59.000Z"
+  },
   {
    "id": "jobicy-172371",
    "title": "Engineering Manager - Ubuntu Core",
@@ -1415,38 +1449,6 @@
     "permits": 67
    },
    "_key": "gh:stripe"
-  },
-  {
-   "id": "jobicy-170272",
-   "title": "Staff AI Engineer, Grafana AI/ML | Ireland | Remote",
-   "company": "Grafana Labs",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-21T10:43:28.000Z",
-   "salary": "EUR 121k–151k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-20T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170269",
-   "title": "LLM Engineer — Post-Training (Remote - Ireland)",
-   "company": "EverAI",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-21T10:43:21.000Z",
-   "salary": "EUR 75k–125k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-20T23:59:59.000Z"
   },
   {
    "id": "sr-version1-744000168200434",
