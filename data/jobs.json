@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-29T07:28:59.068Z",
+ "updatedAt": "2026-12-29T16:39:45.683Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 55
+   "count": 59
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -39,7 +39,7 @@
   "gh:elastic": {
    "label": "Greenhouse/Elastic",
    "status": "ok",
-   "count": 11
+   "count": 10
   },
   "gh:gitlab": {
    "label": "Greenhouse/GitLab",
@@ -218,6 +218,77 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-173109",
+   "title": "Senior/Staff Software Engineer, Data Pipeline",
+   "company": "Bloomreach",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-29T12:07:38.000Z",
+   "salary": "EUR 40k–50k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173109-senior-staff-software-engineer-data-pipeline-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-28T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173103",
+   "title": "Senior Application Security Engineer",
+   "company": "RevenueCat",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-29T11:51:35.000Z",
+   "salary": "USD 230k–230k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173103-senior-application-security-engineer",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-28T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173099",
+   "title": "Staff Data Engineer",
+   "company": "Twilio",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-29T11:37:38.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173099-staff-data-engineer",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 3
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-28T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173095",
+   "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-29T11:27:54.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173095-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai-2",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-28T23:59:59.000Z"
+  },
   {
    "id": "jobicy-172421",
    "title": "Platform Engineer - Database",
@@ -1635,70 +1706,6 @@
     "software"
    ],
    "_key": "sr:version1"
-  },
-  {
-   "id": "gh-intercom-8485156",
-   "title": "Senior Engineering Manager",
-   "company": "Fin",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-14T15:52:55.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8485156",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 15
-   },
-   "_key": "gh:intercom"
-  },
-  {
-   "id": "sr-version1-744000166973159",
-   "title": "Mobile Applications Technical Lead",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-14T15:08:09.203Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000166973159",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
-  },
-  {
-   "id": "sr-version1-744000166969530",
-   "title": "Mobile Applications Developer",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-14T15:06:28.333Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000166969530",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
-  },
-  {
-   "id": "gh-toast-8484650",
-   "title": "Senior Software Engineer - Fintech",
-   "company": "Toast",
-   "location": "Dublin, Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-14T10:52:08.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8484650",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:toast"
   }
  ]
 }
