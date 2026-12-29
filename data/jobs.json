@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-28T19:16:08.261Z",
+ "updatedAt": "2026-12-29T07:28:59.068Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 62
+   "count": 55
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -1288,129 +1288,6 @@
     "permits": 43
    },
    "_key": "gh:mongodb"
-  },
-  {
-   "id": "jobicy-163677",
-   "title": "Senior Security Engineer - Corporate Security",
-   "company": "Ashby",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-22T02:38:54.000Z",
-   "salary": "EUR 108k–145k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/163677-senior-security-engineer-corporate-security",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-156186",
-   "title": "Senior Web Engineer - Subscriptions",
-   "company": "Spotify",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-22T02:37:43.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/156186-senior-web-engineer-subscriptions",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-156123",
-   "title": "Senior Product Security Engineer",
-   "company": "AlphaSense",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-22T02:37:01.000Z",
-   "salary": "EUR 103k–141k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/156123-senior-product-security-engineer",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-150994",
-   "title": "Software Engineer - Secure Container Images",
-   "company": "Canonical",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-22T02:36:45.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2025,
-    "permits": 1
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-153639",
-   "title": "Security Engineer",
-   "company": "Roboflow",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-22T02:36:30.000Z",
-   "salary": "USD 165k–200k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/153639-security-engineer-2",
-   "categories": [
-    "cloud",
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-150975",
-   "title": "Backend Software Engineer",
-   "company": "Northflank",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-22T02:36:18.000Z",
-   "salary": "GBP 75k–104k/yr",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/150975-backend-software-engineer-2",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-151013",
-   "title": "Distributed Systems Testing Software Engineer, Python / Go",
-   "company": "Canonical",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-22T02:36:07.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2025,
-    "permits": 1
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
   },
   {
    "id": "gh-mongodb-8306655",
