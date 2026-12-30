@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-30T17:38:29.817Z",
+ "updatedAt": "2026-12-30T22:16:42.589Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 62
+   "count": 69
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,126 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-173526",
+   "title": "Senior Systems HPC Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T17:12:06.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173526-senior-systems-hpc-engineer",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173525",
+   "title": "Senior System Engineer (CloudGate)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T17:12:05.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173525-senior-system-engineer-cloudgate",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173523",
+   "title": "Senior Software Engineer (YDB Team)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T17:11:40.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173523-senior-software-engineer-ydb-team",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173522",
+   "title": "Senior Software Engineer (Agentic Search) – Web Rendering (Chromium)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T17:11:38.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173522-senior-software-engineer-agentic-search-web-rendering-chromium",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173521",
+   "title": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T17:11:37.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173521-senior-site-reliability-engineer-token-factory-inference-platform",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173499",
+   "title": "Senior Site Reliability Engineer (SRE, Compute Node Team)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T15:16:17.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173499-senior-site-reliability-engineer-sre-compute-node-team",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173498",
+   "title": "Senior Site Reliability Engineer (SRE)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T15:16:03.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173498-senior-site-reliability-engineer-sre",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
   {
    "id": "jobicy-173474",
    "title": "Senior Site Reliability Engineer (DevTools)",
@@ -1719,21 +1839,6 @@
     "permits": 67
    },
    "_key": "gh:stripe"
-  },
-  {
-   "id": "ashby-snowflake-a7e02b19-d103-4ebe-9346-4f7be0b89949",
-   "title": "Principal Software Engineer, Enterprise Applications",
-   "company": "Snowflake",
-   "location": "US-CA-Dublin",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-15T19:01:59.254Z",
-   "salary": "",
-   "source": "Ashby",
-   "applyUrl": "https://jobs.ashbyhq.com/snowflake/a7e02b19-d103-4ebe-9346-4f7be0b89949",
-   "categories": [
-    "software"
-   ],
-   "_key": "ashby:snowflake"
   }
  ]
 }
