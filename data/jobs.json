@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-29T16:39:45.683Z",
+ "updatedAt": "2026-12-30T06:54:23.519Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 59
+   "count": 58
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -19,7 +19,7 @@
   "gh:intercom": {
    "label": "Greenhouse/Intercom",
    "status": "ok",
-   "count": 18
+   "count": 19
   },
   "gh:toast": {
    "label": "Greenhouse/Toast",
@@ -218,6 +218,25 @@
   }
  },
  "jobs": [
+  {
+   "id": "gh-intercom-8518050",
+   "title": "Principal Forward Deployed Engineer",
+   "company": "Fin",
+   "location": "Dublin, Ireland",
+   "workplace": "",
+   "postedAt": "2026-12-29T19:42:02.000Z",
+   "salary": "",
+   "source": "Greenhouse",
+   "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8518050",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2026,
+    "permits": 15
+   },
+   "_key": "gh:intercom"
+  },
   {
    "id": "jobicy-173109",
    "title": "Senior/Staff Software Engineer, Data Pipeline",
@@ -953,23 +972,6 @@
     "year": 2025,
     "permits": 1
    },
-   "_key": "jobicy",
-   "_expires": "2027-01-24T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171487",
-   "title": "Senior Backend Engineer, Cloud Platform",
-   "company": "ClickUp",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-25T11:12:16.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171487-senior-backend-engineer-cloud-platform-2",
-   "categories": [
-    "cloud",
-    "software"
-   ],
    "_key": "jobicy",
    "_expires": "2027-01-24T23:59:59.000Z"
   },
