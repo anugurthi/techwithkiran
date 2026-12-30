@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-30T06:54:23.519Z",
+ "updatedAt": "2026-12-30T17:38:29.817Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 58
+   "count": 62
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -24,7 +24,7 @@
   "gh:toast": {
    "label": "Greenhouse/Toast",
    "status": "ok",
-   "count": 24
+   "count": 23
   },
   "gh:datadog": {
    "label": "Greenhouse/Datadog",
@@ -218,6 +218,173 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-173474",
+   "title": "Senior Site Reliability Engineer (DevTools)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T12:36:40.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173474-senior-site-reliability-engineer-devtools",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173473",
+   "title": "Senior ML Engineer (Agentic Search)",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T12:36:20.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173473-senior-ml-engineer-agentic-search",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173472",
+   "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T12:36:03.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173471",
+   "title": "Senior Infrastructure (Cloud) Security Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T12:35:45.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173471-senior-infrastructure-cloud-security-engineer-2",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173461",
+   "title": "Software Engineer II, Risk Engineering",
+   "company": "Flex",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T11:17:10.000Z",
+   "salary": "USD 120k–175k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173443",
+   "title": "Staff Platform Engineer - EU",
+   "company": "Ashby",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T10:22:38.000Z",
+   "salary": "EUR 154k–188k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173443-staff-platform-engineer-eu-2",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173437",
+   "title": "Staff Software Engineer, Product Engineering - EU",
+   "company": "Ashby",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T10:22:06.000Z",
+   "salary": "EUR 154k–188k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173437-staff-software-engineer-product-engineering-eu-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173435",
+   "title": "Senior Software Engineer, Product Engineering - EU",
+   "company": "Ashby",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T10:21:37.000Z",
+   "salary": "EUR 119k–145k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173435-senior-software-engineer-product-engineering-eu-3",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173402",
+   "title": "Senior Application Security Engineer",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T07:17:34.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173402-senior-application-security-engineer-2",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173365",
+   "title": "Senior Data Scientist, Product",
+   "company": "RevenueCat",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T06:15:48.000Z",
+   "salary": "USD 220k–220k/yr",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173365-senior-data-scientist-product",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
   {
    "id": "gh-intercom-8518050",
    "title": "Principal Forward Deployed Engineer",
@@ -1150,22 +1317,6 @@
    "_expires": "2027-01-23T23:59:59.000Z"
   },
   {
-   "id": "jobicy-170902",
-   "title": "206840 - Data Architect-Snr",
-   "company": "Orion Innovation",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-23T17:31:14.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
    "id": "ashby-paddle-c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
    "title": "Staff Data Scientist",
    "company": "Paddle",
@@ -1213,86 +1364,6 @@
     "permits": 43
    },
    "_key": "gh:mongodb"
-  },
-  {
-   "id": "jobicy-170808",
-   "title": "Microsoft 365 Engineer",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-23T09:22:45.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170808-microsoft-365-engineer-3",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170804",
-   "title": "Lead Software Engineer (YDB Team)",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-23T09:22:04.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170804-lead-software-engineer-ydb-team",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170800",
-   "title": "Head of Mechanical Engineering EMEA",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-23T09:21:57.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170800-head-of-mechanical-engineering-emea",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170796",
-   "title": "Head of Electrical Engineering EMEA",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-23T09:21:03.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170796-head-of-electrical-engineering-emea",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-170786",
-   "title": "Application Integration Developer",
-   "company": "Nebius",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-23T09:19:54.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/170786-application-integration-developer-3",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-22T23:59:59.000Z"
   },
   {
    "id": "ashby-paddle-426f38b1-0dae-44fe-8da0-a3b0418e837d",
@@ -1663,51 +1734,6 @@
     "software"
    ],
    "_key": "ashby:snowflake"
-  },
-  {
-   "id": "gh-elastic-8487295",
-   "title": "Principal Software Engineer - Search Infra - Elasticsearch",
-   "company": "Elastic",
-   "location": "Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
-   "workplace": "",
-   "postedAt": "2026-12-15T13:49:06.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295",
-   "categories": [
-    "software"
-   ],
-   "_key": "gh:elastic"
-  },
-  {
-   "id": "sr-version1-744000167218029",
-   "title": ".NET / Angular Software Developer",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-15T13:35:03.364Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167218029",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
-  },
-  {
-   "id": "sr-version1-744000167214036",
-   "title": "Microsoft Dynamics CRM Software Developer",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-15T13:25:44.763Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167214036",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
   }
  ]
 }
