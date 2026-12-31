@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-31T06:56:33.160Z",
+ "updatedAt": "2026-12-31T16:34:16.009Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 72
+   "count": 74
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,42 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-173786",
+   "title": "Golang Software Engineer, Commercial Systems",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-31T09:07:13.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+   "categories": [
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-30T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173783",
+   "title": "Clinical Database Programmer",
+   "company": "Alimentiv",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-31T09:05:19.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173783-clinical-database-programmer-2",
+   "categories": [
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-30T23:59:59.000Z"
+  },
   {
    "id": "jobicy-173570",
    "title": "Cloud Field Engineering Manager",
@@ -1824,81 +1860,6 @@
     "software"
    ],
    "_key": "sr:version1"
-  },
-  {
-   "id": "gh-twilio-8494647",
-   "title": "Software Engineer Supernetwork",
-   "company": "Twilio",
-   "location": "Remote - Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-16T15:46:52.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8494647",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 3
-   },
-   "_key": "gh:twilio"
-  },
-  {
-   "id": "gh-tines-6284944004",
-   "title": "Engineering Manager - Cloud & Infrastructure",
-   "company": "Tines",
-   "location": "Ireland",
-   "workplace": "",
-   "postedAt": "2026-12-16T13:52:55.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://job-boards.greenhouse.io/tines/jobs/6284944004",
-   "categories": [
-    "devops",
-    "cloud",
-    "software"
-   ],
-   "_key": "gh:tines"
-  },
-  {
-   "id": "gh-okta-8487716",
-   "title": "Senior Software Engineer",
-   "company": "Okta",
-   "location": "Dublin",
-   "workplace": "",
-   "postedAt": "2026-12-16T13:35:09.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487716",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 1
-   },
-   "_key": "gh:okta"
-  },
-  {
-   "id": "gh-stripe-8468513",
-   "title": "Business Systems Engineer",
-   "company": "Stripe",
-   "location": "Dublin",
-   "workplace": "",
-   "postedAt": "2026-12-16T11:53:19.000Z",
-   "salary": "",
-   "source": "Greenhouse",
-   "applyUrl": "https://stripe.com/jobs/search?gh_jid=8468513",
-   "categories": [
-    "devops",
-    "software"
-   ],
-   "sponsor": {
-    "year": 2026,
-    "permits": 67
-   },
-   "_key": "gh:stripe"
   }
  ]
 }
