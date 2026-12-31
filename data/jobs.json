@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-30T22:16:42.589Z",
+ "updatedAt": "2026-12-31T06:56:33.160Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 69
+   "count": 72
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -218,6 +218,66 @@
   }
  },
  "jobs": [
+  {
+   "id": "jobicy-173570",
+   "title": "Cloud Field Engineering Manager",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T19:51:32.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173570-cloud-field-engineering-manager",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173561",
+   "title": "Cloud Field Engineer",
+   "company": "Canonical",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T19:50:24.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+   "categories": [
+    "cloud",
+    "software"
+   ],
+   "sponsor": {
+    "year": 2025,
+    "permits": 1
+   },
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
+  {
+   "id": "jobicy-173554",
+   "title": "Site Reliability Engineer in Hardware Infrastructure",
+   "company": "Nebius",
+   "location": "Remote, open to Ireland",
+   "workplace": "remote",
+   "postedAt": "2026-12-30T19:30:52.000Z",
+   "salary": "",
+   "source": "Jobicy",
+   "applyUrl": "https://jobicy.com/jobs/173554-site-reliability-engineer-in-hardware-infrastructure",
+   "categories": [
+    "devops",
+    "cloud",
+    "software"
+   ],
+   "_key": "jobicy",
+   "_expires": "2027-01-29T23:59:59.000Z"
+  },
   {
    "id": "jobicy-173526",
    "title": "Senior Systems HPC Engineer",
