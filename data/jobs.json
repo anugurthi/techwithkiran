@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-31T16:34:16.009Z",
+ "updatedAt": "2027-01-01T07:20:22.047Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 74
+   "count": 69
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -1441,98 +1441,6 @@
    "_expires": "2027-01-24T23:59:59.000Z"
   },
   {
-   "id": "jobicy-171326",
-   "title": "Senior Growth Engineer, Acquisitions",
-   "company": "Sanity",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-25T00:13:03.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171326-senior-growth-engineer-acquisitions",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-24T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171305",
-   "title": "Engineering Director - Commercial Systems",
-   "company": "Canonical",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-24T22:15:41.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2025,
-    "permits": 1
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-23T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171303",
-   "title": "Staff Android Engineer",
-   "company": "AlphaSense",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-24T22:15:38.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171303-staff-android-engineer-2",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-23T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171301",
-   "title": "Engineering Director - Business Data",
-   "company": "Canonical",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-24T22:15:17.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2025,
-    "permits": 1
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-23T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171269",
-   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
-   "company": "Canonical",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-24T19:12:06.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
-   "categories": [
-    "software"
-   ],
-   "sponsor": {
-    "year": 2025,
-    "permits": 1
-   },
-   "_key": "jobicy",
-   "_expires": "2027-01-23T23:59:59.000Z"
-  },
-  {
    "id": "ashby-paddle-c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
    "title": "Staff Data Scientist",
    "company": "Paddle",
@@ -1830,36 +1738,6 @@
     "permits": 15
    },
    "_key": "gh:intercom"
-  },
-  {
-   "id": "sr-version1-744000167494319",
-   "title": "Information Security Architect",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-16T17:52:23.194Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167494319",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
-  },
-  {
-   "id": "sr-version1-744000167485314",
-   "title": "Senior Java Developer",
-   "company": "Version 1",
-   "location": "Dublin, County Dublin, Ireland",
-   "workplace": "hybrid",
-   "postedAt": "2026-12-16T17:19:56.509Z",
-   "salary": "",
-   "source": "SmartRecruiters",
-   "applyUrl": "https://jobs.smartrecruiters.com/Version1/744000167485314",
-   "categories": [
-    "software"
-   ],
-   "_key": "sr:version1"
   }
  ]
 }
