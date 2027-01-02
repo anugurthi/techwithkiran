@@ -1,10 +1,10 @@
 {
- "updatedAt": "2027-01-01T16:50:13.663Z",
+ "updatedAt": "2027-01-02T06:51:02.239Z",
  "sources": {
   "jobicy": {
    "label": "Jobicy",
    "status": "ok",
-   "count": 55
+   "count": 52
   },
   "gh:stripe": {
    "label": "Greenhouse/Stripe",
@@ -1140,54 +1140,6 @@
    ],
    "_key": "jobicy",
    "_expires": "2027-01-25T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171632",
-   "title": "Senior AI Engineer",
-   "company": "Paddle",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-25T20:21:42.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171632-senior-ai-engineer-12",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-24T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171631",
-   "title": "Staff Data Scientist",
-   "company": "Paddle",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-25T20:21:40.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171631-staff-data-scientist-3",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-24T23:59:59.000Z"
-  },
-  {
-   "id": "jobicy-171630",
-   "title": "Engineering Manager (Seller Risk)",
-   "company": "Paddle",
-   "location": "Remote, open to Ireland",
-   "workplace": "remote",
-   "postedAt": "2026-12-25T20:21:38.000Z",
-   "salary": "",
-   "source": "Jobicy",
-   "applyUrl": "https://jobicy.com/jobs/171630-engineering-manager-seller-risk",
-   "categories": [
-    "software"
-   ],
-   "_key": "jobicy",
-   "_expires": "2027-01-24T23:59:59.000Z"
   },
   {
    "id": "ashby-paddle-c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
